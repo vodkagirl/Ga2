@@ -1,0 +1,1947 @@
+﻿[SessionStart] 2026-12-21 23:32:43 arch=x64 mode=2 java=1.8.0_502
+[X64Ortho] kglOrtho uses Mac GL bounds (no D3D +0.5 half-pixel)
+[X64Ortho] GLGraphics left open for LwjglGlBootstrap.toClass()
+[LWJGL] GLGraphics toClass hook+thunks arch=amd64
+[AccsModel] registered
+[AccsSkinSkill] UserInfo skin skill check + UserItems skin-token hide hooked
+[AccsSkinTech] StagePlayerData.addTech skin filter hooked
+[AccsSkinEquip] PartsSelectHandler accsskin slot + MixSelectPanel skin tokens hooked
+[WingmanShot] SoundHook 203 lazy /accs/soldier_skin/shot.snd
+[ValentineHit] SoundManager 36 lazy /accs/large_axe_valentine/hit.snd
+[SurgeAnchorBind] IncreaseMP2 view-accs remap hooked
+[SkinJpegPatch] JpegGLImage.toArrayGLImage rerouted to ImageIO+BGR
+[SkinJpegPatch] ga2.data.PlayerSkinCipherData.optimizeImage rerouted to ImageIO
+[SkinJpegPatch] ga2.data.PlayerSkinData.optimizeImage rerouted to ImageIO
+[SkinJpegPatch] CharacterSnapshot encode rerouted to ImageIO
+[SkinHd] cipher bodypts hooks applied
+[RepackedClasses] classes.jar repacked — skipping runtime bytecode patchers
+[HwIdX64] n_getHWID -> Java MAC fallback
+[WinYield] WinConsole.yield -> pace fps_cap=120 (x64)
+[LWJGL] WinConsole.makeCurrent hook arch=amd64
+[SceneQuality] registered
+[VecBake] d3dprj Z remap off (OpenGL NDC)
+[VecBake] x64 VecMovie bake hooks applied
+[X64Hit] PlayerModel.sendEvent attack trace log=false
+[DpiAware] SetProcessDPIAware ok (legacy system DPI)
+[MemoryGuard] watchdog started intervalMs=30000
+[GraphicsProbe] kgl2.dll present size=610304 — WGL path
+[RenderScale] pref=off published (ga2.kgl.renderscale=off)
+[ScreenShake] strength=0
+[GlGuard] GLArray native serialization on
+[GA2] charset=windows-1252
+[RoomCapacity] provider registered: OracleRaid capacity (flags)
+[StagePanelRegistry] provider registered: OracleRaidRoomPanel
+[OracleRaidRoom] client registrations installed
+[RoomCapacity] provider registered: Kart capacity (flags)
+[SafeGraphics] Java logical 1280x720; UI scale 1x
+[UiScale] config enabled=false debug=false base=1280x720 combat_ui=1.15
+[UiScalePatch] ui scale skipped (conf off or safegraphics)
+[LowSpec] config enabled=false
+[Settings1080] settings panel hooks applied
+[EndlessWaveExit] ExitRoomListener retire hook applied (MatchingEvent 112)
+[StageChatPatch] stage /ff and dev /lv /fl /next /tp /kill /god /revive chat commands hooked
+[GmMenuHide] applied
+[ExpeditionDraftClient] PlayerModel restore hook skipped (already frozen)
+[ExpeditionDraftClient] draft client receive hook applied (MatchingEvent 113-120)
+[SafeGatRoom] F9 and room-29 panorama hooks applied
+[LoungePanel] lounge panel ready (MyRoom via SafeGat)
+[TableGames] client ready tables=off
+[GuardianDungeonUi] ArcadeStagePanel denied-episode filter and EP900 party-gauge hooked
+[BattlePass] UI shell: Pass / Missions / Season tabs
+[BattlePass] RPC registered get_battle_pass=91050 claim_battle_pass_level=91051 buy_battle_pass_level=91052 buy_battle_pass_premium=91053 claim_battle_pass_all=91054 reroll_battle_pass_mission=91055
+[GuardianList] GuardianListPanel episode bounds guard applied
+[OutbreakTourList] TournamentListPanel outbreak tour guard applied
+[GachaPlace] Stage.addItem place hook
+[StageCrash] Stage.processCountDown crash guard applied
+[StageCrash] ga2.stage.Stage already loaded
+[StageCrash] Stage class hooks finalized
+[OutbreakMakeRoom] applied
+[Patch] CharaMakingPanel remote channel OK handler applied
+[Patch] TradeWindow client hooks applied
+[MatchRewardPopup] TopPanel.updateFrame flush hook inserted
+[Patch] Trade rank lock applied on TopPanel.processPlayerMenu
+[ClientDisplay] registered
+[Patch] Channel address hooks applied (session and stage link use source seams)
+[StageLink] registered
+[AvatarSkinGuard] avatar skin guard applied
+[SkinDisplay] equip-skin-map installed
+[EquipPreview] equip status guards applied
+[MemReclaimPatcher] ShutterManager hooks applied (validated transition reclaim + event scene flow)
+[TalkScriptPatch] talk translate + Kathy quest talk hooked
+[EventFlow] registered
+[EventSceneFlow] EventScene flow hooks applied
+[LabMenuPatch] lab menu choice filter hooked
+[StageExitFlow] AmpedDialog.showErrorDialog exit retry hook applied
+[GA2] Friend profile (modder + remote fixes)
+[Patch] classes.jar repacked — skipping SkinBBS bytecode patchers
+[EconomyPatch] ShopData.Item.getID kind=16 returns voiceset id
+[GachaServerPatch] FluidSetting hooks + ChannelServer cache applied (serverGacha=true serverEvents=true)
+[GachaClientPatch] normal gacha GET badge hook applied
+[GachaPlace] mix machine place hooks applied pos=(7,0.76,-2.62) dir=180
+[Patch] GameSetting calendar coverage hook applied (via SkinBBSPatcher)
+[CalendarClientPatch] calendar UI icon preview hooks applied (info panel + day grid)
+[MatchRewardPopup] RPC registered match_bonus_popup=91030
+[TableGames] RPC registered table_sit=91049 table_state=91047 table_chat=91048
+[GameCenter] RPC registered cashier=91180..91182
+[LanConfigRpc] RPC registered get_lan_config=91001 get_lan_gacha_snapshot=91003
+[HideSeek] StageCanvas controller/name source seam registered
+[ActionButton] action registered: com.nr.HalloweenMiningInput$1
+[StageSceneHooks] listener registered: com.nr.HalloweenMiningClientPatcher$RockListener
+[StageSceneHooks] StageCanvas.paint/StageClient.clear source seam registered
+[HalloweenMiningView] rock view registered on StageSceneHooks (paint/clear)
+[ActionButton] panel overlay registered: com.nr.Fishing2ClientPatcher$1
+[Fishing2] overlay registered
+[StageSceneHooks] listener registered: com.nr.Fishing2View
+[Fishing2] view registered
+[StageSceneHooks] listener registered: com.nr.HubRain
+[Fishing2] hub rain registered
+[StageSceneHooks] listener registered: com.nr.HubNightLight
+[StageSceneHooks] listener registered: com.nr.HubNightLights
+[Fishing2] hub night registered
+[CatchDisplay] owner click seam registered feature=aquarium
+[Fishing2] notice hook registered (rare-catch announcement)
+[StageSceneHooks] listener registered: com.nr.PetFollow
+[PetNames] name tags registered
+[Pets] client ready (follow drawing, emote mirroring)
+[GameCenterSit] seat hook registered (Game Center stools, campfire face-in)
+[SkinDisplay] PlayerAvatorView frozen
+[SkinDisplay] display-only skin draw + cache gates applied
+[IdentityGate] skipped (dev)
+ENTRANCE IP = 127.0.0.1:9000
+[GA2] ENTRANCE IP = 127.0.0.1:9000
+[ClientArchive] lang=en from bin/lang/en
+[ClientArchive] archive_ext=gtz2 — engine paths remap .kxr
+[ArchiveExtPatch] archive paths use .gtz2
+[TitleScenePatch] title panel path uses LAF dimensions
+[MapFlowPatch] DestinationBoard updateFrame hook applied
+[Ep900MaxMp] max MP hook registered
+[Vehicle] channel 91470 routed through the stage-message owner
+[Vehicle] client hook registered
+[ActionButton] panel overlay registered: com.nr.VehicleOverlay$2
+[BossContractValkClient] direct source presentation hooks registered
+[RoomCapacity] RoomCapacityHook registered (EpisodeList)
+[StagePanelRegistry] StagePanelHook registered (StageConnector.panelSetup)
+[OracleRaidClient] ItemHitHook registered (Archive Cube hit sound)
+[DevCmd] channel on F:\Ga2VN\devcmd
+[CmdRouter] client ids=16 rewriters=1
+[StageSceneHooks] listener registered: com.nr.SceneLightingClient
+[SceneLighting] startup requested=0 effective=0 (source launcher.settings)
+[StageUi] registered
+[StagePanelUi] registered
+[LoungeUi] registered
+[newt] loaded 0.1.0 abi=1
+[LWJGL] createCapabilities: no current GL yet - will retry
+no GPK : java.lang.UnsatisfiedLinkError: ga2.client.SDOAClient.openGPK()V
+not bind port
+[LogNoise] repeated/queue-full lines suppressed=2
+CONTROLLERS : 0
+PW CHECK file:2dc4dc  in:2dc4dc   size:456889677
+[newt] piece=kxr impl=rust
+PW CHECK file:2dc4dc  in:2dc4dc   size:155503614
+PW CHECK file:2dc4dc  in:2dc4dc   size:510364080
+PW CHECK file:2dc4dc  in:2dc4dc   size:72790492
+PW CHECK file:2dc4dc  in:2dc4dc   size:69160112
+[MOUNT] Extracted_Updates terpasang
+PW CHECK file:34b64e  in:34b64e   size:11752858
+[LOUNGE-TYPE] [Ljava.lang.Object; len=14
+[NPC-INJECT] New City NPCs ready (npc.len=9151)
+[GameCenterFlags] enabled=true lounge=15
+[OracleRaid] flags enabled=true max=6 sound=0
+[VoiceBake] baked custom voices length 201->212 furina=201 msphien=202 anhtinh=203 dio=204 pekora=210
+[MoveLever] rules loaded (movelevers + ep900 gear): 537 rows, 537 with grants, 534 combined, 0 skipped
+[BakedGs] gs.kxr calendar baked — skipping runtime CalendarPatcher
+[SeasonalMarket] none lounges=1 stage=/stage/lounge/market.sd2
+[AbgGatStage] stadium lounges=1 stage=/stage/lounge/stadium.sd2
+[GatPlusRows] client rows=7 open=0 stageTbl=55 sharedToursReset=0 sig=56-57-58-59-60-61-62-
+[Stormbreak] picker=0:63+;1:57+;3:56+;4:57+;5:57+;6:56+;7:57+;8:56+;9:57+; enabled=true
+[OracleArenaLighting] light installed at 19
+[OracleRaid] oracle bomb vehicle[110] registered path=/item/oracle_bomb/oracle_bomb.scm (copy of vehicle[1])
+[DirectTradePatch] direct_trade=on trademode=1 global_shop=off
+[EconomyPatch] bingo slot=0 medals 1->5
+[EconomyPatch] bingo slot=1 medals 2->10
+[EconomyPatch] bingo slot=2 medals 3->15
+[EconomyPatch] bingo slot=3 medals 5->25
+[EconomyPatch] bingo slot=4 medals 8->40
+[EconomyPatch] bingo slot=5 medals 10->50
+[EconomyPatch] game setting economy patch applied slots=6
+[TournamentEmblem] injected 18 emblems idx=107-109,143-144,236-239,245-253 lang=en scorerate=230 kind=5 sample=Kurone the 1vs1 Champ
+[EndlessWaveEmblem] injected emblems idx=125-139 lang=en sample=Bafa Chain Solo TOP 1
+[DungeonSkillExpedition] retune id=55 abilitylevel=4 val 400->700
+[DungeonSkillExpedition] retune id=60 abilitylevel=4 val 400->700
+[DungeonSkillExpedition] retune id=65 abilitylevel=4 val 400->700
+[DungeonSkillExpedition] retune id=70 abilitylevel=4 val 400->700
+[DungeonSkillExpedition] retune id=74 abilitylevel=3 val 400->600
+[DungeonSkillExpedition] retune id=75 abilitylevel=4 val 400->700
+[DungeonSkillExpedition] unlocked=9 retuned=6 (Lv5 POWER + Bomber; full type-25 stub scan; retail vals + stock recipes)
+[EndlessWaveDrop] regular pool invalid (empty) — using built-in defaults
+[EndlessWaveDrop] milestone pool invalid (empty) — using built-in defaults
+[EndlessWave] drop tables ready tierLottery=T2-0.25 T5=0.005 depthRef=30 rarityHalf=30 currencyBias=2.5 currencyMult=1.0 monsterDrop=true monsterDiv=200 monsterChance=0.005 chaseLottery=true fallbackReg=true fallbackMile=true
+[EndlessWave] feature enabled=true (always-on prod)
+[EndlessWave] ruin pools episode=244 bosses=22 normals=20 (capped max=22) swapPct=35
+[EndlessWave] merged milestone bosses=22 (conf=10 ruin=22)
+[EndlessWave] ep900 private catalog dungeon=900 normals=67 bosses=22 ids=3900-3999 fp=da1b5a79
+[EndlessWave] injected episode=900 source=241 stage=900,0 timeattack=false dungeonFloors=30 weeklyType=15 emblems=118/119 ruinBosses=22 ruinNormals=67 ruinSwapPct=35
+[LogNoise] repeated/queue-full lines suppressed=1
+[EndlessWave] regular pool failed catalog filter — defaults
+[EndlessWave] milestone pool failed catalog filter — defaults
+[EndlessWave] drop tables catalog-validated maxTier=4 skill20=15 skill50=15 skillcard=15 currencyMult=1.0 monsterDrop=true monsterDiv=200 monsterPool=true fallbackReg=false fallbackMile=false
+[OutbreakTour] injected FFA tour id=10 name=Outbreak players=4-8
+[OutbreakTour] injected ABG tour id=14 name=Amped Battle Ground players=6-8
+[Getz2Token] minted eventitem[83] Getz2 Token
+[Getz2Scrap] minted eventitem[84] Getz2 Scrap
+[HalloweenMiningItems] minted mat 2085-2087
+[FairyGacha] exchange patched lists=22 price=115 prizes=25
+[CalendarExchange] tiers=3 stacks=15
+[SettingGate] repatch epoch=0 reason=gs-identity
+[HUB-HOOK] hubDistrict=com.nr.HubDistrictClient@5cbd94b2
+[HUB-LOUNGE16] ga2.data.LoungeData@6824b913
+[HUB-DEST] {destination.photo=res:/stage/seasonal/expandable_hub/icon/placeimage_expandablehub.agi, destination.name_vi=res:/stage/seasonal/expandable_hub/icon/placebannername_expandablehub_vi.agi, destination.offset=159,2, destination.icon=res:/stage/seasonal/expandable_hub/icon/expandablehub.agi, destination.banner=res:/stage/seasonal/expandable_hub/icon/placebanner_expandablehub.agi, destination.mapicon=30,115, destination.chara=res:/stage/seasonal/expandable_hub/icon/s_dolores_n.agi, destination.template=list_boss, destination.mapicon_size=30, destination.name_en=res:/stage/seasonal/expandable_hub/icon/placebannername_expandablehub_en.agi, destination.occupied=list_valshark, destination.anchor=list_boss, destination.offset_alt=0,85}
+[LANPLAY-CLIENT] before=false
+[EP900-CLIENT] isCapable=true
+PW CHECK file:5b014de2  in:34b64e   size:151228
+[DirectTradePatch] roten_stalls=off
+[EconomyPatch] shop id=11 num=1 rmprice 50->1000
+[EconomyPatch] shop id=13 num=1 rmprice 250->3000
+[EconomyPatch] shop added kind=8 id=71 rmprice=200
+[EconomyPatch] shop added kind=8 id=9000 rmprice=100
+[EconomyPatch] shop removed stale kind=16 id=204
+[EconomyPatch] shop removed stale kind=16 id=203
+[EconomyPatch] shop removed stale kind=16 id=202
+[EconomyPatch] shop removed stale kind=16 id=201
+[EconomyPatch] shop removed stale kind=16 id=1
+[EconomyPatch] shop removed stale kind=16 id=2
+[EconomyPatch] shop removed stale kind=16 id=3
+[EconomyPatch] shop removed stale kind=16 id=4
+[EconomyPatch] shop removed stale kind=16 id=5
+[EconomyPatch] shop removed stale kind=16 id=6
+[EconomyPatch] shop removed stale kind=16 id=7
+[EconomyPatch] shop removed stale kind=16 id=8
+[EconomyPatch] shop removed stale kind=16 id=9
+[EconomyPatch] shop removed stale kind=16 id=10
+[EconomyPatch] shop removed stale kind=16 id=11
+[EconomyPatch] shop removed stale kind=16 id=12
+[EconomyPatch] shop removed stale kind=16 id=13
+[EconomyPatch] shop removed stale kind=16 id=14
+[EconomyPatch] shop removed stale kind=16 id=51
+[EconomyPatch] shop removed stale kind=16 id=52
+[EconomyPatch] shop removed stale kind=16 id=53
+[EconomyPatch] shop removed stale kind=16 id=54
+[EconomyPatch] shop removed stale kind=16 id=90
+[EconomyPatch] shop removed stale kind=16 id=91
+[EconomyPatch] shop removed stale kind=16 id=99
+[EconomyPatch] shop removed stale kind=16 id=101
+[EconomyPatch] shop removed stale kind=16 id=102
+[EconomyPatch] shop removed stale kind=16 id=103
+[EconomyPatch] shop removed stale kind=16 id=104
+[EconomyPatch] shop removed stale kind=16 id=106
+[EconomyPatch] shop removed stale kind=16 id=108
+[EconomyPatch] shop removed stale kind=16 id=112
+[EconomyPatch] shop removed stale kind=16 id=114
+[EconomyPatch] shop removed stale kind=16 id=115
+[EconomyPatch] shop removed stale kind=16 id=116
+[EconomyPatch] shop removed stale kind=16 id=120
+[EconomyPatch] shop removed stale kind=16 id=122
+[EconomyPatch] shop removed stale kind=16 id=124
+[EconomyPatch] shop removed stale kind=16 id=126
+[EconomyPatch] shop removed stale kind=16 id=127
+[EconomyPatch] shop removed stale kind=16 id=128
+[EconomyPatch] shop removed stale kind=16 id=129
+[EconomyPatch] shop updated kind=16 id=205 gmprice=50000
+[EconomyPatch] shop updated kind=16 id=206 gmprice=50000
+[EconomyPatch] shop updated kind=16 id=207 gmprice=50000
+[EconomyPatch] shop updated kind=16 id=208 gmprice=50000
+[EconomyPatch] shop updated kind=16 id=209 gmprice=50000
+[EconomyPatch] shop updated kind=16 id=210 gmprice=50000
+[EconomyPatch] shop updated kind=16 id=211 gmprice=50000
+[EconomyPatch] shop added kind=5 id=3699 gmprice=1000
+[EconomyPatch] shop added kind=5 id=3703 gmprice=250000
+[EconomyPatch] shop added kind=5 id=3706 gmprice=300000
+[EconomyPatch] shop added kind=5 id=3729 gmprice=300000
+[EconomyPatch] shop added kind=5 id=3732 gmprice=300000
+[EconomyPatch] shop updated kind=0 id=38 rmprice=2000
+[EconomyPatch] shop added kind=0 id=39 rmprice=2000
+[EconomyPatch] shop added kind=4 id=1441 gmprice=200
+[EconomyPatch] shop added kind=4 id=1442 gmprice=200
+[EconomyPatch] shop added kind=4 id=1443 gmprice=200
+[EconomyPatch] shop added kind=4 id=1447 gmprice=200
+[EconomyPatch] shop added kind=4 id=1444 gmprice=200
+[EconomyPatch] shop added kind=4 id=1445 gmprice=200
+[EconomyPatch] shop added kind=4 id=1446 gmprice=200
+[EconomyPatch] shop updated kind=8 id=65 gmprice=450
+[EconomyPatch] shop updated kind=8 id=66 gmprice=450
+[EconomyPatch] fluid setting economy patch applied
+initSetting set_inital:ga2.setting.FluidSetting@4a481728
+[KWTManager] ui font scale off: 0 scaled faces
+[DisplayPatch] all Java resolution slots fixed at 1280x720
+PW CHECK file:-6105fcd2  in:-6105fcd2   size:6153
+[ColorGrade] startup preference=off (changes require restart)
+[Ultra] startup preference=off (changes require restart)
+[X64Scene] msaa request=0 (quality 0, conf cap 4)
+[VecBake] skip empty sha1=5f955c8421f98f9d328fb3facb97ab5e08fec536
+[VecBake] attached sha1=a4223086efdab7373e84169fbe944fc13e88b6cb frames=70 800x600 fps=30
+[VecBake] skip empty sha1=1d4f0b4f74ae652d5018abc5401839e2c15e6fcc
+[VecBake] attached sha1=2e20ea914dbc77326a58256d2e5392a33180d4f5 frames=90 512x128 fps=30
+[VecBake] attached sha1=3710bd200de8a12e64ed9995a967b5d0f57e7f70 frames=50 800x600 fps=30
+[VecBake] skip empty sha1=8021a661332778824e96afa48a701b1cd1c08737
+[VecBake] skip empty sha1=1c09c2ac89af12319213008f3f1b03e0ead1f8fb
+[VecBake] skip empty sha1=7d35a99ddac2be5e72402fa189e5085823849cf4
+[VecBake] skip empty sha1=b9b827f49fadfe242cd8746a9fc33810acf41b8a
+[VecBake] skip empty sha1=ea222516ce4bb2fcd3de8d45cfd9dfbbe9939afe
+[VecBake] skip empty sha1=3a69ef3ce2f7f097e0883de636b8e5e9a648759e
+[VecBake] skip empty sha1=23b3b3bb971e068501167bbe238ab36389239b87
+[VecBake] skip empty sha1=448f46252ed7b9e0b406eefe199013f916a243e5
+[VecBake] skip empty sha1=854863e2d52f9517fe16657a69295a02dd18dd82
+[VecBake] skip empty sha1=6b718135082b6ae902ca4927f4bfe1184f7a994f
+[VecBake] skip empty sha1=093ed954d2a0ecddef6d795e3d3b2f2851478dd2
+[VecBake] skip empty sha1=54493497835d3b95f2c26c1cedff8efe6947a543
+[VecBake] attached sha1=bbb1880b98ce5df7c5eec9e6929d5a7606c63eac frames=80 800x600 fps=30
+[VecBake] skip empty sha1=1574fe8f0400eeb7fc6622f46ab5e389bbe345b7
+[VecBake] skip empty sha1=789fb32cfb9720c0b219a20a1c0b8e3201b97fb7
+[VecBake] skip empty sha1=3b7ec0113bcf407e818944952196d6351a486cb1
+[VecBake] skip empty sha1=4fe926bf88f666699af54a46e4c9dd61416416c3
+[VecBake] skip empty sha1=fba38de93e8ff6a4934541ca143c3bc8fd62e9d5
+----- PIXELFORMAT ref:11 -----
+COLOR BITS:32(8,8,8),8
+DEPTH BITS:24
+STENCIL BITS:8
+[LWJGL] glfwInit ok monitor=1366x768 arch=amd64 - no glfwCreateWindow
+[LWJGL] createCapabilities ok arch=amd64 ktpraf=kgl2
+[X64Fullscreen] mode=window tier=1280x720
+false
+< GAnl-Thread > Start: accont="UA-31681671-11"
+[MemoryGuard] heap=30% uptime=30s arch=x64
+KWTStruct versionID:1
+[FrameStall] #1 ms=877 samples=1
+[FrameStall] #1 x1 RUNNABLE: kotori.kwt.Component.isEnabled(Component.java:200) < kotori.kwt.Component.isEnabled(Component.java:205) < kotori.kwt.KWTManager.moveCheck(KWTManager.java:704) < kotori.kwt.KWTManager.updateMouse(KWTManager.java:672) < kotori.kwt.KWTManager.process(KWTManager.java:335) < ga2.client.GetAmped2.process(GetAmped2.java:977) < ga2.client.GetAmped2.appmain(GetAmped2.java:562) < ga2.client.GetAmped2.main(GetAmped2.java:434) < com.nr.GA2.runMain(GA2.java:408) < com.nr.GA2.main(GA2.java:36) < sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) < sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) < sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) < java.lang.reflect.Method.invoke(Method.java:498)
+[FrameStall] #2 ms=1305 samples=2
+[FrameStall] #2 x2 BLOCKED: ga2.client.GetAmped2.process(GetAmped2.java:947) < ga2.client.GetAmped2.appmain(GetAmped2.java:562) < ga2.client.GetAmped2.main(GetAmped2.java:434) < com.nr.GA2.runMain(GA2.java:408) < com.nr.GA2.main(GA2.java:36) < sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) < sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) < sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) < java.lang.reflect.Method.invoke(Method.java:498) < java.lang.invoke.LambdaForm$DMH/401625763.invokeSpecial_L3_L(LambdaForm$DMH) < java.lang.invoke.LambdaForm$BMH/1529060733.reinvoke(LambdaForm$BMH) < java.lang.invoke.LambdaForm$MH/546718765.invokeExact_MT(LambdaForm$MH) < java.lang.invoke.MethodHandleImpl$BindCaller$T/836220863.invoke_V(MethodHandleImpl.java:1258) < java.lang.invoke.LambdaForm$DMH/396873410.invokeStatic_LL_L(LambdaForm$DMH)
+[FrameStall] #2 x1 RUNNABLE: java.io.WinNTFileSystem.list(Native Method) < java.io.File.normalizedList(File.java:1153) < java.io.File.listFiles(File.java:1246) < kotori.io.FileResource.loadList(FileResource.java:63) < kotori.io.Resource.load(Resource.java:106) < kotori.io.Resource.getList(Resource.java:99) < kotori.io.Resource.findList(Resource.java:146) < kotori.io.Resource.getResource(Resource.java:199) < kotori.io.FileResource.getResource(FileResource.java) < kotori.io.ComboResource.getResource(ComboResource.java) < kotori.util.ResourceManager.getResource(ResourceManager.java:43) < com.nr.UltraClient.prepare(UltraClient.java:62) < ga2.stage.StageConnector$SceneRegister.run(StageConnector.java:3713) < kotori.gfx.GLRegistry.update(GLRegistry.java:151)
+[FrameStall] #3 ms=1397 samples=3
+[FrameStall] #3 x1 RUNNABLE: java.io.FileInputStream.open0(Native Method) < java.io.FileInputStream.open(FileInputStream.java:195) < java.io.FileInputStream.<init>(FileInputStream.java:138) < kotori.io.FileResource.getInputStream(FileResource.java:31) < com.nr.Fishing2ViewConfig.read(Fishing2ViewConfig.java:1235) < com.nr.Fishing2ViewConfig.load(Fishing2ViewConfig.java:451) < com.nr.Fishing2View.loadConfig(Fishing2View.java:4087) < com.nr.Fishing2View.frame(Fishing2View.java:327) < com.nr.StageSceneHooks.frame(StageSceneHooks.java:80) < com.nr.StageSceneHooks$1.beforePaint(StageSceneHooks.java:62) < ga2.stage.ui.StageCanvas.paint(StageCanvas.java:120) < kotori.kwt.Component.paintComponent(Component.java:595) < kotori.kwt.Container$ComponentEntry.paint(Container.java:1534) < kotori.kwt.Container.paint(Container.java:1058)
+[FrameStall] #3 x1 RUNNABLE: java.util.zip.ZipFile.read(Native Method) < java.util.zip.ZipFile.access$1400(ZipFile.java:61) < java.util.zip.ZipFile$ZipFileInputStream.read(ZipFile.java:742) < java.util.zip.ZipFile$ZipFileInflaterInputStream.fill(ZipFile.java:442) < java.util.zip.InflaterInputStream.read(InflaterInputStream.java:158) < sun.misc.Resource.getBytes(Resource.java:124) < sun.misc.URLClassPath$JarLoader$2.getBytes(URLClassPath.java:1003) < java.net.URLClassLoader.defineClass(URLClassLoader.java:468) < java.net.URLClassLoader.access$100(URLClassLoader.java:74) < java.net.URLClassLoader$1.run(URLClassLoader.java:369) < java.net.URLClassLoader$1.run(URLClassLoader.java:363) < java.security.AccessController.doPrivileged(Native Method) < java.net.URLClassLoader.findClass(URLClassLoader.java:362) < java.lang.ClassLoader.loadClass(ClassLoader.java:418)
+[FrameStall] #3 x1 RUNNABLE: kotori.gfx.font.SystemFont.n_createCache(Native Method) < kotori.gfx.font.SystemFont$SystemFontCharacter.createCache(SystemFont.java:144) < kotori.gfx.font.BufferedFont.allocChar(BufferedFont.java:229) < kotori.gfx.font.BufferedFont$BufferedCharacter.prepare(BufferedFont.java:366) < kotori.gfx.font.BufferedFont.draw(BufferedFont.java:126) < kotori.kwt.KWTGraphics.drawString(KWTGraphics.java:395) < kotori.kwt.TextFigure.drawString(TextFigure.java:448) < kotori.kwt.TextFigure.paint(TextFigure.java:393) < kotori.kwt.TextFigure.paint(TextFigure.java:378) < kotori.kwt.Container$FigureEntry.paint(Container.java:1678) < kotori.kwt.Container.paint(Container.java:1058) < kotori.kwt.Component.paintComponent(Component.java:595) < kotori.kwt.Container$ComponentEntry.paint(Container.java:1534) < kotori.kwt.Container.paint(Container.java:1058)
+[FrameStall] #4 ms=636 samples=1
+[FrameStall] #4 x1 RUNNABLE: kotori.app.win32.WinConsole.n_swapBuffers(Native Method) < kotori.app.win32.WinConsole.swapBuffers(WinConsole.java:326) < kotori.kwt.KWTManager.paint(KWTManager.java:447) < kotori.kwt.KWTManager.process(KWTManager.java:363) < ga2.client.GetAmped2.process(GetAmped2.java:977) < ga2.client.GetAmped2.appmain(GetAmped2.java:562) < ga2.client.GetAmped2.main(GetAmped2.java:434) < com.nr.GA2.runMain(GA2.java:408) < com.nr.GA2.main(GA2.java:36) < sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) < sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) < sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) < java.lang.reflect.Method.invoke(Method.java:498) < java.lang.invoke.LambdaForm$DMH/401625763.invokeSpecial_L3_L(LambdaForm$DMH)
+[FrameStall] #5 ms=3571 samples=5
+[FrameStall] #5 x6 BLOCKED: ga2.client.GetAmped2.process(GetAmped2.java:947) < ga2.client.GetAmped2.appmain(GetAmped2.java:562) < ga2.client.GetAmped2.main(GetAmped2.java:434) < com.nr.GA2.runMain(GA2.java:408) < com.nr.GA2.main(GA2.java:36) < sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) < sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) < sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) < java.lang.reflect.Method.invoke(Method.java:498) < java.lang.invoke.LambdaForm$DMH/401625763.invokeSpecial_L3_L(LambdaForm$DMH) < java.lang.invoke.LambdaForm$BMH/1529060733.reinvoke(LambdaForm$BMH) < java.lang.invoke.LambdaForm$MH/546718765.invokeExact_MT(LambdaForm$MH) < java.lang.invoke.MethodHandleImpl$BindCaller$T/836220863.invoke_V(MethodHandleImpl.java:1258) < java.lang.invoke.LambdaForm$DMH/396873410.invokeStatic_LL_L(LambdaForm$DMH)
+[FrameStall] #5 x1 RUNNABLE: java.lang.ClassLoader.findBootstrapClass(Native Method) < java.lang.ClassLoader.findBootstrapClassOrNull(ClassLoader.java:1008) < java.lang.ClassLoader.loadClass(ClassLoader.java:407) < java.lang.ClassLoader.loadClass(ClassLoader.java:405) < sun.misc.Launcher$AppClassLoader.loadClass(Launcher.java:352) < java.lang.ClassLoader.loadClass(ClassLoader.java:351) < java.util.ResourceBundle$Control.newBundle(ResourceBundle.java:2657) < java.util.ResourceBundle.loadBundle(ResourceBundle.java:1518) < java.util.ResourceBundle.findBundle(ResourceBundle.java:1482) < java.util.ResourceBundle.getBundleImpl(ResourceBundle.java:1370) < java.util.ResourceBundle.getBundle(ResourceBundle.java:1308) < java.awt.Toolkit$5.run(Toolkit.java:1654) < java.awt.Toolkit$5.run(Toolkit.java:1650) < java.security.AccessController.doPrivileged(Native Method)
+[FrameStall] #5 x1 RUNNABLE: java.lang.Class.getDeclaredMethods0(Native Method) < java.lang.Class.privateGetDeclaredMethods(Class.java:2701) < java.lang.Class.privateGetMethodRecursive(Class.java:3048) < java.lang.Class.getMethod0(Class.java:3018) < java.lang.Class.getMethod(Class.java:1784) < javax.imageio.ImageIO.<clinit>(ImageIO.java:664) < com.nr.SkinJpegDecoder.toArrayGLImage(SkinJpegDecoder.java:30) < kotori.gfx.img.JpegGLImage.toArrayGLImage(JpegGLImage.java) < kotori.gfx.img.JpegGLImage.texImage(JpegGLImage.java:102) < kotori.gfx.img.GLImage.texImage(GLImage.java:470) < kotori.gfx.img.AbstractTexture._texImage(AbstractTexture.java:119) < kotori.gfx.img.ResourceTexture._texImage(ResourceTexture.java:58) < kotori.gfx.img.AbstractTexture.texImage(AbstractTexture.java:70) < kotori.gfx.img.AbstractTexture.register(AbstractTexture.java:59)
+[FrameStall] #5 x1 RUNNABLE: java.awt.color.ICC_Profile.getStandardProfile(ICC_Profile.java:930) < java.awt.color.ICC_Profile.getDeferredInstance(ICC_Profile.java:1060) < java.awt.color.ICC_Profile.getInstance(ICC_Profile.java:849) < java.awt.color.ColorSpace.getInstance(ColorSpace.java:298) < java.awt.color.ICC_ColorSpace.fromRGB(ICC_ColorSpace.java:228) < com.sun.imageio.plugins.jpeg.JPEGImageReader.setImageData(JPEGImageReader.java:713) < com.sun.imageio.plugins.jpeg.JPEGImageReader.readImageHeader(Native Method) < com.sun.imageio.plugins.jpeg.JPEGImageReader.readNativeHeader(JPEGImageReader.java:628) < com.sun.imageio.plugins.jpeg.JPEGImageReader.checkTablesOnly(JPEGImageReader.java:347) < com.sun.imageio.plugins.jpeg.JPEGImageReader.gotoImage(JPEGImageReader.java:495) < com.sun.imageio.plugins.jpeg.JPEGImageReader.readHeader(JPEGImageReader.java:621) < com.sun.imageio.plugins.jpeg.JPEGImageReader.readInternal(JPEGImageReader.java:1078) < com.sun.imageio.plugins.jpeg.JPEGImageReader.read(JPEGImageReader.java:1058) < javax.imageio.ImageReader.read(ImageReader.java:939)
+[FrameStall] #5 x1 RUNNABLE: sun.java2d.cmm.lcms.LCMS.colorConvert(Native Method) < sun.java2d.cmm.lcms.LCMSTransform.doTransform(LCMSTransform.java:161) < sun.java2d.cmm.lcms.LCMSTransform.colorConvert(LCMSTransform.java:467) < java.awt.image.ColorConvertOp.filter(ColorConvertOp.java:571) < com.sun.imageio.plugins.jpeg.JPEGImageReader.acceptPixels(JPEGImageReader.java:1295) < com.sun.imageio.plugins.jpeg.JPEGImageReader.readImage(Native Method) < com.sun.imageio.plugins.jpeg.JPEGImageReader.readInternal(JPEGImageReader.java:1262) < com.sun.imageio.plugins.jpeg.JPEGImageReader.read(JPEGImageReader.java:1058) < javax.imageio.ImageReader.read(ImageReader.java:939) < com.nr.SkinJpegDecoder.toArrayGLImage(SkinJpegDecoder.java:43) < kotori.gfx.img.JpegGLImage.toArrayGLImage(JpegGLImage.java) < kotori.gfx.img.JpegGLImage.texImage(JpegGLImage.java:102) < kotori.gfx.img.GLImage.texImage(GLImage.java:470) < kotori.gfx.img.AbstractTexture._texImage(AbstractTexture.java:119)
+[FrameStall] #6 ms=639 samples=1
+[FrameStall] #6 x1 RUNNABLE: java.io.WinNTFileSystem.delete0(Native Method) < java.io.WinNTFileSystem.delete(WinNTFileSystem.java:620) < java.io.File.delete(File.java:1052) < javax.imageio.stream.FileCacheImageInputStream$StreamDisposerRecord.dispose(FileCacheImageInputStream.java:286) < javax.imageio.stream.FileCacheImageInputStream.close(FileCacheImageInputStream.java:251) < com.nr.SkinJpegDecoder.toArrayGLImage(SkinJpegDecoder.java:66) < kotori.gfx.img.JpegGLImage.toArrayGLImage(JpegGLImage.java) < kotori.gfx.img.JpegGLImage.texImage(JpegGLImage.java:102) < kotori.gfx.img.GLImage.texImage(GLImage.java:470) < kotori.gfx.img.AbstractTexture._texImage(AbstractTexture.java:119) < kotori.gfx.img.ResourceTexture._texImage(ResourceTexture.java:58) < kotori.gfx.img.AbstractTexture.texImage(AbstractTexture.java:70) < kotori.gfx.img.AbstractTexture.register(AbstractTexture.java:59) < kotori.gfx.img.AbstractTexture.register(AbstractTexture.java:48)
+[FrameStall] #7 ms=553 samples=1
+[FrameStall] #7 x1 RUNNABLE: kotori.gfx.GLGraphics.n_kglAlphaFunc(Native Method) < kotori.gfx.GLGraphics.kglAlphaFunc(GLGraphics.java:73) < kotori.kwt.KWTGraphics.kglAlphaFunc(KWTGraphics.java:468) < ga2.gfx.AmpedScene.drawTransparents(AmpedScene.java:829) < kotori.gfx.Scene.draw(Scene.java:536) < ga2.gfx.AmpedScene.draw(AmpedScene.java:385) < ga2.stage.ui.StageCanvas.paint(StageCanvas.java:142) < kotori.kwt.Component.paintComponent(Component.java:595) < kotori.kwt.Container$ComponentEntry.paint(Container.java:1534) < kotori.kwt.Container.paint(Container.java:1058) < ga2.stage.ui.StagePanel.paint(StagePanel.java:399) < kotori.kwt.Component.paintComponent(Component.java:595) < kotori.kwt.Container$ComponentEntry.paint(Container.java:1534) < kotori.kwt.Container.paint(Container.java:1058)
+[FrameStall] #8 ms=1233 samples=2
+[FrameStall] #8 x1 RUNNABLE: kotori.ksg.SoundBank.<clinit>(SoundBank.java:14) < kotori.ksg.tracker.KSGTrackerData.pasteSong(KSGTrackerData.java:192) < ga2.client.BGMManager.toTrackerData(BGMManager.java:84) < ga2.client.BGMManager.playBGM(BGMManager.java:54) < ga2.client.BGMManager.playBGM(BGMManager.java:31) < ga2.stage.AmpedScript.playBGM(AmpedScript.java:924) < sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) < sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) < sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) < java.lang.reflect.Method.invoke(Method.java:498) < kotori.scp.KFrame.exec(KFrame.java:1180) < kotori.scp.KFrame.exec(KFrame.java:128) < ga2.stage.AmpedModel.update(AmpedModel.java:274) < ga2.stage.StagePartsModel.update(StagePartsModel.java:284)
+[FrameStall] #8 x1 RUNNABLE: java.util.zip.ZipFile.read(Native Method) < java.util.zip.ZipFile.access$1400(ZipFile.java:61) < java.util.zip.ZipFile$ZipFileInputStream.read(ZipFile.java:742) < java.util.zip.ZipFile$ZipFileInflaterInputStream.fill(ZipFile.java:442) < java.util.zip.InflaterInputStream.read(InflaterInputStream.java:158) < sun.misc.Resource.getBytes(Resource.java:124) < sun.misc.URLClassPath$JarLoader$2.getBytes(URLClassPath.java:1003) < java.net.URLClassLoader.defineClass(URLClassLoader.java:468) < java.net.URLClassLoader.access$100(URLClassLoader.java:74) < java.net.URLClassLoader$1.run(URLClassLoader.java:369) < java.net.URLClassLoader$1.run(URLClassLoader.java:363) < java.security.AccessController.doPrivileged(Native Method) < java.net.URLClassLoader.findClass(URLClassLoader.java:362) < java.lang.ClassLoader.loadClass(ClassLoader.java:418)
+[SessionEnd] uptime=193s arch=x64 reason=clean
+[SessionStart] 2026-12-22 00:24:46 arch=x64 mode=2 java=1.8.0_502
+[X64Ortho] kglOrtho uses Mac GL bounds (no D3D +0.5 half-pixel)
+[X64Ortho] GLGraphics left open for LwjglGlBootstrap.toClass()
+[LWJGL] GLGraphics toClass hook+thunks arch=amd64
+[AccsModel] registered
+[AccsSkinSkill] UserInfo skin skill check + UserItems skin-token hide hooked
+[AccsSkinTech] StagePlayerData.addTech skin filter hooked
+[AccsSkinEquip] PartsSelectHandler accsskin slot + MixSelectPanel skin tokens hooked
+[WingmanShot] SoundHook 203 lazy /accs/soldier_skin/shot.snd
+[ValentineHit] SoundManager 36 lazy /accs/large_axe_valentine/hit.snd
+[SurgeAnchorBind] IncreaseMP2 view-accs remap hooked
+[SkinJpegPatch] JpegGLImage.toArrayGLImage rerouted to ImageIO+BGR
+[SkinJpegPatch] ga2.data.PlayerSkinCipherData.optimizeImage rerouted to ImageIO
+[SkinJpegPatch] ga2.data.PlayerSkinData.optimizeImage rerouted to ImageIO
+[SkinJpegPatch] CharacterSnapshot encode rerouted to ImageIO
+[SkinHd] cipher bodypts hooks applied
+[RepackedClasses] classes.jar repacked — skipping runtime bytecode patchers
+[HwIdX64] n_getHWID -> Java MAC fallback
+[WinYield] WinConsole.yield -> pace fps_cap=120 (x64)
+[LWJGL] WinConsole.makeCurrent hook arch=amd64
+[SceneQuality] registered
+[VecBake] d3dprj Z remap off (OpenGL NDC)
+[VecBake] x64 VecMovie bake hooks applied
+[X64Hit] PlayerModel.sendEvent attack trace log=false
+[DpiAware] SetProcessDPIAware ok (legacy system DPI)
+[MemoryGuard] watchdog started intervalMs=30000
+[GraphicsProbe] kgl2.dll present size=610304 — WGL path
+[RenderScale] pref=off published (ga2.kgl.renderscale=off)
+[ScreenShake] strength=0
+[GlGuard] GLArray native serialization on
+[GA2] charset=windows-1252
+[RoomCapacity] provider registered: OracleRaid capacity (flags)
+[StagePanelRegistry] provider registered: OracleRaidRoomPanel
+[OracleRaidRoom] client registrations installed
+[RoomCapacity] provider registered: Kart capacity (flags)
+[SafeGraphics] Java logical 1280x720; UI scale 1x
+[UiScale] config enabled=false debug=false base=1280x720 combat_ui=1.15
+[UiScalePatch] ui scale skipped (conf off or safegraphics)
+[LowSpec] config enabled=false
+[Settings1080] settings panel hooks applied
+[EndlessWaveExit] ExitRoomListener retire hook applied (MatchingEvent 112)
+[StageChatPatch] stage /ff and dev /lv /fl /next /tp /kill /god /revive chat commands hooked
+[GmMenuHide] applied
+[ExpeditionDraftClient] PlayerModel restore hook skipped (already frozen)
+[ExpeditionDraftClient] draft client receive hook applied (MatchingEvent 113-120)
+[SafeGatRoom] F9 and room-29 panorama hooks applied
+[LoungePanel] lounge panel ready (MyRoom via SafeGat)
+[TableGames] client ready tables=off
+[GuardianDungeonUi] ArcadeStagePanel denied-episode filter and EP900 party-gauge hooked
+[BattlePass] UI shell: Pass / Missions / Season tabs
+[BattlePass] RPC registered get_battle_pass=91050 claim_battle_pass_level=91051 buy_battle_pass_level=91052 buy_battle_pass_premium=91053 claim_battle_pass_all=91054 reroll_battle_pass_mission=91055
+[GuardianList] GuardianListPanel episode bounds guard applied
+[OutbreakTourList] TournamentListPanel outbreak tour guard applied
+[GachaPlace] Stage.addItem place hook
+[StageCrash] Stage.processCountDown crash guard applied
+[StageCrash] ga2.stage.Stage already loaded
+[StageCrash] Stage class hooks finalized
+[OutbreakMakeRoom] applied
+[Patch] CharaMakingPanel remote channel OK handler applied
+[Patch] TradeWindow client hooks applied
+[MatchRewardPopup] TopPanel.updateFrame flush hook inserted
+[Patch] Trade rank lock applied on TopPanel.processPlayerMenu
+[ClientDisplay] registered
+[Patch] Channel address hooks applied (session and stage link use source seams)
+[StageLink] registered
+[AvatarSkinGuard] avatar skin guard applied
+[SkinDisplay] equip-skin-map installed
+[EquipPreview] equip status guards applied
+[MemReclaimPatcher] ShutterManager hooks applied (validated transition reclaim + event scene flow)
+[TalkScriptPatch] talk translate + Kathy quest talk hooked
+[EventFlow] registered
+[EventSceneFlow] EventScene flow hooks applied
+[LabMenuPatch] lab menu choice filter hooked
+[StageExitFlow] AmpedDialog.showErrorDialog exit retry hook applied
+[GA2] Friend profile (modder + remote fixes)
+[Patch] classes.jar repacked — skipping SkinBBS bytecode patchers
+[EconomyPatch] ShopData.Item.getID kind=16 returns voiceset id
+[GachaServerPatch] FluidSetting hooks + ChannelServer cache applied (serverGacha=true serverEvents=true)
+[GachaClientPatch] normal gacha GET badge hook applied
+[GachaPlace] mix machine place hooks applied pos=(7,0.76,-2.62) dir=180
+[Patch] GameSetting calendar coverage hook applied (via SkinBBSPatcher)
+[CalendarClientPatch] calendar UI icon preview hooks applied (info panel + day grid)
+[MatchRewardPopup] RPC registered match_bonus_popup=91030
+[TableGames] RPC registered table_sit=91049 table_state=91047 table_chat=91048
+[GameCenter] RPC registered cashier=91180..91182
+[LanConfigRpc] RPC registered get_lan_config=91001 get_lan_gacha_snapshot=91003
+[HideSeek] StageCanvas controller/name source seam registered
+[ActionButton] action registered: com.nr.HalloweenMiningInput$1
+[StageSceneHooks] listener registered: com.nr.HalloweenMiningClientPatcher$RockListener
+[StageSceneHooks] StageCanvas.paint/StageClient.clear source seam registered
+[HalloweenMiningView] rock view registered on StageSceneHooks (paint/clear)
+[ActionButton] panel overlay registered: com.nr.Fishing2ClientPatcher$1
+[Fishing2] overlay registered
+[StageSceneHooks] listener registered: com.nr.Fishing2View
+[Fishing2] view registered
+[StageSceneHooks] listener registered: com.nr.HubRain
+[Fishing2] hub rain registered
+[StageSceneHooks] listener registered: com.nr.HubNightLight
+[StageSceneHooks] listener registered: com.nr.HubNightLights
+[Fishing2] hub night registered
+[CatchDisplay] owner click seam registered feature=aquarium
+[Fishing2] notice hook registered (rare-catch announcement)
+[StageSceneHooks] listener registered: com.nr.PetFollow
+[PetNames] name tags registered
+[Pets] client ready (follow drawing, emote mirroring)
+[GameCenterSit] seat hook registered (Game Center stools, campfire face-in)
+[SkinDisplay] PlayerAvatorView frozen
+[SkinDisplay] display-only skin draw + cache gates applied
+[IdentityGate] skipped (dev)
+ENTRANCE IP = 127.0.0.1:9000
+[GA2] ENTRANCE IP = 127.0.0.1:9000
+[ClientArchive] lang=en from bin/lang/en
+[ClientArchive] archive_ext=gtz2 — engine paths remap .kxr
+[ArchiveExtPatch] archive paths use .gtz2
+[TitleScenePatch] title panel path uses LAF dimensions
+[MapFlowPatch] DestinationBoard updateFrame hook applied
+[Ep900MaxMp] max MP hook registered
+[Vehicle] channel 91470 routed through the stage-message owner
+[Vehicle] client hook registered
+[ActionButton] panel overlay registered: com.nr.VehicleOverlay$2
+[BossContractValkClient] direct source presentation hooks registered
+[RoomCapacity] RoomCapacityHook registered (EpisodeList)
+[StagePanelRegistry] StagePanelHook registered (StageConnector.panelSetup)
+[OracleRaidClient] ItemHitHook registered (Archive Cube hit sound)
+[DevCmd] channel on F:\Ga2VN\devcmd
+[CmdRouter] client ids=16 rewriters=1
+[StageSceneHooks] listener registered: com.nr.SceneLightingClient
+[SceneLighting] startup requested=0 effective=0 (source launcher.settings)
+[StageUi] registered
+[StagePanelUi] registered
+[LoungeUi] registered
+[newt] loaded 0.1.0 abi=1
+[LWJGL] createCapabilities: no current GL yet - will retry
+no GPK : java.lang.UnsatisfiedLinkError: ga2.client.SDOAClient.openGPK()V
+not bind port
+CONTROLLERS : 0
+[LogNoise] repeated/queue-full lines suppressed=2
+PW CHECK file:2dc4dc  in:2dc4dc   size:456889677
+[newt] piece=kxr impl=rust
+PW CHECK file:2dc4dc  in:2dc4dc   size:155503614
+PW CHECK file:2dc4dc  in:2dc4dc   size:510364080
+PW CHECK file:2dc4dc  in:2dc4dc   size:72790492
+PW CHECK file:2dc4dc  in:2dc4dc   size:69160112
+[MOUNT] Extracted_Updates terpasang
+PW CHECK file:34b64e  in:34b64e   size:11752858
+[LOUNGE-TYPE] [Ljava.lang.Object; len=14
+[NPC-INJECT] New City NPCs ready (npc.len=9151)
+[GameCenterFlags] enabled=true lounge=15
+[OracleRaid] flags enabled=true max=6 sound=0
+[VoiceBake] baked custom voices length 201->212 furina=201 msphien=202 anhtinh=203 dio=204 pekora=210
+[MoveLever] rules loaded (movelevers + ep900 gear): 537 rows, 537 with grants, 534 combined, 0 skipped
+[BakedGs] gs.kxr calendar baked — skipping runtime CalendarPatcher
+[SeasonalMarket] none lounges=1 stage=/stage/lounge/market.sd2
+[AbgGatStage] stadium lounges=1 stage=/stage/lounge/stadium.sd2
+[GatPlusRows] client rows=7 open=0 stageTbl=55 sharedToursReset=0 sig=56-57-58-59-60-61-62-
+[Stormbreak] picker=0:63+;1:57+;3:56+;4:57+;5:57+;6:56+;7:57+;8:56+;9:57+; enabled=true
+[OracleArenaLighting] light installed at 19
+[OracleRaid] oracle bomb vehicle[110] registered path=/item/oracle_bomb/oracle_bomb.scm (copy of vehicle[1])
+[DirectTradePatch] direct_trade=on trademode=1 global_shop=off
+[EconomyPatch] bingo slot=0 medals 1->5
+[EconomyPatch] bingo slot=1 medals 2->10
+[EconomyPatch] bingo slot=2 medals 3->15
+[EconomyPatch] bingo slot=3 medals 5->25
+[EconomyPatch] bingo slot=4 medals 8->40
+[EconomyPatch] bingo slot=5 medals 10->50
+[EconomyPatch] game setting economy patch applied slots=6
+[TournamentEmblem] injected 18 emblems idx=107-109,143-144,236-239,245-253 lang=en scorerate=230 kind=5 sample=Kurone the 1vs1 Champ
+[EndlessWaveEmblem] injected emblems idx=125-139 lang=en sample=Bafa Chain Solo TOP 1
+[DungeonSkillExpedition] retune id=55 abilitylevel=4 val 400->700
+[DungeonSkillExpedition] retune id=60 abilitylevel=4 val 400->700
+[DungeonSkillExpedition] retune id=65 abilitylevel=4 val 400->700
+[DungeonSkillExpedition] retune id=70 abilitylevel=4 val 400->700
+[DungeonSkillExpedition] retune id=74 abilitylevel=3 val 400->600
+[DungeonSkillExpedition] retune id=75 abilitylevel=4 val 400->700
+[DungeonSkillExpedition] unlocked=9 retuned=6 (Lv5 POWER + Bomber; full type-25 stub scan; retail vals + stock recipes)
+[EndlessWaveDrop] regular pool invalid (empty) — using built-in defaults
+[EndlessWaveDrop] milestone pool invalid (empty) — using built-in defaults
+[EndlessWave] drop tables ready tierLottery=T2-0.25 T5=0.005 depthRef=30 rarityHalf=30 currencyBias=2.5 currencyMult=1.0 monsterDrop=true monsterDiv=200 monsterChance=0.005 chaseLottery=true fallbackReg=true fallbackMile=true
+[EndlessWave] feature enabled=true (always-on prod)
+[EndlessWave] ruin pools episode=244 bosses=22 normals=20 (capped max=22) swapPct=35
+[EndlessWave] merged milestone bosses=22 (conf=10 ruin=22)
+[EndlessWave] ep900 private catalog dungeon=900 normals=67 bosses=22 ids=3900-3999 fp=da1b5a79
+[EndlessWave] injected episode=900 source=241 stage=900,0 timeattack=false dungeonFloors=30 weeklyType=15 emblems=118/119 ruinBosses=22 ruinNormals=67 ruinSwapPct=35
+[LogNoise] repeated/queue-full lines suppressed=1
+[EndlessWave] regular pool failed catalog filter — defaults
+[EndlessWave] milestone pool failed catalog filter — defaults
+[EndlessWave] drop tables catalog-validated maxTier=4 skill20=15 skill50=15 skillcard=15 currencyMult=1.0 monsterDrop=true monsterDiv=200 monsterPool=true fallbackReg=false fallbackMile=false
+[OutbreakTour] injected FFA tour id=10 name=Outbreak players=4-8
+[OutbreakTour] injected ABG tour id=14 name=Amped Battle Ground players=6-8
+[Getz2Token] minted eventitem[83] Getz2 Token
+[Getz2Scrap] minted eventitem[84] Getz2 Scrap
+[HalloweenMiningItems] minted mat 2085-2087
+[FairyGacha] exchange patched lists=22 price=115 prizes=25
+[CalendarExchange] tiers=3 stacks=15
+[SettingGate] repatch epoch=0 reason=gs-identity
+[HUB-HOOK] hubDistrict=com.nr.HubDistrictClient@5cbd94b2
+[HUB-LOUNGE16] ga2.data.LoungeData@6824b913
+[HUB-DEST] {destination.photo=res:/stage/seasonal/expandable_hub/icon/placeimage_expandablehub.agi, destination.name_vi=res:/stage/seasonal/expandable_hub/icon/placebannername_expandablehub_vi.agi, destination.offset=159,2, destination.icon=res:/stage/seasonal/expandable_hub/icon/expandablehub.agi, destination.banner=res:/stage/seasonal/expandable_hub/icon/placebanner_expandablehub.agi, destination.mapicon=30,115, destination.chara=res:/stage/seasonal/expandable_hub/icon/s_dolores_n.agi, destination.template=list_boss, destination.mapicon_size=30, destination.name_en=res:/stage/seasonal/expandable_hub/icon/placebannername_expandablehub_en.agi, destination.occupied=list_valshark, destination.anchor=list_boss, destination.offset_alt=0,85}
+[LANPLAY-CLIENT] before=false
+[EP900-CLIENT] isCapable=true
+PW CHECK file:5b014de2  in:34b64e   size:151228
+[DirectTradePatch] roten_stalls=off
+[EconomyPatch] shop id=11 num=1 rmprice 50->1000
+[EconomyPatch] shop id=13 num=1 rmprice 250->3000
+[EconomyPatch] shop added kind=8 id=71 rmprice=200
+[EconomyPatch] shop added kind=8 id=9000 rmprice=100
+[EconomyPatch] shop removed stale kind=16 id=204
+[EconomyPatch] shop removed stale kind=16 id=203
+[EconomyPatch] shop removed stale kind=16 id=202
+[EconomyPatch] shop removed stale kind=16 id=201
+[EconomyPatch] shop removed stale kind=16 id=1
+[EconomyPatch] shop removed stale kind=16 id=2
+[EconomyPatch] shop removed stale kind=16 id=3
+[EconomyPatch] shop removed stale kind=16 id=4
+[EconomyPatch] shop removed stale kind=16 id=5
+[EconomyPatch] shop removed stale kind=16 id=6
+[EconomyPatch] shop removed stale kind=16 id=7
+[EconomyPatch] shop removed stale kind=16 id=8
+[EconomyPatch] shop removed stale kind=16 id=9
+[EconomyPatch] shop removed stale kind=16 id=10
+[EconomyPatch] shop removed stale kind=16 id=11
+[EconomyPatch] shop removed stale kind=16 id=12
+[EconomyPatch] shop removed stale kind=16 id=13
+[EconomyPatch] shop removed stale kind=16 id=14
+[EconomyPatch] shop removed stale kind=16 id=51
+[EconomyPatch] shop removed stale kind=16 id=52
+[EconomyPatch] shop removed stale kind=16 id=53
+[EconomyPatch] shop removed stale kind=16 id=54
+[EconomyPatch] shop removed stale kind=16 id=90
+[EconomyPatch] shop removed stale kind=16 id=91
+[EconomyPatch] shop removed stale kind=16 id=99
+[EconomyPatch] shop removed stale kind=16 id=101
+[EconomyPatch] shop removed stale kind=16 id=102
+[EconomyPatch] shop removed stale kind=16 id=103
+[EconomyPatch] shop removed stale kind=16 id=104
+[EconomyPatch] shop removed stale kind=16 id=106
+[EconomyPatch] shop removed stale kind=16 id=108
+[EconomyPatch] shop removed stale kind=16 id=112
+[EconomyPatch] shop removed stale kind=16 id=114
+[EconomyPatch] shop removed stale kind=16 id=115
+[EconomyPatch] shop removed stale kind=16 id=116
+[EconomyPatch] shop removed stale kind=16 id=120
+[EconomyPatch] shop removed stale kind=16 id=122
+[EconomyPatch] shop removed stale kind=16 id=124
+[EconomyPatch] shop removed stale kind=16 id=126
+[EconomyPatch] shop removed stale kind=16 id=127
+[EconomyPatch] shop removed stale kind=16 id=128
+[EconomyPatch] shop removed stale kind=16 id=129
+[EconomyPatch] shop updated kind=16 id=205 gmprice=50000
+[EconomyPatch] shop updated kind=16 id=206 gmprice=50000
+[EconomyPatch] shop updated kind=16 id=207 gmprice=50000
+[EconomyPatch] shop updated kind=16 id=208 gmprice=50000
+[EconomyPatch] shop updated kind=16 id=209 gmprice=50000
+[EconomyPatch] shop updated kind=16 id=210 gmprice=50000
+[EconomyPatch] shop updated kind=16 id=211 gmprice=50000
+[EconomyPatch] shop added kind=5 id=3699 gmprice=1000
+[EconomyPatch] shop added kind=5 id=3703 gmprice=250000
+[EconomyPatch] shop added kind=5 id=3706 gmprice=300000
+[EconomyPatch] shop added kind=5 id=3729 gmprice=300000
+[EconomyPatch] shop added kind=5 id=3732 gmprice=300000
+[EconomyPatch] shop updated kind=0 id=38 rmprice=2000
+[EconomyPatch] shop added kind=0 id=39 rmprice=2000
+[EconomyPatch] shop added kind=4 id=1441 gmprice=200
+[EconomyPatch] shop added kind=4 id=1442 gmprice=200
+[EconomyPatch] shop added kind=4 id=1443 gmprice=200
+[EconomyPatch] shop added kind=4 id=1447 gmprice=200
+[EconomyPatch] shop added kind=4 id=1444 gmprice=200
+[EconomyPatch] shop added kind=4 id=1445 gmprice=200
+[EconomyPatch] shop added kind=4 id=1446 gmprice=200
+[EconomyPatch] shop updated kind=8 id=65 gmprice=450
+[EconomyPatch] shop updated kind=8 id=66 gmprice=450
+[EconomyPatch] fluid setting economy patch applied
+initSetting set_inital:ga2.setting.FluidSetting@4a481728
+[KWTManager] ui font scale off: 0 scaled faces
+[DisplayPatch] all Java resolution slots fixed at 1280x720
+PW CHECK file:-6105fcd2  in:-6105fcd2   size:6153
+[ColorGrade] startup preference=off (changes require restart)
+[Ultra] startup preference=off (changes require restart)
+[X64Scene] msaa request=0 (quality 0, conf cap 4)
+[VecBake] skip empty sha1=5f955c8421f98f9d328fb3facb97ab5e08fec536
+[VecBake] attached sha1=a4223086efdab7373e84169fbe944fc13e88b6cb frames=70 800x600 fps=30
+[VecBake] skip empty sha1=1d4f0b4f74ae652d5018abc5401839e2c15e6fcc
+[VecBake] attached sha1=2e20ea914dbc77326a58256d2e5392a33180d4f5 frames=90 512x128 fps=30
+[VecBake] attached sha1=3710bd200de8a12e64ed9995a967b5d0f57e7f70 frames=50 800x600 fps=30
+[VecBake] skip empty sha1=8021a661332778824e96afa48a701b1cd1c08737
+[VecBake] skip empty sha1=1c09c2ac89af12319213008f3f1b03e0ead1f8fb
+[VecBake] skip empty sha1=7d35a99ddac2be5e72402fa189e5085823849cf4
+[VecBake] skip empty sha1=b9b827f49fadfe242cd8746a9fc33810acf41b8a
+[VecBake] skip empty sha1=ea222516ce4bb2fcd3de8d45cfd9dfbbe9939afe
+[VecBake] skip empty sha1=3a69ef3ce2f7f097e0883de636b8e5e9a648759e
+[VecBake] skip empty sha1=23b3b3bb971e068501167bbe238ab36389239b87
+[VecBake] skip empty sha1=448f46252ed7b9e0b406eefe199013f916a243e5
+[VecBake] skip empty sha1=854863e2d52f9517fe16657a69295a02dd18dd82
+[VecBake] skip empty sha1=6b718135082b6ae902ca4927f4bfe1184f7a994f
+[VecBake] skip empty sha1=093ed954d2a0ecddef6d795e3d3b2f2851478dd2
+[VecBake] skip empty sha1=54493497835d3b95f2c26c1cedff8efe6947a543
+[VecBake] attached sha1=bbb1880b98ce5df7c5eec9e6929d5a7606c63eac frames=80 800x600 fps=30
+[VecBake] skip empty sha1=1574fe8f0400eeb7fc6622f46ab5e389bbe345b7
+[VecBake] skip empty sha1=789fb32cfb9720c0b219a20a1c0b8e3201b97fb7
+[VecBake] skip empty sha1=3b7ec0113bcf407e818944952196d6351a486cb1
+[VecBake] skip empty sha1=4fe926bf88f666699af54a46e4c9dd61416416c3
+[VecBake] skip empty sha1=fba38de93e8ff6a4934541ca143c3bc8fd62e9d5
+----- PIXELFORMAT ref:11 -----
+COLOR BITS:32(8,8,8),8
+DEPTH BITS:24
+STENCIL BITS:8
+[LWJGL] glfwInit ok monitor=1366x768 arch=amd64 - no glfwCreateWindow
+[LWJGL] createCapabilities ok arch=amd64 ktpraf=kgl2
+[X64Fullscreen] mode=window tier=1280x720
+false
+< GAnl-Thread > Start: accont="UA-31681671-11"
+KWTStruct versionID:1
+[FrameStall] #1 ms=1865 samples=1
+[FrameStall] #1 x5 RUNNABLE: kotori.app.win32.WinConsole.n_update(Native Method) < kotori.app.win32.WinConsole.update(WinConsole.java:115) < kotori.kwt.KWTManager.process(KWTManager.java:327) < ga2.client.GetAmped2.process(GetAmped2.java:977) < ga2.client.GetAmped2.appmain(GetAmped2.java:562) < ga2.client.GetAmped2.main(GetAmped2.java:434) < com.nr.GA2.runMain(GA2.java:408) < com.nr.GA2.main(GA2.java:36) < sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) < sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) < sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) < java.lang.reflect.Method.invoke(Method.java:498) < java.lang.invoke.LambdaForm$DMH/401625763.invokeSpecial_L3_L(LambdaForm$DMH) < java.lang.invoke.LambdaForm$BMH/1529060733.reinvoke(LambdaForm$BMH)
+[SessionEnd] uptime=101s arch=x64 reason=clean
+[SessionStart] 2026-12-22 00:27:18 arch=x64 mode=2 java=1.8.0_502
+[X64Ortho] kglOrtho uses Mac GL bounds (no D3D +0.5 half-pixel)
+[X64Ortho] GLGraphics left open for LwjglGlBootstrap.toClass()
+[LWJGL] GLGraphics toClass hook+thunks arch=amd64
+[AccsModel] registered
+[AccsSkinSkill] UserInfo skin skill check + UserItems skin-token hide hooked
+[AccsSkinTech] StagePlayerData.addTech skin filter hooked
+[AccsSkinEquip] PartsSelectHandler accsskin slot + MixSelectPanel skin tokens hooked
+[WingmanShot] SoundHook 203 lazy /accs/soldier_skin/shot.snd
+[ValentineHit] SoundManager 36 lazy /accs/large_axe_valentine/hit.snd
+[SurgeAnchorBind] IncreaseMP2 view-accs remap hooked
+[SkinJpegPatch] JpegGLImage.toArrayGLImage rerouted to ImageIO+BGR
+[SkinJpegPatch] ga2.data.PlayerSkinCipherData.optimizeImage rerouted to ImageIO
+[SkinJpegPatch] ga2.data.PlayerSkinData.optimizeImage rerouted to ImageIO
+[SkinJpegPatch] CharacterSnapshot encode rerouted to ImageIO
+[SkinHd] cipher bodypts hooks applied
+[RepackedClasses] classes.jar repacked — skipping runtime bytecode patchers
+[HwIdX64] n_getHWID -> Java MAC fallback
+[WinYield] WinConsole.yield -> pace fps_cap=120 (x64)
+[LWJGL] WinConsole.makeCurrent hook arch=amd64
+[SceneQuality] registered
+[VecBake] d3dprj Z remap off (OpenGL NDC)
+[VecBake] x64 VecMovie bake hooks applied
+[X64Hit] PlayerModel.sendEvent attack trace log=false
+[DpiAware] SetProcessDPIAware ok (legacy system DPI)
+[MemoryGuard] watchdog started intervalMs=30000
+[GraphicsProbe] kgl2.dll present size=610304 — WGL path
+[RenderScale] pref=off published (ga2.kgl.renderscale=off)
+[ScreenShake] strength=0
+[GlGuard] GLArray native serialization on
+[GA2] charset=windows-1252
+[RoomCapacity] provider registered: OracleRaid capacity (flags)
+[StagePanelRegistry] provider registered: OracleRaidRoomPanel
+[OracleRaidRoom] client registrations installed
+[RoomCapacity] provider registered: Kart capacity (flags)
+[SafeGraphics] Java logical 1280x720; UI scale 1x
+[UiScale] config enabled=false debug=false base=1280x720 combat_ui=1.15
+[UiScalePatch] ui scale skipped (conf off or safegraphics)
+[LowSpec] config enabled=false
+[Settings1080] settings panel hooks applied
+[EndlessWaveExit] ExitRoomListener retire hook applied (MatchingEvent 112)
+[StageChatPatch] stage /ff and dev /lv /fl /next /tp /kill /god /revive chat commands hooked
+[GmMenuHide] applied
+[ExpeditionDraftClient] PlayerModel restore hook skipped (already frozen)
+[ExpeditionDraftClient] draft client receive hook applied (MatchingEvent 113-120)
+[SafeGatRoom] F9 and room-29 panorama hooks applied
+[LoungePanel] lounge panel ready (MyRoom via SafeGat)
+[TableGames] client ready tables=off
+[GuardianDungeonUi] ArcadeStagePanel denied-episode filter and EP900 party-gauge hooked
+[BattlePass] UI shell: Pass / Missions / Season tabs
+[BattlePass] RPC registered get_battle_pass=91050 claim_battle_pass_level=91051 buy_battle_pass_level=91052 buy_battle_pass_premium=91053 claim_battle_pass_all=91054 reroll_battle_pass_mission=91055
+[GuardianList] GuardianListPanel episode bounds guard applied
+[OutbreakTourList] TournamentListPanel outbreak tour guard applied
+[GachaPlace] Stage.addItem place hook
+[StageCrash] Stage.processCountDown crash guard applied
+[StageCrash] ga2.stage.Stage already loaded
+[StageCrash] Stage class hooks finalized
+[OutbreakMakeRoom] applied
+[Patch] CharaMakingPanel remote channel OK handler applied
+[Patch] TradeWindow client hooks applied
+[MatchRewardPopup] TopPanel.updateFrame flush hook inserted
+[Patch] Trade rank lock applied on TopPanel.processPlayerMenu
+[ClientDisplay] registered
+[Patch] Channel address hooks applied (session and stage link use source seams)
+[StageLink] registered
+[AvatarSkinGuard] avatar skin guard applied
+[SkinDisplay] equip-skin-map installed
+[EquipPreview] equip status guards applied
+[MemReclaimPatcher] ShutterManager hooks applied (validated transition reclaim + event scene flow)
+[TalkScriptPatch] talk translate + Kathy quest talk hooked
+[EventFlow] registered
+[EventSceneFlow] EventScene flow hooks applied
+[LabMenuPatch] lab menu choice filter hooked
+[StageExitFlow] AmpedDialog.showErrorDialog exit retry hook applied
+[GA2] Friend profile (modder + remote fixes)
+[Patch] classes.jar repacked — skipping SkinBBS bytecode patchers
+[EconomyPatch] ShopData.Item.getID kind=16 returns voiceset id
+[GachaServerPatch] FluidSetting hooks + ChannelServer cache applied (serverGacha=true serverEvents=true)
+[GachaClientPatch] normal gacha GET badge hook applied
+[GachaPlace] mix machine place hooks applied pos=(7,0.76,-2.62) dir=180
+[Patch] GameSetting calendar coverage hook applied (via SkinBBSPatcher)
+[CalendarClientPatch] calendar UI icon preview hooks applied (info panel + day grid)
+[MatchRewardPopup] RPC registered match_bonus_popup=91030
+[TableGames] RPC registered table_sit=91049 table_state=91047 table_chat=91048
+[GameCenter] RPC registered cashier=91180..91182
+[LanConfigRpc] RPC registered get_lan_config=91001 get_lan_gacha_snapshot=91003
+[HideSeek] StageCanvas controller/name source seam registered
+[ActionButton] action registered: com.nr.HalloweenMiningInput$1
+[StageSceneHooks] listener registered: com.nr.HalloweenMiningClientPatcher$RockListener
+[StageSceneHooks] StageCanvas.paint/StageClient.clear source seam registered
+[HalloweenMiningView] rock view registered on StageSceneHooks (paint/clear)
+[ActionButton] panel overlay registered: com.nr.Fishing2ClientPatcher$1
+[Fishing2] overlay registered
+[StageSceneHooks] listener registered: com.nr.Fishing2View
+[Fishing2] view registered
+[StageSceneHooks] listener registered: com.nr.HubRain
+[Fishing2] hub rain registered
+[StageSceneHooks] listener registered: com.nr.HubNightLight
+[StageSceneHooks] listener registered: com.nr.HubNightLights
+[Fishing2] hub night registered
+[CatchDisplay] owner click seam registered feature=aquarium
+[Fishing2] notice hook registered (rare-catch announcement)
+[StageSceneHooks] listener registered: com.nr.PetFollow
+[PetNames] name tags registered
+[Pets] client ready (follow drawing, emote mirroring)
+[GameCenterSit] seat hook registered (Game Center stools, campfire face-in)
+[SkinDisplay] PlayerAvatorView frozen
+[SkinDisplay] display-only skin draw + cache gates applied
+[IdentityGate] skipped (dev)
+ENTRANCE IP = 127.0.0.1:9000
+[GA2] ENTRANCE IP = 127.0.0.1:9000
+[ClientArchive] lang=en from bin/lang/en
+[ClientArchive] archive_ext=gtz2 — engine paths remap .kxr
+[ArchiveExtPatch] archive paths use .gtz2
+[TitleScenePatch] title panel path uses LAF dimensions
+[MapFlowPatch] DestinationBoard updateFrame hook applied
+[Ep900MaxMp] max MP hook registered
+[Vehicle] channel 91470 routed through the stage-message owner
+[Vehicle] client hook registered
+[ActionButton] panel overlay registered: com.nr.VehicleOverlay$2
+[BossContractValkClient] direct source presentation hooks registered
+[RoomCapacity] RoomCapacityHook registered (EpisodeList)
+[StagePanelRegistry] StagePanelHook registered (StageConnector.panelSetup)
+[OracleRaidClient] ItemHitHook registered (Archive Cube hit sound)
+[DevCmd] channel on F:\Ga2VN\devcmd
+[CmdRouter] client ids=16 rewriters=1
+[StageSceneHooks] listener registered: com.nr.SceneLightingClient
+[SceneLighting] startup requested=0 effective=0 (source launcher.settings)
+[StageUi] registered
+[StagePanelUi] registered
+[LoungeUi] registered
+[newt] loaded 0.1.0 abi=1
+[LWJGL] createCapabilities: no current GL yet - will retry
+no GPK : java.lang.UnsatisfiedLinkError: ga2.client.SDOAClient.openGPK()V
+not bind port
+CONTROLLERS : 0
+[LogNoise] repeated/queue-full lines suppressed=2
+PW CHECK file:2dc4dc  in:2dc4dc   size:456889677
+[newt] piece=kxr impl=rust
+PW CHECK file:2dc4dc  in:2dc4dc   size:155503614
+PW CHECK file:2dc4dc  in:2dc4dc   size:510364080
+PW CHECK file:2dc4dc  in:2dc4dc   size:72790492
+PW CHECK file:2dc4dc  in:2dc4dc   size:69160112
+[MOUNT] Extracted_Updates terpasang
+PW CHECK file:34b64e  in:34b64e   size:11752858
+[LOUNGE-TYPE] [Ljava.lang.Object; len=14
+[NPC-INJECT] New City NPCs ready (npc.len=9151)
+[GameCenterFlags] enabled=true lounge=15
+[OracleRaid] flags enabled=true max=6 sound=0
+[VoiceBake] baked custom voices length 201->212 furina=201 msphien=202 anhtinh=203 dio=204 pekora=210
+[MoveLever] rules loaded (movelevers + ep900 gear): 537 rows, 537 with grants, 534 combined, 0 skipped
+[BakedGs] gs.kxr calendar baked — skipping runtime CalendarPatcher
+[SeasonalMarket] none lounges=1 stage=/stage/lounge/market.sd2
+[AbgGatStage] stadium lounges=1 stage=/stage/lounge/stadium.sd2
+[GatPlusRows] client rows=7 open=0 stageTbl=55 sharedToursReset=0 sig=56-57-58-59-60-61-62-
+[Stormbreak] picker=0:63+;1:57+;3:56+;4:57+;5:57+;6:56+;7:57+;8:56+;9:57+; enabled=true
+[OracleArenaLighting] light installed at 19
+[OracleRaid] oracle bomb vehicle[110] registered path=/item/oracle_bomb/oracle_bomb.scm (copy of vehicle[1])
+[DirectTradePatch] direct_trade=on trademode=1 global_shop=off
+[EconomyPatch] bingo slot=0 medals 1->5
+[EconomyPatch] bingo slot=1 medals 2->10
+[EconomyPatch] bingo slot=2 medals 3->15
+[EconomyPatch] bingo slot=3 medals 5->25
+[EconomyPatch] bingo slot=4 medals 8->40
+[EconomyPatch] bingo slot=5 medals 10->50
+[EconomyPatch] game setting economy patch applied slots=6
+[TournamentEmblem] injected 18 emblems idx=107-109,143-144,236-239,245-253 lang=en scorerate=230 kind=5 sample=Kurone the 1vs1 Champ
+[EndlessWaveEmblem] injected emblems idx=125-139 lang=en sample=Bafa Chain Solo TOP 1
+[DungeonSkillExpedition] retune id=55 abilitylevel=4 val 400->700
+[DungeonSkillExpedition] retune id=60 abilitylevel=4 val 400->700
+[DungeonSkillExpedition] retune id=65 abilitylevel=4 val 400->700
+[DungeonSkillExpedition] retune id=70 abilitylevel=4 val 400->700
+[DungeonSkillExpedition] retune id=74 abilitylevel=3 val 400->600
+[DungeonSkillExpedition] retune id=75 abilitylevel=4 val 400->700
+[DungeonSkillExpedition] unlocked=9 retuned=6 (Lv5 POWER + Bomber; full type-25 stub scan; retail vals + stock recipes)
+[EndlessWaveDrop] regular pool invalid (empty) — using built-in defaults
+[EndlessWaveDrop] milestone pool invalid (empty) — using built-in defaults
+[EndlessWave] drop tables ready tierLottery=T2-0.25 T5=0.005 depthRef=30 rarityHalf=30 currencyBias=2.5 currencyMult=1.0 monsterDrop=true monsterDiv=200 monsterChance=0.005 chaseLottery=true fallbackReg=true fallbackMile=true
+[EndlessWave] feature enabled=true (always-on prod)
+[EndlessWave] ruin pools episode=244 bosses=22 normals=20 (capped max=22) swapPct=35
+[EndlessWave] merged milestone bosses=22 (conf=10 ruin=22)
+[EndlessWave] ep900 private catalog dungeon=900 normals=67 bosses=22 ids=3900-3999 fp=da1b5a79
+[EndlessWave] injected episode=900 source=241 stage=900,0 timeattack=false dungeonFloors=30 weeklyType=15 emblems=118/119 ruinBosses=22 ruinNormals=67 ruinSwapPct=35
+[LogNoise] repeated/queue-full lines suppressed=1
+[EndlessWave] regular pool failed catalog filter — defaults
+[EndlessWave] milestone pool failed catalog filter — defaults
+[EndlessWave] drop tables catalog-validated maxTier=4 skill20=15 skill50=15 skillcard=15 currencyMult=1.0 monsterDrop=true monsterDiv=200 monsterPool=true fallbackReg=false fallbackMile=false
+[OutbreakTour] injected FFA tour id=10 name=Outbreak players=4-8
+[OutbreakTour] injected ABG tour id=14 name=Amped Battle Ground players=6-8
+[Getz2Token] minted eventitem[83] Getz2 Token
+[Getz2Scrap] minted eventitem[84] Getz2 Scrap
+[HalloweenMiningItems] minted mat 2085-2087
+[FairyGacha] exchange patched lists=22 price=115 prizes=25
+[CalendarExchange] tiers=3 stacks=15
+[SettingGate] repatch epoch=0 reason=gs-identity
+[HUB-HOOK] hubDistrict=com.nr.HubDistrictClient@5cbd94b2
+[HUB-LOUNGE16] ga2.data.LoungeData@6824b913
+[HUB-DEST] {destination.photo=res:/stage/seasonal/expandable_hub/icon/placeimage_expandablehub.agi, destination.name_vi=res:/stage/seasonal/expandable_hub/icon/placebannername_expandablehub_vi.agi, destination.offset=159,2, destination.icon=res:/stage/seasonal/expandable_hub/icon/expandablehub.agi, destination.banner=res:/stage/seasonal/expandable_hub/icon/placebanner_expandablehub.agi, destination.mapicon=30,115, destination.chara=res:/stage/seasonal/expandable_hub/icon/s_dolores_n.agi, destination.template=list_boss, destination.mapicon_size=30, destination.name_en=res:/stage/seasonal/expandable_hub/icon/placebannername_expandablehub_en.agi, destination.occupied=list_valshark, destination.anchor=list_boss, destination.offset_alt=0,85}
+[LANPLAY-CLIENT] before=false
+[EP900-CLIENT] isCapable=true
+PW CHECK file:5b014de2  in:34b64e   size:151228
+[DirectTradePatch] roten_stalls=off
+[EconomyPatch] shop id=11 num=1 rmprice 50->1000
+[EconomyPatch] shop id=13 num=1 rmprice 250->3000
+[EconomyPatch] shop added kind=8 id=71 rmprice=200
+[EconomyPatch] shop added kind=8 id=9000 rmprice=100
+[EconomyPatch] shop removed stale kind=16 id=204
+[EconomyPatch] shop removed stale kind=16 id=203
+[EconomyPatch] shop removed stale kind=16 id=202
+[EconomyPatch] shop removed stale kind=16 id=201
+[EconomyPatch] shop removed stale kind=16 id=1
+[EconomyPatch] shop removed stale kind=16 id=2
+[EconomyPatch] shop removed stale kind=16 id=3
+[EconomyPatch] shop removed stale kind=16 id=4
+[EconomyPatch] shop removed stale kind=16 id=5
+[EconomyPatch] shop removed stale kind=16 id=6
+[EconomyPatch] shop removed stale kind=16 id=7
+[EconomyPatch] shop removed stale kind=16 id=8
+[EconomyPatch] shop removed stale kind=16 id=9
+[EconomyPatch] shop removed stale kind=16 id=10
+[EconomyPatch] shop removed stale kind=16 id=11
+[EconomyPatch] shop removed stale kind=16 id=12
+[EconomyPatch] shop removed stale kind=16 id=13
+[EconomyPatch] shop removed stale kind=16 id=14
+[EconomyPatch] shop removed stale kind=16 id=51
+[EconomyPatch] shop removed stale kind=16 id=52
+[EconomyPatch] shop removed stale kind=16 id=53
+[EconomyPatch] shop removed stale kind=16 id=54
+[EconomyPatch] shop removed stale kind=16 id=90
+[EconomyPatch] shop removed stale kind=16 id=91
+[EconomyPatch] shop removed stale kind=16 id=99
+[EconomyPatch] shop removed stale kind=16 id=101
+[EconomyPatch] shop removed stale kind=16 id=102
+[EconomyPatch] shop removed stale kind=16 id=103
+[EconomyPatch] shop removed stale kind=16 id=104
+[EconomyPatch] shop removed stale kind=16 id=106
+[EconomyPatch] shop removed stale kind=16 id=108
+[EconomyPatch] shop removed stale kind=16 id=112
+[EconomyPatch] shop removed stale kind=16 id=114
+[EconomyPatch] shop removed stale kind=16 id=115
+[EconomyPatch] shop removed stale kind=16 id=116
+[EconomyPatch] shop removed stale kind=16 id=120
+[EconomyPatch] shop removed stale kind=16 id=122
+[EconomyPatch] shop removed stale kind=16 id=124
+[EconomyPatch] shop removed stale kind=16 id=126
+[EconomyPatch] shop removed stale kind=16 id=127
+[EconomyPatch] shop removed stale kind=16 id=128
+[EconomyPatch] shop removed stale kind=16 id=129
+[EconomyPatch] shop updated kind=16 id=205 gmprice=50000
+[EconomyPatch] shop updated kind=16 id=206 gmprice=50000
+[EconomyPatch] shop updated kind=16 id=207 gmprice=50000
+[EconomyPatch] shop updated kind=16 id=208 gmprice=50000
+[EconomyPatch] shop updated kind=16 id=209 gmprice=50000
+[EconomyPatch] shop updated kind=16 id=210 gmprice=50000
+[EconomyPatch] shop updated kind=16 id=211 gmprice=50000
+[EconomyPatch] shop added kind=5 id=3699 gmprice=1000
+[EconomyPatch] shop added kind=5 id=3703 gmprice=250000
+[EconomyPatch] shop added kind=5 id=3706 gmprice=300000
+[EconomyPatch] shop added kind=5 id=3729 gmprice=300000
+[EconomyPatch] shop added kind=5 id=3732 gmprice=300000
+[EconomyPatch] shop updated kind=0 id=38 rmprice=2000
+[EconomyPatch] shop added kind=0 id=39 rmprice=2000
+[EconomyPatch] shop added kind=4 id=1441 gmprice=200
+[EconomyPatch] shop added kind=4 id=1442 gmprice=200
+[EconomyPatch] shop added kind=4 id=1443 gmprice=200
+[EconomyPatch] shop added kind=4 id=1447 gmprice=200
+[EconomyPatch] shop added kind=4 id=1444 gmprice=200
+[EconomyPatch] shop added kind=4 id=1445 gmprice=200
+[EconomyPatch] shop added kind=4 id=1446 gmprice=200
+[EconomyPatch] shop updated kind=8 id=65 gmprice=450
+[EconomyPatch] shop updated kind=8 id=66 gmprice=450
+[EconomyPatch] fluid setting economy patch applied
+initSetting set_inital:ga2.setting.FluidSetting@4a481728
+[KWTManager] ui font scale off: 0 scaled faces
+[DisplayPatch] all Java resolution slots fixed at 1280x720
+PW CHECK file:-6105fcd2  in:-6105fcd2   size:6153
+[ColorGrade] startup preference=off (changes require restart)
+[Ultra] startup preference=off (changes require restart)
+[X64Scene] msaa request=0 (quality 0, conf cap 4)
+[VecBake] skip empty sha1=5f955c8421f98f9d328fb3facb97ab5e08fec536
+[VecBake] attached sha1=a4223086efdab7373e84169fbe944fc13e88b6cb frames=70 800x600 fps=30
+[VecBake] skip empty sha1=1d4f0b4f74ae652d5018abc5401839e2c15e6fcc
+[VecBake] attached sha1=2e20ea914dbc77326a58256d2e5392a33180d4f5 frames=90 512x128 fps=30
+[VecBake] attached sha1=3710bd200de8a12e64ed9995a967b5d0f57e7f70 frames=50 800x600 fps=30
+[VecBake] skip empty sha1=8021a661332778824e96afa48a701b1cd1c08737
+[VecBake] skip empty sha1=1c09c2ac89af12319213008f3f1b03e0ead1f8fb
+[VecBake] skip empty sha1=7d35a99ddac2be5e72402fa189e5085823849cf4
+[VecBake] skip empty sha1=b9b827f49fadfe242cd8746a9fc33810acf41b8a
+[VecBake] skip empty sha1=ea222516ce4bb2fcd3de8d45cfd9dfbbe9939afe
+[VecBake] skip empty sha1=3a69ef3ce2f7f097e0883de636b8e5e9a648759e
+[VecBake] skip empty sha1=23b3b3bb971e068501167bbe238ab36389239b87
+[VecBake] skip empty sha1=448f46252ed7b9e0b406eefe199013f916a243e5
+[VecBake] skip empty sha1=854863e2d52f9517fe16657a69295a02dd18dd82
+[VecBake] skip empty sha1=6b718135082b6ae902ca4927f4bfe1184f7a994f
+[VecBake] skip empty sha1=093ed954d2a0ecddef6d795e3d3b2f2851478dd2
+[VecBake] skip empty sha1=54493497835d3b95f2c26c1cedff8efe6947a543
+[VecBake] attached sha1=bbb1880b98ce5df7c5eec9e6929d5a7606c63eac frames=80 800x600 fps=30
+[VecBake] skip empty sha1=1574fe8f0400eeb7fc6622f46ab5e389bbe345b7
+[VecBake] skip empty sha1=789fb32cfb9720c0b219a20a1c0b8e3201b97fb7
+[VecBake] skip empty sha1=3b7ec0113bcf407e818944952196d6351a486cb1
+[VecBake] skip empty sha1=4fe926bf88f666699af54a46e4c9dd61416416c3
+[VecBake] skip empty sha1=fba38de93e8ff6a4934541ca143c3bc8fd62e9d5
+----- PIXELFORMAT ref:11 -----
+COLOR BITS:32(8,8,8),8
+DEPTH BITS:24
+STENCIL BITS:8
+[LWJGL] glfwInit ok monitor=1366x768 arch=amd64 - no glfwCreateWindow
+[LWJGL] createCapabilities ok arch=amd64 ktpraf=kgl2
+[X64Fullscreen] mode=window tier=1280x720
+false
+< GAnl-Thread > Start: accont="UA-31681671-11"
+KWTStruct versionID:1
+[FrameStall] #1 ms=897 samples=2
+[FrameStall] #1 x1 BLOCKED: ga2.client.GetAmped2.process(GetAmped2.java:947) < ga2.client.GetAmped2.appmain(GetAmped2.java:562) < ga2.client.GetAmped2.main(GetAmped2.java:434) < com.nr.GA2.runMain(GA2.java:408) < com.nr.GA2.main(GA2.java:36) < sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) < sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) < sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) < java.lang.reflect.Method.invoke(Method.java:498) < java.lang.invoke.LambdaForm$DMH/401625763.invokeSpecial_L3_L(LambdaForm$DMH) < java.lang.invoke.LambdaForm$BMH/1529060733.reinvoke(LambdaForm$BMH) < java.lang.invoke.LambdaForm$MH/546718765.invokeExact_MT(LambdaForm$MH) < java.lang.invoke.MethodHandleImpl$BindCaller$T/836220863.invoke_V(MethodHandleImpl.java:1258) < java.lang.invoke.LambdaForm$DMH/396873410.invokeStatic_LL_L(LambdaForm$DMH)
+[FrameStall] #1 x1 RUNNABLE: java.io.WinNTFileSystem.canonicalize0(Native Method) < java.io.WinNTFileSystem.canonicalize(WinNTFileSystem.java:485) < java.io.File.getCanonicalPath(File.java:626) < java.io.FilePermission$1.run(FilePermission.java:248) < java.io.FilePermission$1.run(FilePermission.java:236) < java.security.AccessController.doPrivileged(Native Method) < java.io.FilePermission.init(FilePermission.java:236) < java.io.FilePermission.<init>(FilePermission.java:310) < java.lang.SecurityManager.checkRead(SecurityManager.java:888) < java.io.File.isFile(File.java:888) < kotori.io.Resource.getResource(Resource.java) < kotori.io.ComboResource.getResource(ComboResource.java) < kotori.util.ResourceManager.getResource(ResourceManager.java:43) < com.nr.RacingTracks.all(RacingTracks.java:30)
+[SessionEnd] uptime=34s arch=x64 reason=clean
+[SessionStart] 2026-12-22 00:33:22 arch=x64 mode=2 java=1.8.0_502
+[X64Ortho] kglOrtho uses Mac GL bounds (no D3D +0.5 half-pixel)
+[X64Ortho] GLGraphics left open for LwjglGlBootstrap.toClass()
+[LWJGL] GLGraphics toClass hook+thunks arch=amd64
+[AccsModel] registered
+[AccsSkinSkill] UserInfo skin skill check + UserItems skin-token hide hooked
+[AccsSkinTech] StagePlayerData.addTech skin filter hooked
+[AccsSkinEquip] PartsSelectHandler accsskin slot + MixSelectPanel skin tokens hooked
+[WingmanShot] SoundHook 203 lazy /accs/soldier_skin/shot.snd
+[ValentineHit] SoundManager 36 lazy /accs/large_axe_valentine/hit.snd
+[SurgeAnchorBind] IncreaseMP2 view-accs remap hooked
+[SkinJpegPatch] JpegGLImage.toArrayGLImage rerouted to ImageIO+BGR
+[SkinJpegPatch] ga2.data.PlayerSkinCipherData.optimizeImage rerouted to ImageIO
+[SkinJpegPatch] ga2.data.PlayerSkinData.optimizeImage rerouted to ImageIO
+[SkinJpegPatch] CharacterSnapshot encode rerouted to ImageIO
+[SkinHd] cipher bodypts hooks applied
+[RepackedClasses] classes.jar repacked — skipping runtime bytecode patchers
+[HwIdX64] n_getHWID -> Java MAC fallback
+[WinYield] WinConsole.yield -> pace fps_cap=120 (x64)
+[LWJGL] WinConsole.makeCurrent hook arch=amd64
+[SceneQuality] registered
+[VecBake] d3dprj Z remap off (OpenGL NDC)
+[VecBake] x64 VecMovie bake hooks applied
+[X64Hit] PlayerModel.sendEvent attack trace log=false
+[DpiAware] SetProcessDPIAware ok (legacy system DPI)
+[MemoryGuard] watchdog started intervalMs=30000
+[GraphicsProbe] kgl2.dll present size=610304 — WGL path
+[RenderScale] pref=off published (ga2.kgl.renderscale=off)
+[ScreenShake] strength=0
+[GlGuard] GLArray native serialization on
+[GA2] charset=windows-1252
+[RoomCapacity] provider registered: OracleRaid capacity (flags)
+[StagePanelRegistry] provider registered: OracleRaidRoomPanel
+[OracleRaidRoom] client registrations installed
+[RoomCapacity] provider registered: Kart capacity (flags)
+[SafeGraphics] Java logical 1280x720; UI scale 1x
+[UiScale] config enabled=false debug=false base=1280x720 combat_ui=1.15
+[UiScalePatch] ui scale skipped (conf off or safegraphics)
+[LowSpec] config enabled=false
+[Settings1080] settings panel hooks applied
+[EndlessWaveExit] ExitRoomListener retire hook applied (MatchingEvent 112)
+[StageChatPatch] stage /ff and dev /lv /fl /next /tp /kill /god /revive chat commands hooked
+[GmMenuHide] applied
+[ExpeditionDraftClient] PlayerModel restore hook skipped (already frozen)
+[ExpeditionDraftClient] draft client receive hook applied (MatchingEvent 113-120)
+[SafeGatRoom] F9 and room-29 panorama hooks applied
+[LoungePanel] lounge panel ready (MyRoom via SafeGat)
+[TableGames] client ready tables=off
+[GuardianDungeonUi] ArcadeStagePanel denied-episode filter and EP900 party-gauge hooked
+[BattlePass] UI shell: Pass / Missions / Season tabs
+[BattlePass] RPC registered get_battle_pass=91050 claim_battle_pass_level=91051 buy_battle_pass_level=91052 buy_battle_pass_premium=91053 claim_battle_pass_all=91054 reroll_battle_pass_mission=91055
+[GuardianList] GuardianListPanel episode bounds guard applied
+[OutbreakTourList] TournamentListPanel outbreak tour guard applied
+[GachaPlace] Stage.addItem place hook
+[StageCrash] Stage.processCountDown crash guard applied
+[StageCrash] ga2.stage.Stage already loaded
+[StageCrash] Stage class hooks finalized
+[OutbreakMakeRoom] applied
+[Patch] CharaMakingPanel remote channel OK handler applied
+[Patch] TradeWindow client hooks applied
+[MatchRewardPopup] TopPanel.updateFrame flush hook inserted
+[Patch] Trade rank lock applied on TopPanel.processPlayerMenu
+[ClientDisplay] registered
+[Patch] Channel address hooks applied (session and stage link use source seams)
+[StageLink] registered
+[AvatarSkinGuard] avatar skin guard applied
+[SkinDisplay] equip-skin-map installed
+[EquipPreview] equip status guards applied
+[MemReclaimPatcher] ShutterManager hooks applied (validated transition reclaim + event scene flow)
+[TalkScriptPatch] talk translate + Kathy quest talk hooked
+[EventFlow] registered
+[EventSceneFlow] EventScene flow hooks applied
+[LabMenuPatch] lab menu choice filter hooked
+[StageExitFlow] AmpedDialog.showErrorDialog exit retry hook applied
+[GA2] Friend profile (modder + remote fixes)
+[Patch] classes.jar repacked — skipping SkinBBS bytecode patchers
+[EconomyPatch] ShopData.Item.getID kind=16 returns voiceset id
+[GachaServerPatch] FluidSetting hooks + ChannelServer cache applied (serverGacha=true serverEvents=true)
+[GachaClientPatch] normal gacha GET badge hook applied
+[GachaPlace] mix machine place hooks applied pos=(7,0.76,-2.62) dir=180
+[Patch] GameSetting calendar coverage hook applied (via SkinBBSPatcher)
+[CalendarClientPatch] calendar UI icon preview hooks applied (info panel + day grid)
+[MatchRewardPopup] RPC registered match_bonus_popup=91030
+[TableGames] RPC registered table_sit=91049 table_state=91047 table_chat=91048
+[GameCenter] RPC registered cashier=91180..91182
+[LanConfigRpc] RPC registered get_lan_config=91001 get_lan_gacha_snapshot=91003
+[HideSeek] StageCanvas controller/name source seam registered
+[ActionButton] action registered: com.nr.HalloweenMiningInput$1
+[StageSceneHooks] listener registered: com.nr.HalloweenMiningClientPatcher$RockListener
+[StageSceneHooks] StageCanvas.paint/StageClient.clear source seam registered
+[HalloweenMiningView] rock view registered on StageSceneHooks (paint/clear)
+[ActionButton] panel overlay registered: com.nr.Fishing2ClientPatcher$1
+[Fishing2] overlay registered
+[StageSceneHooks] listener registered: com.nr.Fishing2View
+[Fishing2] view registered
+[StageSceneHooks] listener registered: com.nr.HubRain
+[Fishing2] hub rain registered
+[StageSceneHooks] listener registered: com.nr.HubNightLight
+[StageSceneHooks] listener registered: com.nr.HubNightLights
+[Fishing2] hub night registered
+[CatchDisplay] owner click seam registered feature=aquarium
+[Fishing2] notice hook registered (rare-catch announcement)
+[StageSceneHooks] listener registered: com.nr.PetFollow
+[PetNames] name tags registered
+[Pets] client ready (follow drawing, emote mirroring)
+[GameCenterSit] seat hook registered (Game Center stools, campfire face-in)
+[SkinDisplay] PlayerAvatorView frozen
+[SkinDisplay] display-only skin draw + cache gates applied
+[IdentityGate] skipped (dev)
+ENTRANCE IP = 127.0.0.1:9000
+[GA2] ENTRANCE IP = 127.0.0.1:9000
+[ClientArchive] lang=en from bin/lang/en
+[ClientArchive] archive_ext=gtz2 — engine paths remap .kxr
+[ArchiveExtPatch] archive paths use .gtz2
+[TitleScenePatch] title panel path uses LAF dimensions
+[MapFlowPatch] DestinationBoard updateFrame hook applied
+[Ep900MaxMp] max MP hook registered
+[Vehicle] channel 91470 routed through the stage-message owner
+[Vehicle] client hook registered
+[ActionButton] panel overlay registered: com.nr.VehicleOverlay$2
+[BossContractValkClient] direct source presentation hooks registered
+[RoomCapacity] RoomCapacityHook registered (EpisodeList)
+[StagePanelRegistry] StagePanelHook registered (StageConnector.panelSetup)
+[OracleRaidClient] ItemHitHook registered (Archive Cube hit sound)
+[DevCmd] channel on F:\Ga2VN\devcmd
+[CmdRouter] client ids=16 rewriters=1
+[StageSceneHooks] listener registered: com.nr.SceneLightingClient
+[SceneLighting] startup requested=0 effective=0 (source launcher.settings)
+[StageUi] registered
+[StagePanelUi] registered
+[LoungeUi] registered
+[newt] loaded 0.1.0 abi=1
+[LWJGL] createCapabilities: no current GL yet - will retry
+no GPK : java.lang.UnsatisfiedLinkError: ga2.client.SDOAClient.openGPK()V
+not bind port
+CONTROLLERS : 0
+[LogNoise] repeated/queue-full lines suppressed=2
+PW CHECK file:2dc4dc  in:2dc4dc   size:456889677
+[newt] piece=kxr impl=rust
+PW CHECK file:2dc4dc  in:2dc4dc   size:155503614
+PW CHECK file:2dc4dc  in:2dc4dc   size:510364080
+PW CHECK file:2dc4dc  in:2dc4dc   size:72790492
+PW CHECK file:2dc4dc  in:2dc4dc   size:69160112
+[MOUNT] Extracted_Updates terpasang
+PW CHECK file:34b64e  in:34b64e   size:11752858
+[LOUNGE-TYPE] [Ljava.lang.Object; len=14
+[NPC-INJECT] New City NPCs ready (npc.len=9151)
+[GameCenterFlags] enabled=true lounge=15
+[OracleRaid] flags enabled=true max=6 sound=0
+[VoiceBake] baked custom voices length 201->212 furina=201 msphien=202 anhtinh=203 dio=204 pekora=210
+[MoveLever] rules loaded (movelevers + ep900 gear): 537 rows, 537 with grants, 534 combined, 0 skipped
+[BakedGs] gs.kxr calendar baked — skipping runtime CalendarPatcher
+[SeasonalMarket] none lounges=1 stage=/stage/lounge/market.sd2
+[AbgGatStage] stadium lounges=1 stage=/stage/lounge/stadium.sd2
+[GatPlusRows] client rows=7 open=0 stageTbl=55 sharedToursReset=0 sig=56-57-58-59-60-61-62-
+[Stormbreak] picker=0:63+;1:57+;3:56+;4:57+;5:57+;6:56+;7:57+;8:56+;9:57+; enabled=true
+[OracleArenaLighting] light installed at 19
+[OracleRaid] oracle bomb vehicle[110] registered path=/item/oracle_bomb/oracle_bomb.scm (copy of vehicle[1])
+[DirectTradePatch] direct_trade=on trademode=1 global_shop=off
+[EconomyPatch] bingo slot=0 medals 1->5
+[EconomyPatch] bingo slot=1 medals 2->10
+[EconomyPatch] bingo slot=2 medals 3->15
+[EconomyPatch] bingo slot=3 medals 5->25
+[EconomyPatch] bingo slot=4 medals 8->40
+[EconomyPatch] bingo slot=5 medals 10->50
+[EconomyPatch] game setting economy patch applied slots=6
+[TournamentEmblem] injected 18 emblems idx=107-109,143-144,236-239,245-253 lang=en scorerate=230 kind=5 sample=Kurone the 1vs1 Champ
+[EndlessWaveEmblem] injected emblems idx=125-139 lang=en sample=Bafa Chain Solo TOP 1
+[DungeonSkillExpedition] retune id=55 abilitylevel=4 val 400->700
+[DungeonSkillExpedition] retune id=60 abilitylevel=4 val 400->700
+[DungeonSkillExpedition] retune id=65 abilitylevel=4 val 400->700
+[DungeonSkillExpedition] retune id=70 abilitylevel=4 val 400->700
+[DungeonSkillExpedition] retune id=74 abilitylevel=3 val 400->600
+[DungeonSkillExpedition] retune id=75 abilitylevel=4 val 400->700
+[DungeonSkillExpedition] unlocked=9 retuned=6 (Lv5 POWER + Bomber; full type-25 stub scan; retail vals + stock recipes)
+[EndlessWaveDrop] regular pool invalid (empty) — using built-in defaults
+[EndlessWaveDrop] milestone pool invalid (empty) — using built-in defaults
+[EndlessWave] drop tables ready tierLottery=T2-0.25 T5=0.005 depthRef=30 rarityHalf=30 currencyBias=2.5 currencyMult=1.0 monsterDrop=true monsterDiv=200 monsterChance=0.005 chaseLottery=true fallbackReg=true fallbackMile=true
+[EndlessWave] feature enabled=true (always-on prod)
+[EndlessWave] ruin pools episode=244 bosses=22 normals=20 (capped max=22) swapPct=35
+[EndlessWave] merged milestone bosses=22 (conf=10 ruin=22)
+[EndlessWave] ep900 private catalog dungeon=900 normals=67 bosses=22 ids=3900-3999 fp=da1b5a79
+[EndlessWave] injected episode=900 source=241 stage=900,0 timeattack=false dungeonFloors=30 weeklyType=15 emblems=118/119 ruinBosses=22 ruinNormals=67 ruinSwapPct=35
+[LogNoise] repeated/queue-full lines suppressed=1
+[EndlessWave] regular pool failed catalog filter — defaults
+[EndlessWave] milestone pool failed catalog filter — defaults
+[EndlessWave] drop tables catalog-validated maxTier=4 skill20=15 skill50=15 skillcard=15 currencyMult=1.0 monsterDrop=true monsterDiv=200 monsterPool=true fallbackReg=false fallbackMile=false
+[OutbreakTour] injected FFA tour id=10 name=Outbreak players=4-8
+[OutbreakTour] injected ABG tour id=14 name=Amped Battle Ground players=6-8
+[Getz2Token] minted eventitem[83] Getz2 Token
+[Getz2Scrap] minted eventitem[84] Getz2 Scrap
+[HalloweenMiningItems] minted mat 2085-2087
+[FairyGacha] exchange patched lists=22 price=115 prizes=25
+[CalendarExchange] tiers=3 stacks=15
+[SettingGate] repatch epoch=0 reason=gs-identity
+[HUB-HOOK] hubDistrict=com.nr.HubDistrictClient@5cbd94b2
+[HUB-LOUNGE16] ga2.data.LoungeData@6824b913
+[HUB-DEST] {destination.photo=res:/stage/seasonal/expandable_hub/icon/placeimage_expandablehub.agi, destination.name_vi=res:/stage/seasonal/expandable_hub/icon/placebannername_expandablehub_vi.agi, destination.offset=159,2, destination.icon=res:/stage/seasonal/expandable_hub/icon/expandablehub.agi, destination.banner=res:/stage/seasonal/expandable_hub/icon/placebanner_expandablehub.agi, destination.mapicon=30,115, destination.chara=res:/stage/seasonal/expandable_hub/icon/s_dolores_n.agi, destination.template=list_boss, destination.mapicon_size=30, destination.name_en=res:/stage/seasonal/expandable_hub/icon/placebannername_expandablehub_en.agi, destination.occupied=list_valshark, destination.anchor=list_boss, destination.offset_alt=0,85}
+[LANPLAY-CLIENT] before=false
+[EP900-CLIENT] isCapable=true
+PW CHECK file:5b014de2  in:34b64e   size:151228
+[DirectTradePatch] roten_stalls=off
+[EconomyPatch] shop id=11 num=1 rmprice 50->1000
+[EconomyPatch] shop id=13 num=1 rmprice 250->3000
+[EconomyPatch] shop added kind=8 id=71 rmprice=200
+[EconomyPatch] shop added kind=8 id=9000 rmprice=100
+[EconomyPatch] shop removed stale kind=16 id=204
+[EconomyPatch] shop removed stale kind=16 id=203
+[EconomyPatch] shop removed stale kind=16 id=202
+[EconomyPatch] shop removed stale kind=16 id=201
+[EconomyPatch] shop removed stale kind=16 id=1
+[EconomyPatch] shop removed stale kind=16 id=2
+[EconomyPatch] shop removed stale kind=16 id=3
+[EconomyPatch] shop removed stale kind=16 id=4
+[EconomyPatch] shop removed stale kind=16 id=5
+[EconomyPatch] shop removed stale kind=16 id=6
+[EconomyPatch] shop removed stale kind=16 id=7
+[EconomyPatch] shop removed stale kind=16 id=8
+[EconomyPatch] shop removed stale kind=16 id=9
+[EconomyPatch] shop removed stale kind=16 id=10
+[EconomyPatch] shop removed stale kind=16 id=11
+[EconomyPatch] shop removed stale kind=16 id=12
+[EconomyPatch] shop removed stale kind=16 id=13
+[EconomyPatch] shop removed stale kind=16 id=14
+[EconomyPatch] shop removed stale kind=16 id=51
+[EconomyPatch] shop removed stale kind=16 id=52
+[EconomyPatch] shop removed stale kind=16 id=53
+[EconomyPatch] shop removed stale kind=16 id=54
+[EconomyPatch] shop removed stale kind=16 id=90
+[EconomyPatch] shop removed stale kind=16 id=91
+[EconomyPatch] shop removed stale kind=16 id=99
+[EconomyPatch] shop removed stale kind=16 id=101
+[EconomyPatch] shop removed stale kind=16 id=102
+[EconomyPatch] shop removed stale kind=16 id=103
+[EconomyPatch] shop removed stale kind=16 id=104
+[EconomyPatch] shop removed stale kind=16 id=106
+[EconomyPatch] shop removed stale kind=16 id=108
+[EconomyPatch] shop removed stale kind=16 id=112
+[EconomyPatch] shop removed stale kind=16 id=114
+[EconomyPatch] shop removed stale kind=16 id=115
+[EconomyPatch] shop removed stale kind=16 id=116
+[EconomyPatch] shop removed stale kind=16 id=120
+[EconomyPatch] shop removed stale kind=16 id=122
+[EconomyPatch] shop removed stale kind=16 id=124
+[EconomyPatch] shop removed stale kind=16 id=126
+[EconomyPatch] shop removed stale kind=16 id=127
+[EconomyPatch] shop removed stale kind=16 id=128
+[EconomyPatch] shop removed stale kind=16 id=129
+[EconomyPatch] shop updated kind=16 id=205 gmprice=50000
+[EconomyPatch] shop updated kind=16 id=206 gmprice=50000
+[EconomyPatch] shop updated kind=16 id=207 gmprice=50000
+[EconomyPatch] shop updated kind=16 id=208 gmprice=50000
+[EconomyPatch] shop updated kind=16 id=209 gmprice=50000
+[EconomyPatch] shop updated kind=16 id=210 gmprice=50000
+[EconomyPatch] shop updated kind=16 id=211 gmprice=50000
+[EconomyPatch] shop added kind=5 id=3699 gmprice=1000
+[EconomyPatch] shop added kind=5 id=3703 gmprice=250000
+[EconomyPatch] shop added kind=5 id=3706 gmprice=300000
+[EconomyPatch] shop added kind=5 id=3729 gmprice=300000
+[EconomyPatch] shop added kind=5 id=3732 gmprice=300000
+[EconomyPatch] shop updated kind=0 id=38 rmprice=2000
+[EconomyPatch] shop added kind=0 id=39 rmprice=2000
+[EconomyPatch] shop added kind=4 id=1441 gmprice=200
+[EconomyPatch] shop added kind=4 id=1442 gmprice=200
+[EconomyPatch] shop added kind=4 id=1443 gmprice=200
+[EconomyPatch] shop added kind=4 id=1447 gmprice=200
+[EconomyPatch] shop added kind=4 id=1444 gmprice=200
+[EconomyPatch] shop added kind=4 id=1445 gmprice=200
+[EconomyPatch] shop added kind=4 id=1446 gmprice=200
+[EconomyPatch] shop updated kind=8 id=65 gmprice=450
+[EconomyPatch] shop updated kind=8 id=66 gmprice=450
+[EconomyPatch] fluid setting economy patch applied
+initSetting set_inital:ga2.setting.FluidSetting@4a481728
+[KWTManager] ui font scale off: 0 scaled faces
+[DisplayPatch] all Java resolution slots fixed at 1280x720
+PW CHECK file:-6105fcd2  in:-6105fcd2   size:6153
+[ColorGrade] startup preference=off (changes require restart)
+[Ultra] startup preference=off (changes require restart)
+[X64Scene] msaa request=0 (quality 0, conf cap 4)
+[VecBake] skip empty sha1=5f955c8421f98f9d328fb3facb97ab5e08fec536
+[VecBake] attached sha1=a4223086efdab7373e84169fbe944fc13e88b6cb frames=70 800x600 fps=30
+[VecBake] skip empty sha1=1d4f0b4f74ae652d5018abc5401839e2c15e6fcc
+[VecBake] attached sha1=2e20ea914dbc77326a58256d2e5392a33180d4f5 frames=90 512x128 fps=30
+[VecBake] attached sha1=3710bd200de8a12e64ed9995a967b5d0f57e7f70 frames=50 800x600 fps=30
+[VecBake] skip empty sha1=8021a661332778824e96afa48a701b1cd1c08737
+[VecBake] skip empty sha1=1c09c2ac89af12319213008f3f1b03e0ead1f8fb
+[VecBake] skip empty sha1=7d35a99ddac2be5e72402fa189e5085823849cf4
+[VecBake] skip empty sha1=b9b827f49fadfe242cd8746a9fc33810acf41b8a
+[VecBake] skip empty sha1=ea222516ce4bb2fcd3de8d45cfd9dfbbe9939afe
+[VecBake] skip empty sha1=3a69ef3ce2f7f097e0883de636b8e5e9a648759e
+[VecBake] skip empty sha1=23b3b3bb971e068501167bbe238ab36389239b87
+[VecBake] skip empty sha1=448f46252ed7b9e0b406eefe199013f916a243e5
+[VecBake] skip empty sha1=854863e2d52f9517fe16657a69295a02dd18dd82
+[VecBake] skip empty sha1=6b718135082b6ae902ca4927f4bfe1184f7a994f
+[VecBake] skip empty sha1=093ed954d2a0ecddef6d795e3d3b2f2851478dd2
+[VecBake] skip empty sha1=54493497835d3b95f2c26c1cedff8efe6947a543
+[VecBake] attached sha1=bbb1880b98ce5df7c5eec9e6929d5a7606c63eac frames=80 800x600 fps=30
+[VecBake] skip empty sha1=1574fe8f0400eeb7fc6622f46ab5e389bbe345b7
+[VecBake] skip empty sha1=789fb32cfb9720c0b219a20a1c0b8e3201b97fb7
+[VecBake] skip empty sha1=3b7ec0113bcf407e818944952196d6351a486cb1
+[VecBake] skip empty sha1=4fe926bf88f666699af54a46e4c9dd61416416c3
+[VecBake] skip empty sha1=fba38de93e8ff6a4934541ca143c3bc8fd62e9d5
+----- PIXELFORMAT ref:11 -----
+COLOR BITS:32(8,8,8),8
+DEPTH BITS:24
+STENCIL BITS:8
+[LWJGL] glfwInit ok monitor=1366x768 arch=amd64 - no glfwCreateWindow
+[LWJGL] createCapabilities ok arch=amd64 ktpraf=kgl2
+[X64Fullscreen] mode=window tier=1280x720
+false
+< GAnl-Thread > Start: accont="UA-31681671-11"
+KWTStruct versionID:1
+[FrameStall] #1 ms=689 samples=1
+[FrameStall] #1 x1 RUNNABLE: kotori.kwt.Component.isEnabled(Component.java:205) < kotori.kwt.Component.isEnabled(Component.java:205) < kotori.kwt.Component.isEnabled(Component.java:205) < kotori.kwt.KWTManager.moveCheck(KWTManager.java:704) < kotori.kwt.KWTManager.updateMouse(KWTManager.java:672) < kotori.kwt.KWTManager.process(KWTManager.java:335) < ga2.client.GetAmped2.process(GetAmped2.java:977) < ga2.client.GetAmped2.appmain(GetAmped2.java:562) < ga2.client.GetAmped2.main(GetAmped2.java:434) < com.nr.GA2.runMain(GA2.java:408) < com.nr.GA2.main(GA2.java:36) < sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) < sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) < sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+[FrameStall] #2 ms=834 samples=1
+[FrameStall] #2 x1 BLOCKED: ga2.client.GetAmped2.process(GetAmped2.java:947) < ga2.client.GetAmped2.appmain(GetAmped2.java:562) < ga2.client.GetAmped2.main(GetAmped2.java:434) < com.nr.GA2.runMain(GA2.java:408) < com.nr.GA2.main(GA2.java:36) < sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) < sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) < sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) < java.lang.reflect.Method.invoke(Method.java:498) < java.lang.invoke.LambdaForm$DMH/401625763.invokeSpecial_L3_L(LambdaForm$DMH) < java.lang.invoke.LambdaForm$BMH/1529060733.reinvoke(LambdaForm$BMH) < java.lang.invoke.LambdaForm$MH/546718765.invokeExact_MT(LambdaForm$MH) < java.lang.invoke.MethodHandleImpl$BindCaller$T/836220863.invoke_V(MethodHandleImpl.java:1258) < java.lang.invoke.LambdaForm$DMH/396873410.invokeStatic_LL_L(LambdaForm$DMH)
+[FrameStall] #3 ms=759 samples=1
+[FrameStall] #3 x1 RUNNABLE: kotori.gfx.GLGraphics.n_kglBegin(Native Method) < kotori.gfx.GLGraphics.kglBegin(GLGraphics.java:134) < kotori.kwt.KWTGraphics.kglBegin(KWTGraphics.java:528) < kotori.gfx.img.Texture.draw(Texture.java:135) < kotori.kwt.ImageFigure.paint(ImageFigure.java:219) < kotori.kwt.Container$FigureEntry.paint(Container.java:1678) < kotori.kwt.Container.paint(Container.java:1058) < kotori.kwt.Component.paintComponent(Component.java:595) < kotori.kwt.Container$ComponentEntry.paint(Container.java:1534) < kotori.kwt.Container.paint(Container.java:1058) < kotori.kwt.Component.paintComponent(Component.java:595) < kotori.kwt.Container$ComponentEntry.paint(Container.java:1534) < kotori.kwt.Container.paint(Container.java:1058) < ga2.stage.ui.StagePanel.paint(StagePanel.java:399)
+[FrameStall] #4 ms=681 samples=1
+[FrameStall] #4 x1 RUNNABLE: ga2.client.GetAmped2.process(GetAmped2.java:977) < ga2.client.GetAmped2.appmain(GetAmped2.java:562) < ga2.client.GetAmped2.main(GetAmped2.java:434) < com.nr.GA2.runMain(GA2.java:408) < com.nr.GA2.main(GA2.java:36) < sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) < sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) < sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) < java.lang.reflect.Method.invoke(Method.java:498) < java.lang.invoke.LambdaForm$DMH/401625763.invokeSpecial_L3_L(LambdaForm$DMH) < java.lang.invoke.LambdaForm$BMH/1529060733.reinvoke(LambdaForm$BMH) < java.lang.invoke.LambdaForm$MH/546718765.invokeExact_MT(LambdaForm$MH) < java.lang.invoke.MethodHandleImpl$BindCaller$T/836220863.invoke_V(MethodHandleImpl.java:1258) < java.lang.invoke.LambdaForm$DMH/396873410.invokeStatic_LL_L(LambdaForm$DMH)
+[FrameStall] #5 ms=2957 samples=5
+[FrameStall] #5 x4 BLOCKED: ga2.client.GetAmped2.process(GetAmped2.java:947) < ga2.client.GetAmped2.appmain(GetAmped2.java:562) < ga2.client.GetAmped2.main(GetAmped2.java:434) < com.nr.GA2.runMain(GA2.java:408) < com.nr.GA2.main(GA2.java:36) < sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) < sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) < sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) < java.lang.reflect.Method.invoke(Method.java:498) < java.lang.invoke.LambdaForm$DMH/401625763.invokeSpecial_L3_L(LambdaForm$DMH) < java.lang.invoke.LambdaForm$BMH/1529060733.reinvoke(LambdaForm$BMH) < java.lang.invoke.LambdaForm$MH/546718765.invokeExact_MT(LambdaForm$MH) < java.lang.invoke.MethodHandleImpl$BindCaller$T/836220863.invoke_V(MethodHandleImpl.java:1258) < java.lang.invoke.LambdaForm$DMH/396873410.invokeStatic_LL_L(LambdaForm$DMH)
+[FrameStall] #5 x1 RUNNABLE: kotori.newt.Newt.nativeKxrRead(Native Method) < kotori.io.KxrFile$Entry.getData(KxrFile.java:564) < kotori.io.KxrResource.loadContent(KxrResource.java:38) < kotori.io.Resource.load(Resource.java:115) < kotori.io.Resource.getContent(Resource.java:63) < ga2.data.StyleData$Build.getMotion(StyleData.java:602) < ga2.gfx.PlayerAvatorView.setBodyMotion(PlayerAvatorView.java:1289) < ga2.stage.PlayerViewModel.setMotion(PlayerViewModel.java:1534) < ga2.stage.AmpedScript.setMotion(AmpedScript.java:3690) < sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) < sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) < sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) < java.lang.reflect.Method.invoke(Method.java:498) < kotori.scp.KFrame.exec(KFrame.java:1180)
+[FrameStall] #5 x1 RUNNABLE: javax.imageio.spi.IIORegistry.registerStandardSpis(IIORegistry.java:167) < javax.imageio.spi.IIORegistry.<init>(IIORegistry.java:137) < javax.imageio.spi.IIORegistry.getDefaultInstance(IIORegistry.java:159) < javax.imageio.ImageIO.<clinit>(ImageIO.java:64) < com.nr.SkinJpegDecoder.toArrayGLImage(SkinJpegDecoder.java:30) < kotori.gfx.img.JpegGLImage.toArrayGLImage(JpegGLImage.java) < kotori.gfx.img.JpegGLImage.texImage(JpegGLImage.java:102) < kotori.gfx.img.GLImage.texImage(GLImage.java:470) < kotori.gfx.img.AbstractTexture._texImage(AbstractTexture.java:119) < kotori.gfx.img.ResourceTexture._texImage(ResourceTexture.java:58) < kotori.gfx.img.AbstractTexture.texImage(AbstractTexture.java:70) < kotori.gfx.img.AbstractTexture.register(AbstractTexture.java:59) < kotori.gfx.img.AbstractTexture.register(AbstractTexture.java:48) < kotori.gfx.img.FilteredTexture.register(FilteredTexture.java:36)
+[FrameStall] #5 x1 RUNNABLE: java.awt.Rectangle.initIDs(Native Method) < java.awt.Rectangle.<clinit>(Rectangle.java:176) < javax.imageio.ImageReader.getDestination(ImageReader.java:2880) < com.sun.imageio.plugins.jpeg.JPEGImageReader.readInternal(JPEGImageReader.java:1097) < com.sun.imageio.plugins.jpeg.JPEGImageReader.read(JPEGImageReader.java:1058) < javax.imageio.ImageReader.read(ImageReader.java:939) < com.nr.SkinJpegDecoder.toArrayGLImage(SkinJpegDecoder.java:43) < kotori.gfx.img.JpegGLImage.toArrayGLImage(JpegGLImage.java) < kotori.gfx.img.JpegGLImage.texImage(JpegGLImage.java:102) < kotori.gfx.img.GLImage.texImage(GLImage.java:470) < kotori.gfx.img.AbstractTexture._texImage(AbstractTexture.java:119) < kotori.gfx.img.ResourceTexture._texImage(ResourceTexture.java:58) < kotori.gfx.img.AbstractTexture.texImage(AbstractTexture.java:70) < kotori.gfx.img.AbstractTexture.register(AbstractTexture.java:59)
+[FrameStall] #5 x1 RUNNABLE: sun.java2d.cmm.lcms.LCMS.createNativeTransform(Native Method) < sun.java2d.cmm.lcms.LCMS.createTransform(LCMS.java:156) < sun.java2d.cmm.lcms.LCMSTransform.doTransform(LCMSTransform.java:155) < sun.java2d.cmm.lcms.LCMSTransform.colorConvert(LCMSTransform.java:629) < java.awt.color.ICC_ColorSpace.fromRGB(ICC_ColorSpace.java:244) < com.sun.imageio.plugins.jpeg.JPEGImageReader.setImageData(JPEGImageReader.java:713) < com.sun.imageio.plugins.jpeg.JPEGImageReader.readImageHeader(Native Method) < com.sun.imageio.plugins.jpeg.JPEGImageReader.readNativeHeader(JPEGImageReader.java:628) < com.sun.imageio.plugins.jpeg.JPEGImageReader.checkTablesOnly(JPEGImageReader.java:347) < com.sun.imageio.plugins.jpeg.JPEGImageReader.gotoImage(JPEGImageReader.java:495) < com.sun.imageio.plugins.jpeg.JPEGImageReader.readHeader(JPEGImageReader.java:621) < com.sun.imageio.plugins.jpeg.JPEGImageReader.readInternal(JPEGImageReader.java:1078) < com.sun.imageio.plugins.jpeg.JPEGImageReader.read(JPEGImageReader.java:1058) < javax.imageio.ImageReader.read(ImageReader.java:939)
+[FrameStall] #6 ms=901 samples=2
+[FrameStall] #6 x1 RUNNABLE: kotori.gfx.GLGraphics.n_kglColor4ub(Native Method) < kotori.gfx.GLGraphics.kglColor4ub(GLGraphics.java:154) < kotori.kwt.KWTGraphics.kglColor4ub(KWTGraphics.java:548) < kotori.kwt.KWTGraphics.setColor(KWTGraphics.java:249) < kotori.kwt.TextFigure.drawString(TextFigure.java:447) < kotori.kwt.TextFigure.paint(TextFigure.java:393) < kotori.kwt.TextFigure.paint(TextFigure.java:378) < kotori.kwt.Container$FigureEntry.paint(Container.java:1678) < kotori.kwt.Container.paint(Container.java:1058) < kotori.kwt.Component.paintComponent(Component.java:595) < kotori.kwt.Container$ComponentEntry.paint(Container.java:1534) < kotori.kwt.Container.paint(Container.java:1058) < kotori.kwt.Component.paintToBuffer(Component.java:633) < kotori.kwt.ComponentSnapshot.paint(ComponentSnapshot.java:66)
+[FrameStall] #6 x1 RUNNABLE: com.nr.SkinJpegDecoder.toArrayGLImage(SkinJpegDecoder.java:45) < kotori.gfx.img.JpegGLImage.toArrayGLImage(JpegGLImage.java) < kotori.gfx.img.JpegGLImage.texImage(JpegGLImage.java:102) < kotori.gfx.img.GLImage.texImage(GLImage.java:470) < kotori.gfx.img.AbstractTexture._texImage(AbstractTexture.java:119) < kotori.gfx.img.ResourceTexture._texImage(ResourceTexture.java:58) < kotori.gfx.img.AbstractTexture.texImage(AbstractTexture.java:70) < kotori.gfx.img.AbstractTexture.register(AbstractTexture.java:59) < kotori.gfx.img.AbstractTexture.register(AbstractTexture.java:48) < kotori.gfx.img.Texture.bind(Texture.java:36) < kotori.gfx.img.FilteredTexture.bind(FilteredTexture.java:48) < ga2.gfx.AmpedScene$AmpedModelRenderer.bindTexture(AmpedScene.java:878) < kotori.gfx.StaticModel$ModelRenderer.drawLighting(StaticModel.java:459) < ga2.gfx.AmpedScene$AmpedModelRenderer.draw(AmpedScene.java:917)
+[FrameStall] #7 ms=1368 samples=1
+[FrameStall] #7 x3 RUNNABLE: java.lang.Thread.yield(Native Method) < com.nr.WinConsoleYieldPatcher.paceFrame(WinConsoleYieldPatcher.java:99) < com.nr.WinConsoleYieldPatcher.pace(WinConsoleYieldPatcher.java:83) < kotori.app.win32.WinConsole.yield(WinConsole.java) < ga2.client.GetAmped2.process(GetAmped2.java:980) < ga2.client.GetAmped2.appmain(GetAmped2.java:562) < ga2.client.GetAmped2.main(GetAmped2.java:434) < com.nr.GA2.runMain(GA2.java:408) < com.nr.GA2.main(GA2.java:36) < sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) < sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) < sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) < java.lang.reflect.Method.invoke(Method.java:498) < java.lang.invoke.LambdaForm$DMH/401625763.invokeSpecial_L3_L(LambdaForm$DMH)
+[SessionEnd] uptime=267s arch=x64 reason=clean
+[SessionStart] 2026-12-22 00:50:44 arch=x64 mode=2 java=1.8.0_502
+[X64Ortho] kglOrtho uses Mac GL bounds (no D3D +0.5 half-pixel)
+[X64Ortho] GLGraphics left open for LwjglGlBootstrap.toClass()
+[LWJGL] GLGraphics toClass hook+thunks arch=amd64
+[AccsModel] registered
+[AccsSkinSkill] UserInfo skin skill check + UserItems skin-token hide hooked
+[AccsSkinTech] StagePlayerData.addTech skin filter hooked
+[AccsSkinEquip] PartsSelectHandler accsskin slot + MixSelectPanel skin tokens hooked
+[WingmanShot] SoundHook 203 lazy /accs/soldier_skin/shot.snd
+[ValentineHit] SoundManager 36 lazy /accs/large_axe_valentine/hit.snd
+[SurgeAnchorBind] IncreaseMP2 view-accs remap hooked
+[SkinJpegPatch] JpegGLImage.toArrayGLImage rerouted to ImageIO+BGR
+[SkinJpegPatch] ga2.data.PlayerSkinCipherData.optimizeImage rerouted to ImageIO
+[SkinJpegPatch] ga2.data.PlayerSkinData.optimizeImage rerouted to ImageIO
+[SkinJpegPatch] CharacterSnapshot encode rerouted to ImageIO
+[SkinHd] cipher bodypts hooks applied
+[RepackedClasses] classes.jar repacked — skipping runtime bytecode patchers
+[HwIdX64] n_getHWID -> Java MAC fallback
+[WinYield] WinConsole.yield -> pace fps_cap=120 (x64)
+[LWJGL] WinConsole.makeCurrent hook arch=amd64
+[SceneQuality] registered
+[VecBake] d3dprj Z remap off (OpenGL NDC)
+[VecBake] x64 VecMovie bake hooks applied
+[X64Hit] PlayerModel.sendEvent attack trace log=false
+[DpiAware] SetProcessDPIAware ok (legacy system DPI)
+[MemoryGuard] watchdog started intervalMs=30000
+[GraphicsProbe] kgl2.dll present size=610304 — WGL path
+[RenderScale] pref=off published (ga2.kgl.renderscale=off)
+[ScreenShake] strength=0
+[GlGuard] GLArray native serialization on
+[GA2] charset=windows-1252
+[RoomCapacity] provider registered: OracleRaid capacity (flags)
+[StagePanelRegistry] provider registered: OracleRaidRoomPanel
+[OracleRaidRoom] client registrations installed
+[RoomCapacity] provider registered: Kart capacity (flags)
+[SafeGraphics] Java logical 1280x720; UI scale 1x
+[UiScale] config enabled=false debug=false base=1280x720 combat_ui=1.15
+[UiScalePatch] ui scale skipped (conf off or safegraphics)
+[LowSpec] config enabled=false
+[Settings1080] settings panel hooks applied
+[EndlessWaveExit] ExitRoomListener retire hook applied (MatchingEvent 112)
+[StageChatPatch] stage /ff and dev /lv /fl /next /tp /kill /god /revive chat commands hooked
+[GmMenuHide] applied
+[ExpeditionDraftClient] PlayerModel restore hook skipped (already frozen)
+[ExpeditionDraftClient] draft client receive hook applied (MatchingEvent 113-120)
+[SafeGatRoom] F9 and room-29 panorama hooks applied
+[LoungePanel] lounge panel ready (MyRoom via SafeGat)
+[TableGames] client ready tables=off
+[GuardianDungeonUi] ArcadeStagePanel denied-episode filter and EP900 party-gauge hooked
+[BattlePass] UI shell: Pass / Missions / Season tabs
+[BattlePass] RPC registered get_battle_pass=91050 claim_battle_pass_level=91051 buy_battle_pass_level=91052 buy_battle_pass_premium=91053 claim_battle_pass_all=91054 reroll_battle_pass_mission=91055
+[GuardianList] GuardianListPanel episode bounds guard applied
+[OutbreakTourList] TournamentListPanel outbreak tour guard applied
+[GachaPlace] Stage.addItem place hook
+[StageCrash] Stage.processCountDown crash guard applied
+[StageCrash] ga2.stage.Stage already loaded
+[StageCrash] Stage class hooks finalized
+[OutbreakMakeRoom] applied
+[Patch] CharaMakingPanel remote channel OK handler applied
+[Patch] TradeWindow client hooks applied
+[MatchRewardPopup] TopPanel.updateFrame flush hook inserted
+[Patch] Trade rank lock applied on TopPanel.processPlayerMenu
+[ClientDisplay] registered
+[Patch] Channel address hooks applied (session and stage link use source seams)
+[StageLink] registered
+[AvatarSkinGuard] avatar skin guard applied
+[SkinDisplay] equip-skin-map installed
+[EquipPreview] equip status guards applied
+[MemReclaimPatcher] ShutterManager hooks applied (validated transition reclaim + event scene flow)
+[TalkScriptPatch] talk translate + Kathy quest talk hooked
+[EventFlow] registered
+[EventSceneFlow] EventScene flow hooks applied
+[LabMenuPatch] lab menu choice filter hooked
+[StageExitFlow] AmpedDialog.showErrorDialog exit retry hook applied
+[GA2] Friend profile (modder + remote fixes)
+[Patch] classes.jar repacked — skipping SkinBBS bytecode patchers
+[EconomyPatch] ShopData.Item.getID kind=16 returns voiceset id
+[GachaServerPatch] FluidSetting hooks + ChannelServer cache applied (serverGacha=true serverEvents=true)
+[GachaClientPatch] normal gacha GET badge hook applied
+[GachaPlace] mix machine place hooks applied pos=(7,0.76,-2.62) dir=180
+[Patch] GameSetting calendar coverage hook applied (via SkinBBSPatcher)
+[CalendarClientPatch] calendar UI icon preview hooks applied (info panel + day grid)
+[MatchRewardPopup] RPC registered match_bonus_popup=91030
+[TableGames] RPC registered table_sit=91049 table_state=91047 table_chat=91048
+[GameCenter] RPC registered cashier=91180..91182
+[LanConfigRpc] RPC registered get_lan_config=91001 get_lan_gacha_snapshot=91003
+[HideSeek] StageCanvas controller/name source seam registered
+[ActionButton] action registered: com.nr.HalloweenMiningInput$1
+[StageSceneHooks] listener registered: com.nr.HalloweenMiningClientPatcher$RockListener
+[StageSceneHooks] StageCanvas.paint/StageClient.clear source seam registered
+[HalloweenMiningView] rock view registered on StageSceneHooks (paint/clear)
+[ActionButton] panel overlay registered: com.nr.Fishing2ClientPatcher$1
+[Fishing2] overlay registered
+[StageSceneHooks] listener registered: com.nr.Fishing2View
+[Fishing2] view registered
+[StageSceneHooks] listener registered: com.nr.HubRain
+[Fishing2] hub rain registered
+[StageSceneHooks] listener registered: com.nr.HubNightLight
+[StageSceneHooks] listener registered: com.nr.HubNightLights
+[Fishing2] hub night registered
+[CatchDisplay] owner click seam registered feature=aquarium
+[Fishing2] notice hook registered (rare-catch announcement)
+[StageSceneHooks] listener registered: com.nr.PetFollow
+[PetNames] name tags registered
+[Pets] client ready (follow drawing, emote mirroring)
+[GameCenterSit] seat hook registered (Game Center stools, campfire face-in)
+[SkinDisplay] PlayerAvatorView frozen
+[SkinDisplay] display-only skin draw + cache gates applied
+[IdentityGate] skipped (dev)
+ENTRANCE IP = 127.0.0.1:9000
+[GA2] ENTRANCE IP = 127.0.0.1:9000
+[ClientArchive] lang=en from bin/lang/en
+[ClientArchive] archive_ext=gtz2 — engine paths remap .kxr
+[ArchiveExtPatch] archive paths use .gtz2
+[TitleScenePatch] title panel path uses LAF dimensions
+[MapFlowPatch] DestinationBoard updateFrame hook applied
+[Ep900MaxMp] max MP hook registered
+[Vehicle] channel 91470 routed through the stage-message owner
+[Vehicle] client hook registered
+[ActionButton] panel overlay registered: com.nr.VehicleOverlay$2
+[BossContractValkClient] direct source presentation hooks registered
+[RoomCapacity] RoomCapacityHook registered (EpisodeList)
+[StagePanelRegistry] StagePanelHook registered (StageConnector.panelSetup)
+[OracleRaidClient] ItemHitHook registered (Archive Cube hit sound)
+[DevCmd] channel on F:\Ga2VN\devcmd
+[CmdRouter] client ids=16 rewriters=1
+[StageSceneHooks] listener registered: com.nr.SceneLightingClient
+[SceneLighting] startup requested=0 effective=0 (source launcher.settings)
+[StageUi] registered
+[StagePanelUi] registered
+[LoungeUi] registered
+[newt] loaded 0.1.0 abi=1
+[LWJGL] createCapabilities: no current GL yet - will retry
+no GPK : java.lang.UnsatisfiedLinkError: ga2.client.SDOAClient.openGPK()V
+not bind port
+[LogNoise] repeated/queue-full lines suppressed=2
+CONTROLLERS : 0
+PW CHECK file:2dc4dc  in:2dc4dc   size:456889677
+[newt] piece=kxr impl=rust
+PW CHECK file:2dc4dc  in:2dc4dc   size:155503614
+PW CHECK file:2dc4dc  in:2dc4dc   size:510364080
+PW CHECK file:2dc4dc  in:2dc4dc   size:72790492
+PW CHECK file:2dc4dc  in:2dc4dc   size:69160112
+[MOUNT] Extracted_Updates terpasang
+PW CHECK file:34b64e  in:34b64e   size:11752858
+[LOUNGE-TYPE] [Ljava.lang.Object; len=14
+[NPC-INJECT] New City NPCs ready (npc.len=9151)
+[GameCenterFlags] enabled=true lounge=15
+[OracleRaid] flags enabled=true max=6 sound=0
+[VoiceBake] baked custom voices length 201->212 furina=201 msphien=202 anhtinh=203 dio=204 pekora=210
+[MoveLever] rules loaded (movelevers + ep900 gear): 537 rows, 537 with grants, 534 combined, 0 skipped
+[BakedGs] gs.kxr calendar baked — skipping runtime CalendarPatcher
+[SeasonalMarket] none lounges=1 stage=/stage/lounge/market.sd2
+[AbgGatStage] stadium lounges=1 stage=/stage/lounge/stadium.sd2
+[GatPlusRows] client rows=7 open=0 stageTbl=55 sharedToursReset=0 sig=56-57-58-59-60-61-62-
+[Stormbreak] picker=0:63+;1:57+;3:56+;4:57+;5:57+;6:56+;7:57+;8:56+;9:57+; enabled=true
+[OracleArenaLighting] light installed at 19
+[OracleRaid] oracle bomb vehicle[110] registered path=/item/oracle_bomb/oracle_bomb.scm (copy of vehicle[1])
+[DirectTradePatch] direct_trade=on trademode=1 global_shop=off
+[EconomyPatch] bingo slot=0 medals 1->5
+[EconomyPatch] bingo slot=1 medals 2->10
+[EconomyPatch] bingo slot=2 medals 3->15
+[EconomyPatch] bingo slot=3 medals 5->25
+[EconomyPatch] bingo slot=4 medals 8->40
+[EconomyPatch] bingo slot=5 medals 10->50
+[EconomyPatch] game setting economy patch applied slots=6
+[TournamentEmblem] injected 18 emblems idx=107-109,143-144,236-239,245-253 lang=en scorerate=230 kind=5 sample=Kurone the 1vs1 Champ
+[EndlessWaveEmblem] injected emblems idx=125-139 lang=en sample=Bafa Chain Solo TOP 1
+[DungeonSkillExpedition] retune id=55 abilitylevel=4 val 400->700
+[DungeonSkillExpedition] retune id=60 abilitylevel=4 val 400->700
+[DungeonSkillExpedition] retune id=65 abilitylevel=4 val 400->700
+[DungeonSkillExpedition] retune id=70 abilitylevel=4 val 400->700
+[DungeonSkillExpedition] retune id=74 abilitylevel=3 val 400->600
+[DungeonSkillExpedition] retune id=75 abilitylevel=4 val 400->700
+[DungeonSkillExpedition] unlocked=9 retuned=6 (Lv5 POWER + Bomber; full type-25 stub scan; retail vals + stock recipes)
+[EndlessWaveDrop] regular pool invalid (empty) — using built-in defaults
+[EndlessWaveDrop] milestone pool invalid (empty) — using built-in defaults
+[EndlessWave] drop tables ready tierLottery=T2-0.25 T5=0.005 depthRef=30 rarityHalf=30 currencyBias=2.5 currencyMult=1.0 monsterDrop=true monsterDiv=200 monsterChance=0.005 chaseLottery=true fallbackReg=true fallbackMile=true
+[EndlessWave] feature enabled=true (always-on prod)
+[EndlessWave] ruin pools episode=244 bosses=22 normals=20 (capped max=22) swapPct=35
+[EndlessWave] merged milestone bosses=22 (conf=10 ruin=22)
+[EndlessWave] ep900 private catalog dungeon=900 normals=67 bosses=22 ids=3900-3999 fp=da1b5a79
+[EndlessWave] injected episode=900 source=241 stage=900,0 timeattack=false dungeonFloors=30 weeklyType=15 emblems=118/119 ruinBosses=22 ruinNormals=67 ruinSwapPct=35
+[LogNoise] repeated/queue-full lines suppressed=1
+[EndlessWave] regular pool failed catalog filter — defaults
+[EndlessWave] milestone pool failed catalog filter — defaults
+[EndlessWave] drop tables catalog-validated maxTier=4 skill20=15 skill50=15 skillcard=15 currencyMult=1.0 monsterDrop=true monsterDiv=200 monsterPool=true fallbackReg=false fallbackMile=false
+[OutbreakTour] injected FFA tour id=10 name=Outbreak players=4-8
+[OutbreakTour] injected ABG tour id=14 name=Amped Battle Ground players=6-8
+[Getz2Token] minted eventitem[83] Getz2 Token
+[Getz2Scrap] minted eventitem[84] Getz2 Scrap
+[HalloweenMiningItems] minted mat 2085-2087
+[FairyGacha] exchange patched lists=22 price=115 prizes=25
+[CalendarExchange] tiers=3 stacks=15
+[SettingGate] repatch epoch=0 reason=gs-identity
+[HUB-HOOK] hubDistrict=com.nr.HubDistrictClient@3d0cac1f
+[HUB-LOUNGE16] ga2.data.LoungeData@3e8b3b79
+[HUB-DEST] {destination.photo=res:/stage/seasonal/expandable_hub/icon/placeimage_expandablehub.agi, destination.name_vi=res:/stage/seasonal/expandable_hub/icon/placebannername_expandablehub_vi.agi, destination.offset=159,2, destination.icon=res:/stage/seasonal/expandable_hub/icon/expandablehub.agi, destination.banner=res:/stage/seasonal/expandable_hub/icon/placebanner_expandablehub.agi, destination.mapicon=30,115, destination.chara=res:/stage/seasonal/expandable_hub/icon/s_dolores_n.agi, destination.template=list_boss, destination.mapicon_size=30, destination.name_en=res:/stage/seasonal/expandable_hub/icon/placebannername_expandablehub_en.agi, destination.occupied=list_valshark, destination.anchor=list_boss, destination.offset_alt=0,85}
+[LANPLAY-CLIENT] before=false
+[EP900-CLIENT] isCapable=true
+PW CHECK file:5b014de2  in:34b64e   size:151228
+[DirectTradePatch] roten_stalls=off
+[EconomyPatch] shop id=11 num=1 rmprice 50->1000
+[EconomyPatch] shop id=13 num=1 rmprice 250->3000
+[EconomyPatch] shop added kind=8 id=71 rmprice=200
+[EconomyPatch] shop added kind=8 id=9000 rmprice=100
+[EconomyPatch] shop removed stale kind=16 id=204
+[EconomyPatch] shop removed stale kind=16 id=203
+[EconomyPatch] shop removed stale kind=16 id=202
+[EconomyPatch] shop removed stale kind=16 id=201
+[EconomyPatch] shop removed stale kind=16 id=1
+[EconomyPatch] shop removed stale kind=16 id=2
+[EconomyPatch] shop removed stale kind=16 id=3
+[EconomyPatch] shop removed stale kind=16 id=4
+[EconomyPatch] shop removed stale kind=16 id=5
+[EconomyPatch] shop removed stale kind=16 id=6
+[EconomyPatch] shop removed stale kind=16 id=7
+[EconomyPatch] shop removed stale kind=16 id=8
+[EconomyPatch] shop removed stale kind=16 id=9
+[EconomyPatch] shop removed stale kind=16 id=10
+[EconomyPatch] shop removed stale kind=16 id=11
+[EconomyPatch] shop removed stale kind=16 id=12
+[EconomyPatch] shop removed stale kind=16 id=13
+[EconomyPatch] shop removed stale kind=16 id=14
+[EconomyPatch] shop removed stale kind=16 id=51
+[EconomyPatch] shop removed stale kind=16 id=52
+[EconomyPatch] shop removed stale kind=16 id=53
+[EconomyPatch] shop removed stale kind=16 id=54
+[EconomyPatch] shop removed stale kind=16 id=90
+[EconomyPatch] shop removed stale kind=16 id=91
+[EconomyPatch] shop removed stale kind=16 id=99
+[EconomyPatch] shop removed stale kind=16 id=101
+[EconomyPatch] shop removed stale kind=16 id=102
+[EconomyPatch] shop removed stale kind=16 id=103
+[EconomyPatch] shop removed stale kind=16 id=104
+[EconomyPatch] shop removed stale kind=16 id=106
+[EconomyPatch] shop removed stale kind=16 id=108
+[EconomyPatch] shop removed stale kind=16 id=112
+[EconomyPatch] shop removed stale kind=16 id=114
+[EconomyPatch] shop removed stale kind=16 id=115
+[EconomyPatch] shop removed stale kind=16 id=116
+[EconomyPatch] shop removed stale kind=16 id=120
+[EconomyPatch] shop removed stale kind=16 id=122
+[EconomyPatch] shop removed stale kind=16 id=124
+[EconomyPatch] shop removed stale kind=16 id=126
+[EconomyPatch] shop removed stale kind=16 id=127
+[EconomyPatch] shop removed stale kind=16 id=128
+[EconomyPatch] shop removed stale kind=16 id=129
+[EconomyPatch] shop updated kind=16 id=205 gmprice=50000
+[EconomyPatch] shop updated kind=16 id=206 gmprice=50000
+[EconomyPatch] shop updated kind=16 id=207 gmprice=50000
+[EconomyPatch] shop updated kind=16 id=208 gmprice=50000
+[EconomyPatch] shop updated kind=16 id=209 gmprice=50000
+[EconomyPatch] shop updated kind=16 id=210 gmprice=50000
+[EconomyPatch] shop updated kind=16 id=211 gmprice=50000
+[EconomyPatch] shop added kind=5 id=3699 gmprice=1000
+[EconomyPatch] shop added kind=5 id=3703 gmprice=250000
+[EconomyPatch] shop added kind=5 id=3706 gmprice=300000
+[EconomyPatch] shop added kind=5 id=3729 gmprice=300000
+[EconomyPatch] shop added kind=5 id=3732 gmprice=300000
+[EconomyPatch] shop updated kind=0 id=38 rmprice=2000
+[EconomyPatch] shop added kind=0 id=39 rmprice=2000
+[EconomyPatch] shop added kind=4 id=1441 gmprice=200
+[EconomyPatch] shop added kind=4 id=1442 gmprice=200
+[EconomyPatch] shop added kind=4 id=1443 gmprice=200
+[EconomyPatch] shop added kind=4 id=1447 gmprice=200
+[EconomyPatch] shop added kind=4 id=1444 gmprice=200
+[EconomyPatch] shop added kind=4 id=1445 gmprice=200
+[EconomyPatch] shop added kind=4 id=1446 gmprice=200
+[EconomyPatch] shop updated kind=8 id=65 gmprice=450
+[EconomyPatch] shop updated kind=8 id=66 gmprice=450
+[EconomyPatch] fluid setting economy patch applied
+initSetting set_inital:ga2.setting.FluidSetting@5f1483fd
+[KWTManager] ui font scale off: 0 scaled faces
+[DisplayPatch] all Java resolution slots fixed at 1280x720
+PW CHECK file:-6105fcd2  in:-6105fcd2   size:6153
+[ColorGrade] startup preference=off (changes require restart)
+[Ultra] startup preference=off (changes require restart)
+[X64Scene] msaa request=0 (quality 0, conf cap 4)
+[VecBake] skip empty sha1=5f955c8421f98f9d328fb3facb97ab5e08fec536
+[VecBake] attached sha1=a4223086efdab7373e84169fbe944fc13e88b6cb frames=70 800x600 fps=30
+[VecBake] skip empty sha1=1d4f0b4f74ae652d5018abc5401839e2c15e6fcc
+[VecBake] attached sha1=2e20ea914dbc77326a58256d2e5392a33180d4f5 frames=90 512x128 fps=30
+[VecBake] attached sha1=3710bd200de8a12e64ed9995a967b5d0f57e7f70 frames=50 800x600 fps=30
+[VecBake] skip empty sha1=8021a661332778824e96afa48a701b1cd1c08737
+[VecBake] skip empty sha1=1c09c2ac89af12319213008f3f1b03e0ead1f8fb
+[VecBake] skip empty sha1=7d35a99ddac2be5e72402fa189e5085823849cf4
+[VecBake] skip empty sha1=b9b827f49fadfe242cd8746a9fc33810acf41b8a
+[VecBake] skip empty sha1=ea222516ce4bb2fcd3de8d45cfd9dfbbe9939afe
+[VecBake] skip empty sha1=3a69ef3ce2f7f097e0883de636b8e5e9a648759e
+[VecBake] skip empty sha1=23b3b3bb971e068501167bbe238ab36389239b87
+[VecBake] skip empty sha1=448f46252ed7b9e0b406eefe199013f916a243e5
+[VecBake] skip empty sha1=854863e2d52f9517fe16657a69295a02dd18dd82
+[VecBake] skip empty sha1=6b718135082b6ae902ca4927f4bfe1184f7a994f
+[VecBake] skip empty sha1=093ed954d2a0ecddef6d795e3d3b2f2851478dd2
+[VecBake] skip empty sha1=54493497835d3b95f2c26c1cedff8efe6947a543
+[VecBake] attached sha1=bbb1880b98ce5df7c5eec9e6929d5a7606c63eac frames=80 800x600 fps=30
+[VecBake] skip empty sha1=1574fe8f0400eeb7fc6622f46ab5e389bbe345b7
+[VecBake] skip empty sha1=789fb32cfb9720c0b219a20a1c0b8e3201b97fb7
+[VecBake] skip empty sha1=3b7ec0113bcf407e818944952196d6351a486cb1
+[VecBake] skip empty sha1=4fe926bf88f666699af54a46e4c9dd61416416c3
+[VecBake] skip empty sha1=fba38de93e8ff6a4934541ca143c3bc8fd62e9d5
+----- PIXELFORMAT ref:11 -----
+COLOR BITS:32(8,8,8),8
+DEPTH BITS:24
+STENCIL BITS:8
+[LWJGL] glfwInit ok monitor=1366x768 arch=amd64 - no glfwCreateWindow
+[LWJGL] createCapabilities ok arch=amd64 ktpraf=kgl2
+[X64Fullscreen] mode=window tier=1280x720
+false
+< GAnl-Thread > Start: accont="UA-31681671-11"
+KWTStruct versionID:1
+[FrameStall] #1 ms=1045 samples=2
+[FrameStall] #1 x1 RUNNABLE: kotori.kwt.Component.isEnabled(Component.java:205) < kotori.kwt.Component.isEnabled(Component.java:205) < kotori.kwt.KWTManager.moveCheck(KWTManager.java:704) < kotori.kwt.KWTManager.updateMouse(KWTManager.java:672) < kotori.kwt.KWTManager.process(KWTManager.java:335) < ga2.client.GetAmped2.process(GetAmped2.java:977) < ga2.client.GetAmped2.appmain(GetAmped2.java:562) < ga2.client.GetAmped2.main(GetAmped2.java:434) < com.nr.GA2.runMain(GA2.java:408) < com.nr.GA2.main(GA2.java:36) < sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) < sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) < sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) < java.lang.reflect.Method.invoke(Method.java:498)
+[FrameStall] #1 x1 RUNNABLE: java.lang.Thread.yield(Native Method) < com.nr.WinConsoleYieldPatcher.paceFrame(WinConsoleYieldPatcher.java:99) < com.nr.WinConsoleYieldPatcher.pace(WinConsoleYieldPatcher.java:83) < kotori.app.win32.WinConsole.yield(WinConsole.java) < ga2.client.GetAmped2.process(GetAmped2.java:980) < ga2.client.GetAmped2.appmain(GetAmped2.java:562) < ga2.client.GetAmped2.main(GetAmped2.java:434) < com.nr.GA2.runMain(GA2.java:408) < com.nr.GA2.main(GA2.java:36) < sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) < sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) < sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) < java.lang.reflect.Method.invoke(Method.java:498) < java.lang.invoke.LambdaForm$DMH/401625763.invokeSpecial_L3_L(LambdaForm$DMH)
+[FrameStall] #2 ms=1354 samples=1
+[FrameStall] #2 x3 BLOCKED: ga2.client.GetAmped2.process(GetAmped2.java:947) < ga2.client.GetAmped2.appmain(GetAmped2.java:562) < ga2.client.GetAmped2.main(GetAmped2.java:434) < com.nr.GA2.runMain(GA2.java:408) < com.nr.GA2.main(GA2.java:36) < sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) < sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) < sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) < java.lang.reflect.Method.invoke(Method.java:498) < java.lang.invoke.LambdaForm$DMH/401625763.invokeSpecial_L3_L(LambdaForm$DMH) < java.lang.invoke.LambdaForm$BMH/232307208.reinvoke(LambdaForm$BMH) < java.lang.invoke.LambdaForm$MH/546718765.invokeExact_MT(LambdaForm$MH) < java.lang.invoke.MethodHandleImpl$BindCaller$T/1668016508.invoke_V(MethodHandleImpl.java:1258) < java.lang.invoke.LambdaForm$DMH/396873410.invokeStatic_LL_L(LambdaForm$DMH)
+[FrameStall] #3 ms=654 samples=1
+[FrameStall] #3 x1 RUNNABLE: kotori.gfx.GLGraphics.n_kglBindTexture(Native Method) < kotori.gfx.GLGraphics.kglBindTexture(GLGraphics.java:199) < kotori.kwt.KWTGraphics.kglBindTexture(KWTGraphics.java:588) < kotori.gfx.img.Texture.bind(Texture.java:33) < kotori.gfx.img.FilteredTexture.bind(FilteredTexture.java:48) < ga2.gfx.AmpedScene$AmpedModelRenderer.bindTexture(AmpedScene.java:878) < kotori.gfx.StaticModel$ModelRenderer.drawLighting(StaticModel.java:459) < ga2.gfx.AmpedScene$AmpedModelRenderer.draw(AmpedScene.java:917) < kotori.gfx.StaticModel.draw(StaticModel.java:118) < kotori.gfx.JointModel.draw(JointModel.java:55) < kotori.gfx.KGLFilterModel.draw(KGLFilterModel.java:62) < kotori.gfx.KGLScriptModel.draw(KGLScriptModel.java:538) < ga2.gfx.PlayerView$PartsView.draw(PlayerView.java:447) < ga2.gfx.PlayerView$PlayerViewRenderer.drawOpaque(PlayerView.java:667)
+[FrameStall] #4 ms=1998 samples=3
+[FrameStall] #4 x3 BLOCKED: kotori.kwt.KWTManager.process(KWTManager.java:342) < ga2.client.GetAmped2.process(GetAmped2.java:977) < ga2.client.GetAmped2.appmain(GetAmped2.java:562) < ga2.client.GetAmped2.main(GetAmped2.java:434) < com.nr.GA2.runMain(GA2.java:408) < com.nr.GA2.main(GA2.java:36) < sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) < sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) < sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) < java.lang.reflect.Method.invoke(Method.java:498) < java.lang.invoke.LambdaForm$DMH/401625763.invokeSpecial_L3_L(LambdaForm$DMH) < java.lang.invoke.LambdaForm$BMH/232307208.reinvoke(LambdaForm$BMH) < java.lang.invoke.LambdaForm$MH/546718765.invokeExact_MT(LambdaForm$MH) < java.lang.invoke.MethodHandleImpl$BindCaller$T/1668016508.invoke_V(MethodHandleImpl.java:1258)
+[FrameStall] #4 x1 RUNNABLE: javax.imageio.spi.IIORegistry.registerStandardSpis(IIORegistry.java:174) < javax.imageio.spi.IIORegistry.<init>(IIORegistry.java:137) < javax.imageio.spi.IIORegistry.getDefaultInstance(IIORegistry.java:159) < javax.imageio.ImageIO.<clinit>(ImageIO.java:64) < com.nr.SkinJpegDecoder.toArrayGLImage(SkinJpegDecoder.java:30) < kotori.gfx.img.JpegGLImage.toArrayGLImage(JpegGLImage.java) < kotori.gfx.img.JpegGLImage.texImage(JpegGLImage.java:102) < kotori.gfx.img.GLImage.texImage(GLImage.java:470) < kotori.gfx.img.AbstractTexture._texImage(AbstractTexture.java:119) < kotori.gfx.img.ResourceTexture._texImage(ResourceTexture.java:58) < kotori.gfx.img.AbstractTexture.texImage(AbstractTexture.java:70) < kotori.gfx.img.AbstractTexture.register(AbstractTexture.java:59) < kotori.gfx.img.AbstractTexture.register(AbstractTexture.java:48) < kotori.gfx.img.FilteredTexture.register(FilteredTexture.java:36)
+[FrameStall] #4 x1 RUNNABLE: com.nr.SkinJpegDecoder.copyFromBufferedImage(SkinJpegDecoder.java:96) < com.nr.SkinJpegDecoder.toArrayGLImage(SkinJpegDecoder.java:45) < kotori.gfx.img.JpegGLImage.toArrayGLImage(JpegGLImage.java) < kotori.gfx.img.JpegGLImage.texImage(JpegGLImage.java:102) < kotori.gfx.img.GLImage.texImage(GLImage.java:470) < kotori.gfx.img.AbstractTexture._texImage(AbstractTexture.java:119) < kotori.gfx.img.ResourceTexture._texImage(ResourceTexture.java:58) < kotori.gfx.img.AbstractTexture.texImage(AbstractTexture.java:70) < kotori.gfx.img.AbstractTexture.register(AbstractTexture.java:59) < kotori.gfx.img.AbstractTexture.register(AbstractTexture.java:48) < kotori.gfx.img.FilteredTexture.register(FilteredTexture.java:36) < ga2.gfx.AmpedScene$AmpedModelRenderer.register(AmpedScene.java:860) < kotori.gfx.StaticModel.register(StaticModel.java:98) < kotori.gfx.KGLFilterModel.register(KGLFilterModel.java:50)
+[SessionEnd] uptime=251s arch=x64 reason=clean
+[SessionStart] 2026-12-22 01:08:25 arch=x64 mode=2 java=1.8.0_502
+[X64Ortho] kglOrtho uses Mac GL bounds (no D3D +0.5 half-pixel)
+[X64Ortho] GLGraphics left open for LwjglGlBootstrap.toClass()
+[LWJGL] GLGraphics toClass hook+thunks arch=amd64
+[AccsModel] registered
+[AccsSkinSkill] UserInfo skin skill check + UserItems skin-token hide hooked
+[AccsSkinTech] StagePlayerData.addTech skin filter hooked
+[AccsSkinEquip] PartsSelectHandler accsskin slot + MixSelectPanel skin tokens hooked
+[WingmanShot] SoundHook 203 lazy /accs/soldier_skin/shot.snd
+[ValentineHit] SoundManager 36 lazy /accs/large_axe_valentine/hit.snd
+[SurgeAnchorBind] IncreaseMP2 view-accs remap hooked
+[SkinJpegPatch] JpegGLImage.toArrayGLImage rerouted to ImageIO+BGR
+[SkinJpegPatch] ga2.data.PlayerSkinCipherData.optimizeImage rerouted to ImageIO
+[SkinJpegPatch] ga2.data.PlayerSkinData.optimizeImage rerouted to ImageIO
+[SkinJpegPatch] CharacterSnapshot encode rerouted to ImageIO
+[SkinHd] cipher bodypts hooks applied
+[RepackedClasses] classes.jar repacked — skipping runtime bytecode patchers
+[HwIdX64] n_getHWID -> Java MAC fallback
+[WinYield] WinConsole.yield -> pace fps_cap=120 (x64)
+[LWJGL] WinConsole.makeCurrent hook arch=amd64
+[SceneQuality] registered
+[VecBake] d3dprj Z remap off (OpenGL NDC)
+[VecBake] x64 VecMovie bake hooks applied
+[X64Hit] PlayerModel.sendEvent attack trace log=false
+[DpiAware] SetProcessDPIAware ok (legacy system DPI)
+[MemoryGuard] watchdog started intervalMs=30000
+[GraphicsProbe] kgl2.dll present size=610304 — WGL path
+[RenderScale] pref=off published (ga2.kgl.renderscale=off)
+[ScreenShake] strength=0
+[GlGuard] GLArray native serialization on
+[GA2] charset=windows-1252
+[RoomCapacity] provider registered: OracleRaid capacity (flags)
+[StagePanelRegistry] provider registered: OracleRaidRoomPanel
+[OracleRaidRoom] client registrations installed
+[RoomCapacity] provider registered: Kart capacity (flags)
+[SafeGraphics] Java logical 1280x720; UI scale 1x
+[UiScale] config enabled=false debug=false base=1280x720 combat_ui=1.15
+[UiScalePatch] ui scale skipped (conf off or safegraphics)
+[LowSpec] config enabled=false
+[Settings1080] settings panel hooks applied
+[EndlessWaveExit] ExitRoomListener retire hook applied (MatchingEvent 112)
+[StageChatPatch] stage /ff and dev /lv /fl /next /tp /kill /god /revive chat commands hooked
+[GmMenuHide] applied
+[ExpeditionDraftClient] PlayerModel restore hook skipped (already frozen)
+[ExpeditionDraftClient] draft client receive hook applied (MatchingEvent 113-120)
+[SafeGatRoom] F9 and room-29 panorama hooks applied
+[LoungePanel] lounge panel ready (MyRoom via SafeGat)
+[TableGames] client ready tables=off
+[GuardianDungeonUi] ArcadeStagePanel denied-episode filter and EP900 party-gauge hooked
+[BattlePass] UI shell: Pass / Missions / Season tabs
+[BattlePass] RPC registered get_battle_pass=91050 claim_battle_pass_level=91051 buy_battle_pass_level=91052 buy_battle_pass_premium=91053 claim_battle_pass_all=91054 reroll_battle_pass_mission=91055
+[GuardianList] GuardianListPanel episode bounds guard applied
+[OutbreakTourList] TournamentListPanel outbreak tour guard applied
+[GachaPlace] Stage.addItem place hook
+[StageCrash] Stage.processCountDown crash guard applied
+[StageCrash] ga2.stage.Stage already loaded
+[StageCrash] Stage class hooks finalized
+[OutbreakMakeRoom] applied
+[Patch] CharaMakingPanel remote channel OK handler applied
+[Patch] TradeWindow client hooks applied
+[MatchRewardPopup] TopPanel.updateFrame flush hook inserted
+[Patch] Trade rank lock applied on TopPanel.processPlayerMenu
+[ClientDisplay] registered
+[Patch] Channel address hooks applied (session and stage link use source seams)
+[StageLink] registered
+[AvatarSkinGuard] avatar skin guard applied
+[SkinDisplay] equip-skin-map installed
+[EquipPreview] equip status guards applied
+[MemReclaimPatcher] ShutterManager hooks applied (validated transition reclaim + event scene flow)
+[TalkScriptPatch] talk translate + Kathy quest talk hooked
+[EventFlow] registered
+[EventSceneFlow] EventScene flow hooks applied
+[LabMenuPatch] lab menu choice filter hooked
+[StageExitFlow] AmpedDialog.showErrorDialog exit retry hook applied
+[GA2] Friend profile (modder + remote fixes)
+[Patch] classes.jar repacked — skipping SkinBBS bytecode patchers
+[EconomyPatch] ShopData.Item.getID kind=16 returns voiceset id
+[GachaServerPatch] FluidSetting hooks + ChannelServer cache applied (serverGacha=true serverEvents=true)
+[GachaClientPatch] normal gacha GET badge hook applied
+[GachaPlace] mix machine place hooks applied pos=(7,0.76,-2.62) dir=180
+[Patch] GameSetting calendar coverage hook applied (via SkinBBSPatcher)
+[CalendarClientPatch] calendar UI icon preview hooks applied (info panel + day grid)
+[MatchRewardPopup] RPC registered match_bonus_popup=91030
+[TableGames] RPC registered table_sit=91049 table_state=91047 table_chat=91048
+[GameCenter] RPC registered cashier=91180..91182
+[LanConfigRpc] RPC registered get_lan_config=91001 get_lan_gacha_snapshot=91003
+[HideSeek] StageCanvas controller/name source seam registered
+[ActionButton] action registered: com.nr.HalloweenMiningInput$1
+[StageSceneHooks] listener registered: com.nr.HalloweenMiningClientPatcher$RockListener
+[StageSceneHooks] StageCanvas.paint/StageClient.clear source seam registered
+[HalloweenMiningView] rock view registered on StageSceneHooks (paint/clear)
+[ActionButton] panel overlay registered: com.nr.Fishing2ClientPatcher$1
+[Fishing2] overlay registered
+[StageSceneHooks] listener registered: com.nr.Fishing2View
+[Fishing2] view registered
+[StageSceneHooks] listener registered: com.nr.HubRain
+[Fishing2] hub rain registered
+[StageSceneHooks] listener registered: com.nr.HubNightLight
+[StageSceneHooks] listener registered: com.nr.HubNightLights
+[Fishing2] hub night registered
+[CatchDisplay] owner click seam registered feature=aquarium
+[Fishing2] notice hook registered (rare-catch announcement)
+[StageSceneHooks] listener registered: com.nr.PetFollow
+[PetNames] name tags registered
+[Pets] client ready (follow drawing, emote mirroring)
+[GameCenterSit] seat hook registered (Game Center stools, campfire face-in)
+[SkinDisplay] PlayerAvatorView frozen
+[SkinDisplay] display-only skin draw + cache gates applied
+[IdentityGate] skipped (dev)
+ENTRANCE IP = 127.0.0.1:9000
+[GA2] ENTRANCE IP = 127.0.0.1:9000
+[ClientArchive] lang=en from bin/lang/en
+[ClientArchive] archive_ext=gtz2 — engine paths remap .kxr
+[ArchiveExtPatch] archive paths use .gtz2
+[TitleScenePatch] title panel path uses LAF dimensions
+[MapFlowPatch] DestinationBoard updateFrame hook applied
+[Ep900MaxMp] max MP hook registered
+[Vehicle] channel 91470 routed through the stage-message owner
+[Vehicle] client hook registered
+[ActionButton] panel overlay registered: com.nr.VehicleOverlay$2
+[BossContractValkClient] direct source presentation hooks registered
+[RoomCapacity] RoomCapacityHook registered (EpisodeList)
+[StagePanelRegistry] StagePanelHook registered (StageConnector.panelSetup)
+[OracleRaidClient] ItemHitHook registered (Archive Cube hit sound)
+[DevCmd] channel on F:\Ga2VN\devcmd
+[CmdRouter] client ids=16 rewriters=1
+[StageSceneHooks] listener registered: com.nr.SceneLightingClient
+[SceneLighting] startup requested=0 effective=0 (source launcher.settings)
+[StageUi] registered
+[StagePanelUi] registered
+[LoungeUi] registered
+[newt] loaded 0.1.0 abi=1
+[LWJGL] createCapabilities: no current GL yet - will retry
+no GPK : java.lang.UnsatisfiedLinkError: ga2.client.SDOAClient.openGPK()V
+not bind port
+[LogNoise] repeated/queue-full lines suppressed=2
+CONTROLLERS : 0
+PW CHECK file:2dc4dc  in:2dc4dc   size:456889677
+[newt] piece=kxr impl=rust
+PW CHECK file:2dc4dc  in:2dc4dc   size:155503614
+PW CHECK file:2dc4dc  in:2dc4dc   size:510364080
+PW CHECK file:2dc4dc  in:2dc4dc   size:72790492
+PW CHECK file:2dc4dc  in:2dc4dc   size:69160112
+[MOUNT] Extracted_Updates terpasang
+PW CHECK file:34b64e  in:34b64e   size:11752858
+[LOUNGE-TYPE] [Ljava.lang.Object; len=14
+[NPC-INJECT] New City NPCs ready (npc.len=9151)
+[GameCenterFlags] enabled=true lounge=15
+[OracleRaid] flags enabled=true max=6 sound=0
+[VoiceBake] baked custom voices length 201->212 furina=201 msphien=202 anhtinh=203 dio=204 pekora=210
+[MoveLever] rules loaded (movelevers + ep900 gear): 537 rows, 537 with grants, 534 combined, 0 skipped
+[BakedGs] gs.kxr calendar baked — skipping runtime CalendarPatcher
+[SeasonalMarket] none lounges=1 stage=/stage/lounge/market.sd2
+[AbgGatStage] stadium lounges=1 stage=/stage/lounge/stadium.sd2
+[GatPlusRows] client rows=7 open=0 stageTbl=55 sharedToursReset=0 sig=56-57-58-59-60-61-62-
+[Stormbreak] picker=0:63+;1:57+;3:56+;4:57+;5:57+;6:56+;7:57+;8:56+;9:57+; enabled=true
+[OracleArenaLighting] light installed at 19
+[OracleRaid] oracle bomb vehicle[110] registered path=/item/oracle_bomb/oracle_bomb.scm (copy of vehicle[1])
+[DirectTradePatch] direct_trade=on trademode=1 global_shop=off
+[EconomyPatch] bingo slot=0 medals 1->5
+[EconomyPatch] bingo slot=1 medals 2->10
+[EconomyPatch] bingo slot=2 medals 3->15
+[EconomyPatch] bingo slot=3 medals 5->25
+[EconomyPatch] bingo slot=4 medals 8->40
+[EconomyPatch] bingo slot=5 medals 10->50
+[EconomyPatch] game setting economy patch applied slots=6
+[TournamentEmblem] injected 18 emblems idx=107-109,143-144,236-239,245-253 lang=en scorerate=230 kind=5 sample=Kurone the 1vs1 Champ
+[EndlessWaveEmblem] injected emblems idx=125-139 lang=en sample=Bafa Chain Solo TOP 1
+[DungeonSkillExpedition] retune id=55 abilitylevel=4 val 400->700
+[DungeonSkillExpedition] retune id=60 abilitylevel=4 val 400->700
+[DungeonSkillExpedition] retune id=65 abilitylevel=4 val 400->700
+[DungeonSkillExpedition] retune id=70 abilitylevel=4 val 400->700
+[DungeonSkillExpedition] retune id=74 abilitylevel=3 val 400->600
+[DungeonSkillExpedition] retune id=75 abilitylevel=4 val 400->700
+[DungeonSkillExpedition] unlocked=9 retuned=6 (Lv5 POWER + Bomber; full type-25 stub scan; retail vals + stock recipes)
+[EndlessWaveDrop] regular pool invalid (empty) — using built-in defaults
+[EndlessWaveDrop] milestone pool invalid (empty) — using built-in defaults
+[EndlessWave] drop tables ready tierLottery=T2-0.25 T5=0.005 depthRef=30 rarityHalf=30 currencyBias=2.5 currencyMult=1.0 monsterDrop=true monsterDiv=200 monsterChance=0.005 chaseLottery=true fallbackReg=true fallbackMile=true
+[EndlessWave] feature enabled=true (always-on prod)
+[EndlessWave] ruin pools episode=244 bosses=22 normals=20 (capped max=22) swapPct=35
+[EndlessWave] merged milestone bosses=22 (conf=10 ruin=22)
+[EndlessWave] ep900 private catalog dungeon=900 normals=67 bosses=22 ids=3900-3999 fp=da1b5a79
+[EndlessWave] injected episode=900 source=241 stage=900,0 timeattack=false dungeonFloors=30 weeklyType=15 emblems=118/119 ruinBosses=22 ruinNormals=67 ruinSwapPct=35
+[LogNoise] repeated/queue-full lines suppressed=1
+[EndlessWave] regular pool failed catalog filter — defaults
+[EndlessWave] milestone pool failed catalog filter — defaults
+[EndlessWave] drop tables catalog-validated maxTier=4 skill20=15 skill50=15 skillcard=15 currencyMult=1.0 monsterDrop=true monsterDiv=200 monsterPool=true fallbackReg=false fallbackMile=false
+[OutbreakTour] injected FFA tour id=10 name=Outbreak players=4-8
+[OutbreakTour] injected ABG tour id=14 name=Amped Battle Ground players=6-8
+[Getz2Token] minted eventitem[83] Getz2 Token
+[Getz2Scrap] minted eventitem[84] Getz2 Scrap
+[HalloweenMiningItems] minted mat 2085-2087
+[FairyGacha] exchange patched lists=22 price=115 prizes=25
+[CalendarExchange] tiers=3 stacks=15
+[SettingGate] repatch epoch=0 reason=gs-identity
+[HUB-HOOK] hubDistrict=com.nr.HubDistrictClient@49e4c2d5
+[HUB-LOUNGE16] ga2.data.LoungeData@24a2e565
+[HUB-DEST] {destination.photo=res:/stage/seasonal/expandable_hub/icon/placeimage_expandablehub.agi, destination.name_vi=res:/stage/seasonal/expandable_hub/icon/placebannername_expandablehub_vi.agi, destination.offset=159,2, destination.icon=res:/stage/seasonal/expandable_hub/icon/expandablehub.agi, destination.banner=res:/stage/seasonal/expandable_hub/icon/placebanner_expandablehub.agi, destination.mapicon=30,115, destination.chara=res:/stage/seasonal/expandable_hub/icon/s_dolores_n.agi, destination.template=list_boss, destination.mapicon_size=30, destination.name_en=res:/stage/seasonal/expandable_hub/icon/placebannername_expandablehub_en.agi, destination.occupied=list_valshark, destination.anchor=list_boss, destination.offset_alt=0,85}
+[LANPLAY-CLIENT] before=false
+[EP900-CLIENT] isCapable=true
+PW CHECK file:5b014de2  in:34b64e   size:151228
+[DirectTradePatch] roten_stalls=off
+[EconomyPatch] shop id=11 num=1 rmprice 50->1000
+[EconomyPatch] shop id=13 num=1 rmprice 250->3000
+[EconomyPatch] shop added kind=8 id=71 rmprice=200
+[EconomyPatch] shop added kind=8 id=9000 rmprice=100
+[EconomyPatch] shop removed stale kind=16 id=204
+[EconomyPatch] shop removed stale kind=16 id=203
+[EconomyPatch] shop removed stale kind=16 id=202
+[EconomyPatch] shop removed stale kind=16 id=201
+[EconomyPatch] shop removed stale kind=16 id=1
+[EconomyPatch] shop removed stale kind=16 id=2
+[EconomyPatch] shop removed stale kind=16 id=3
+[EconomyPatch] shop removed stale kind=16 id=4
+[EconomyPatch] shop removed stale kind=16 id=5
+[EconomyPatch] shop removed stale kind=16 id=6
+[EconomyPatch] shop removed stale kind=16 id=7
+[EconomyPatch] shop removed stale kind=16 id=8
+[EconomyPatch] shop removed stale kind=16 id=9
+[EconomyPatch] shop removed stale kind=16 id=10
+[EconomyPatch] shop removed stale kind=16 id=11
+[EconomyPatch] shop removed stale kind=16 id=12
+[EconomyPatch] shop removed stale kind=16 id=13
+[EconomyPatch] shop removed stale kind=16 id=14
+[EconomyPatch] shop removed stale kind=16 id=51
+[EconomyPatch] shop removed stale kind=16 id=52
+[EconomyPatch] shop removed stale kind=16 id=53
+[EconomyPatch] shop removed stale kind=16 id=54
+[EconomyPatch] shop removed stale kind=16 id=90
+[EconomyPatch] shop removed stale kind=16 id=91
+[EconomyPatch] shop removed stale kind=16 id=99
+[EconomyPatch] shop removed stale kind=16 id=101
+[EconomyPatch] shop removed stale kind=16 id=102
+[EconomyPatch] shop removed stale kind=16 id=103
+[EconomyPatch] shop removed stale kind=16 id=104
+[EconomyPatch] shop removed stale kind=16 id=106
+[EconomyPatch] shop removed stale kind=16 id=108
+[EconomyPatch] shop removed stale kind=16 id=112
+[EconomyPatch] shop removed stale kind=16 id=114
+[EconomyPatch] shop removed stale kind=16 id=115
+[EconomyPatch] shop removed stale kind=16 id=116
+[EconomyPatch] shop removed stale kind=16 id=120
+[EconomyPatch] shop removed stale kind=16 id=122
+[EconomyPatch] shop removed stale kind=16 id=124
+[EconomyPatch] shop removed stale kind=16 id=126
+[EconomyPatch] shop removed stale kind=16 id=127
+[EconomyPatch] shop removed stale kind=16 id=128
+[EconomyPatch] shop removed stale kind=16 id=129
+[EconomyPatch] shop updated kind=16 id=205 gmprice=50000
+[EconomyPatch] shop updated kind=16 id=206 gmprice=50000
+[EconomyPatch] shop updated kind=16 id=207 gmprice=50000
+[EconomyPatch] shop updated kind=16 id=208 gmprice=50000
+[EconomyPatch] shop updated kind=16 id=209 gmprice=50000
+[EconomyPatch] shop updated kind=16 id=210 gmprice=50000
+[EconomyPatch] shop updated kind=16 id=211 gmprice=50000
+[EconomyPatch] shop added kind=5 id=3699 gmprice=1000
+[EconomyPatch] shop added kind=5 id=3703 gmprice=250000
+[EconomyPatch] shop added kind=5 id=3706 gmprice=300000
+[EconomyPatch] shop added kind=5 id=3729 gmprice=300000
+[EconomyPatch] shop added kind=5 id=3732 gmprice=300000
+[EconomyPatch] shop updated kind=0 id=38 rmprice=2000
+[EconomyPatch] shop added kind=0 id=39 rmprice=2000
+[EconomyPatch] shop added kind=4 id=1441 gmprice=200
+[EconomyPatch] shop added kind=4 id=1442 gmprice=200
+[EconomyPatch] shop added kind=4 id=1443 gmprice=200
+[EconomyPatch] shop added kind=4 id=1447 gmprice=200
+[EconomyPatch] shop added kind=4 id=1444 gmprice=200
+[EconomyPatch] shop added kind=4 id=1445 gmprice=200
+[EconomyPatch] shop added kind=4 id=1446 gmprice=200
+[EconomyPatch] shop updated kind=8 id=65 gmprice=450
+[EconomyPatch] shop updated kind=8 id=66 gmprice=450
+[EconomyPatch] fluid setting economy patch applied
+initSetting set_inital:ga2.setting.FluidSetting@6d33a66e
+[KWTManager] ui font scale off: 0 scaled faces
+[DisplayPatch] all Java resolution slots fixed at 1280x720
+PW CHECK file:-6105fcd2  in:-6105fcd2   size:6153
+[ColorGrade] startup preference=off (changes require restart)
+[Ultra] startup preference=off (changes require restart)
+[X64Scene] msaa request=0 (quality 0, conf cap 4)
+[VecBake] skip empty sha1=5f955c8421f98f9d328fb3facb97ab5e08fec536
+[VecBake] attached sha1=a4223086efdab7373e84169fbe944fc13e88b6cb frames=70 800x600 fps=30
+[VecBake] skip empty sha1=1d4f0b4f74ae652d5018abc5401839e2c15e6fcc
+[VecBake] attached sha1=2e20ea914dbc77326a58256d2e5392a33180d4f5 frames=90 512x128 fps=30
+[VecBake] attached sha1=3710bd200de8a12e64ed9995a967b5d0f57e7f70 frames=50 800x600 fps=30
+[VecBake] skip empty sha1=8021a661332778824e96afa48a701b1cd1c08737
+[VecBake] skip empty sha1=1c09c2ac89af12319213008f3f1b03e0ead1f8fb
+[VecBake] skip empty sha1=7d35a99ddac2be5e72402fa189e5085823849cf4
+[VecBake] skip empty sha1=b9b827f49fadfe242cd8746a9fc33810acf41b8a
+[VecBake] skip empty sha1=ea222516ce4bb2fcd3de8d45cfd9dfbbe9939afe
+[VecBake] skip empty sha1=3a69ef3ce2f7f097e0883de636b8e5e9a648759e
+[VecBake] skip empty sha1=23b3b3bb971e068501167bbe238ab36389239b87
+[VecBake] skip empty sha1=448f46252ed7b9e0b406eefe199013f916a243e5
+[VecBake] skip empty sha1=854863e2d52f9517fe16657a69295a02dd18dd82
+[VecBake] skip empty sha1=6b718135082b6ae902ca4927f4bfe1184f7a994f
+[VecBake] skip empty sha1=093ed954d2a0ecddef6d795e3d3b2f2851478dd2
+[VecBake] skip empty sha1=54493497835d3b95f2c26c1cedff8efe6947a543
+[VecBake] attached sha1=bbb1880b98ce5df7c5eec9e6929d5a7606c63eac frames=80 800x600 fps=30
+[VecBake] skip empty sha1=1574fe8f0400eeb7fc6622f46ab5e389bbe345b7
+[VecBake] skip empty sha1=789fb32cfb9720c0b219a20a1c0b8e3201b97fb7
+[VecBake] skip empty sha1=3b7ec0113bcf407e818944952196d6351a486cb1
+[VecBake] skip empty sha1=4fe926bf88f666699af54a46e4c9dd61416416c3
+[VecBake] skip empty sha1=fba38de93e8ff6a4934541ca143c3bc8fd62e9d5
+----- PIXELFORMAT ref:11 -----
+COLOR BITS:32(8,8,8),8
+DEPTH BITS:24
+STENCIL BITS:8
+[LWJGL] glfwInit ok monitor=1366x768 arch=amd64 - no glfwCreateWindow
+[LWJGL] createCapabilities ok arch=amd64 ktpraf=kgl2
+[X64Fullscreen] mode=window tier=1280x720
+false
+< GAnl-Thread > Start: accont="UA-31681671-11"
+KWTStruct versionID:1
+[FrameStall] #1 ms=1021 samples=1
+[FrameStall] #1 x2 BLOCKED: ga2.client.GetAmped2.process(GetAmped2.java:947) < ga2.client.GetAmped2.appmain(GetAmped2.java:562) < ga2.client.GetAmped2.main(GetAmped2.java:434) < com.nr.GA2.runMain(GA2.java:408) < com.nr.GA2.main(GA2.java:36) < sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) < sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) < sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) < java.lang.reflect.Method.invoke(Method.java:498) < java.lang.invoke.LambdaForm$DMH/401625763.invokeSpecial_L3_L(LambdaForm$DMH) < java.lang.invoke.LambdaForm$BMH/1364913072.reinvoke(LambdaForm$BMH) < java.lang.invoke.LambdaForm$MH/546718765.invokeExact_MT(LambdaForm$MH) < java.lang.invoke.MethodHandleImpl$BindCaller$T/1058634310.invoke_V(MethodHandleImpl.java:1258) < java.lang.invoke.LambdaForm$DMH/396873410.invokeStatic_LL_L(LambdaForm$DMH)
+[FrameStall] #2 ms=648 samples=1
+[FrameStall] #2 x1 RUNNABLE: kotori.gfx.font.SystemFont.n_createCache(Native Method) < kotori.gfx.font.SystemFont$SystemFontCharacter.createCache(SystemFont.java:144) < kotori.gfx.font.BufferedFont.allocChar(BufferedFont.java:229) < kotori.gfx.font.BufferedFont$BufferedCharacter.prepare(BufferedFont.java:366) < kotori.gfx.font.BufferedFont.draw(BufferedFont.java:126) < kotori.kwt.KWTGraphics.drawString(KWTGraphics.java:395) < kotori.kwt.TextFigure.drawString(TextFigure.java:448) < kotori.kwt.TextFigure.paint(TextFigure.java:393) < kotori.kwt.TextFigure.paint(TextFigure.java:378) < kotori.kwt.Container$FigureEntry.paint(Container.java:1678) < kotori.kwt.Container.paint(Container.java:1058) < kotori.kwt.Component.paintComponent(Component.java:595) < kotori.kwt.Container$ComponentEntry.paint(Container.java:1534) < kotori.kwt.Container.paint(Container.java:1058)
+[FrameStall] #3 ms=1553 samples=4
+[FrameStall] #3 x1 BLOCKED: ga2.client.GetAmped2.process(GetAmped2.java:947) < ga2.client.GetAmped2.appmain(GetAmped2.java:562) < ga2.client.GetAmped2.main(GetAmped2.java:434) < com.nr.GA2.runMain(GA2.java:408) < com.nr.GA2.main(GA2.java:36) < sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) < sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) < sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) < java.lang.reflect.Method.invoke(Method.java:498) < java.lang.invoke.LambdaForm$DMH/401625763.invokeSpecial_L3_L(LambdaForm$DMH) < java.lang.invoke.LambdaForm$BMH/1364913072.reinvoke(LambdaForm$BMH) < java.lang.invoke.LambdaForm$MH/546718765.invokeExact_MT(LambdaForm$MH) < java.lang.invoke.MethodHandleImpl$BindCaller$T/1058634310.invoke_V(MethodHandleImpl.java:1258) < java.lang.invoke.LambdaForm$DMH/396873410.invokeStatic_LL_L(LambdaForm$DMH)
+[FrameStall] #3 x1 RUNNABLE: java.io.WinNTFileSystem.canonicalize0(Native Method) < java.io.WinNTFileSystem.canonicalize(WinNTFileSystem.java:485) < java.io.File.getCanonicalPath(File.java:626) < java.io.FilePermission$1.run(FilePermission.java:248) < java.io.FilePermission$1.run(FilePermission.java:236) < java.security.AccessController.doPrivileged(Native Method) < java.io.FilePermission.init(FilePermission.java:236) < java.io.FilePermission.<init>(FilePermission.java:310) < java.lang.SecurityManager.checkRead(SecurityManager.java:888) < java.io.File.isFile(File.java:888) < kotori.io.Resource.getResource(Resource.java) < kotori.io.ComboResource.getResource(ComboResource.java) < kotori.util.ResourceManager.getResource(ResourceManager.java:43) < kotori.gfx.KGLScriptModel.createMixture(KGLScriptModel.java:1752)
+[FrameStall] #3 x1 RUNNABLE: com.sun.imageio.plugins.jpeg.JPEGImageReader.readImage(Native Method) < com.sun.imageio.plugins.jpeg.JPEGImageReader.readInternal(JPEGImageReader.java:1262) < com.sun.imageio.plugins.jpeg.JPEGImageReader.read(JPEGImageReader.java:1058) < javax.imageio.ImageReader.read(ImageReader.java:939) < com.nr.SkinJpegDecoder.toArrayGLImage(SkinJpegDecoder.java:43) < kotori.gfx.img.JpegGLImage.toArrayGLImage(JpegGLImage.java) < kotori.gfx.img.JpegGLImage.texImage(JpegGLImage.java:102) < kotori.gfx.img.GLImage.texImage(GLImage.java:470) < kotori.gfx.img.AbstractTexture._texImage(AbstractTexture.java:119) < kotori.gfx.img.ResourceTexture._texImage(ResourceTexture.java:58) < kotori.gfx.img.AbstractTexture.texImage(AbstractTexture.java:70) < kotori.gfx.img.AbstractTexture.register(AbstractTexture.java:59) < kotori.gfx.img.AbstractTexture.register(AbstractTexture.java:48) < kotori.gfx.img.FilteredTexture.register(FilteredTexture.java:36)
+[FrameStall] #3 x1 RUNNABLE: kotori.gfx.GLGraphics.n_kglTexImage2D(Native Method) < kotori.gfx.GLGraphics.kglTexImage2D(GLGraphics.java:211) < kotori.kwt.KWTGraphics.kglTexImage2D(KWTGraphics.java:600) < kotori.gfx.img.ArrayGLImage.texImage(ArrayGLImage.java:414) < kotori.gfx.img.CLUGLImage.texImage(CLUGLImage.java:243) < kotori.gfx.img.GLImage.texImage(GLImage.java:470) < kotori.gfx.img.AbstractTexture._texImage(AbstractTexture.java:119) < kotori.gfx.img.ResourceTexture._texImage(ResourceTexture.java:58) < kotori.gfx.img.AbstractTexture.texImage(AbstractTexture.java:70) < kotori.gfx.img.AbstractTexture.register(AbstractTexture.java:59) < kotori.gfx.img.AbstractTexture.register(AbstractTexture.java:48) < kotori.gfx.img.FilteredTexture.register(FilteredTexture.java:36) < ga2.gfx.AmpedScene$AmpedModelRenderer.register(AmpedScene.java:860) < kotori.gfx.StaticModel.register(StaticModel.java:98)
+[SessionEnd] uptime=131s arch=x64 reason=clean

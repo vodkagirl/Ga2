@@ -1,0 +1,288 @@
+-- ClientLog start [12/22 02:08:44] -- 
+[LauncherInit] launcher language tw->us
+KWTStruct versionID:1
+KWTStruct versionID:2
+[newt-time] launch->login ms=16722
+[PatchedTitleScene] friend title scene
+KWTStruct versionID:1
+[MemoryGuard] heap=14% uptime=30s arch=x64
+setPeriod:-1
+process:0
+[Mismatch MailCache]:DeleteCache!!!
+KWTStruct versionID:2
+_enterAnotherChannel : /127.0.0.1:9000
+SAME CHANNEL IP/PORT : 127.0.0.1/127.0.0.1:9000
+enterChannel eid : 16777218, player1
+userdata.info style:1, accs:1386, weapon0
+  10:1          11:1          20:1          22:1        
+  23:1          30:1          50:f         400:1        
+ 401:1         427:1         500:1        
+TOO LONG DT WHILE CONNECTION ENGINE[GA2.TCP] : 19  selects:1 pendings:0
+ga2.data.net.AmpedException: java.io.EOFException [errid:0x10]
+	at ga2.client.GetAmped2._command(GetAmped2.java:2139)
+	at ga2.client.GetAmped2._command(GetAmped2.java:2130)
+	at ga2.client.GetAmped2.command(GetAmped2.java:2119)
+	at ga2.client.MailCache.checkNewMail(MailCache.java:498)
+	at ga2.client.GetAmped2.enterChannel(GetAmped2.java:1927)
+	at ga2.client.GetAmped2.enterChannel(GetAmped2.java:1826)
+	at ga2.client.GetAmped2.enter(GetAmped2.java:1812)
+	at ga2.client.ui.ChannelSelectScene.enter(ChannelSelectScene.java:319)
+	at ga2.client.ui.ChannelSelectScene$ChannelItem.mousePressed(ChannelSelectScene.java:461)
+	at kotori.kwt.Component.processMouseEvent(Component.java:955)
+	at kotori.kwt.Component.processEvent(Component.java:872)
+	at kotori.kwt.Component.postEvent(Component.java:850)
+	at kotori.kwt.Component.postEvent(Component.java:863)
+	at kotori.kwt.EventDispatchThread.dispatchEvent(EventDispatchThread.java:88)
+	at kotori.kwt.EventDispatchThread.eventLoop(EventDispatchThread.java:70)
+	at kotori.kwt.EventDispatchThread.eventLoop(EventDispatchThread.java:46)
+	at kotori.kwt.EventDispatchThread.run(EventDispatchThread.java:42)
+Caused by: java.io.EOFException
+	at java.io.RandomAccessFile.readInt(RandomAccessFile.java:803)
+	at kotori.io.KxrFile.open(KxrFile.java:69)
+	at kotori.io.KxrFile.open(KxrFile.java:55)
+	at ga2.server.db.UserDatabaseFS.openMailBoxFile(UserDatabaseFS.java:128)
+	at ga2.server.db.UserDatabaseFS.newMessages(UserDatabaseFS.java:162)
+	at ga2.server.db.UserDatabase.handleCommand(UserDatabase.java:349)
+	at kotori.net.Terminal$1.run(Terminal.java:150)
+	at kotori.util.ThreadPool$Runner.run(ThreadPool.java:76)
+[GachaClientSync] lounge hide-list slots=6,17,24,25,30,31 megas=12,13 lineup.enabled=true
+checking list update[0] seq:0
+checking list update[1] seq:0
+test login... sid:tcp:127.0.0.1:9003 ssid:-493567632 eid:16777218 uid:-493567632
+connect : response waiting.... _con:TCPConnection [127.0.0.1:9003]
+[GachaClientSync] enabled fluidsetting sync for thin client
+[LanGachaSnapshot] gacha day cache invalidated
+[GachaClientSync] cold cache or new day — full snapshot day_key=-1
+[GachaClientSync] snapshot pull empty (get_lan_gacha_snapshot returned null)
+[GachaClientSync] no cached snapshot yet
+KWTStruct versionID:2
+[LanGachaSnapshot] gacha day cache invalidated
+[GachaClientSync] cold cache or new day — full snapshot day_key=-1
+[GachaClientSync] snapshot pull empty (get_lan_gacha_snapshot returned null)
+[GachaClientSync] no cached snapshot yet
+OPEN MEM
+Mem usage:15.601622,% used:167521.0 / 1073741.0
+[MemReclaim] skip=invalid_transition
+[EventSceneFlow] ShutterManager.closeAndWait
+_connect addr : tcp:127.0.0.1:9003
+[StageClock] realtime-parent atomic-rebase decoded-rtt
+connect...ok. myid:0
+AmpedEvent.STAGE_SETUP 16383
+setCurrentEpisode not guardianmode :0
+[BossContractClient] stage setup requested=0 resolved=0 room=-1
+PLAYER_READY...
+[X64Scene] shadowmap=512
+[ColorGrade] authored profile missing; original rendering
+[Ultra] java.io.IOException: unknown ultra property: fog.noise_scale
+[StageLoad] stage= prefetch=2(res=0 tex=0 texCached=0) lockWait=0 setup=839 notify=9 lockHold=887 register=27 waitProc=102 total=992
+TOO LONG DT WHILE CONNECTION ENGINE[GA2] : 1060  selects:1 pendings:0
+GAME_READY
+KWTStruct versionID:1
+KWTStruct versionID:2
+KWTStruct versionID:1
+[Fishing2] sound whoosh loaded /snd/fishing2/01_throw_rod.snd
+[Fishing2] sound plop loaded /snd/fishing2/02_touch_water.snd
+[Fishing2] sound plip loaded /snd/fishing2/05_fish_nibble.snd
+[Fishing2] sound land loaded /snd/fishing2/07_success.snd
+[Fishing2] sound land_giga loaded /snd/fishing2/07_success.snd
+[Fishing2] sound appear loaded /snd/fishing2/03_fish_appear.snd
+[Fishing2] sound withdraw loaded /snd/fishing2/04_withdraw_early.snd
+[Fishing2] sound escape loaded /snd/fishing2/04_withdraw_early.snd
+[Fishing2] sound struggle loaded /snd/fishing2/06_struggle_pull.snd
+[Fishing2] sound up_scratch loaded /snd/fishing2/05_fish_nibble.snd
+[Fishing2] sound up_tick loaded /snd/fishing2/05_fish_nibble.snd
+[Fishing2] sound up_chime loaded /snd/fishing2/03_fish_appear.snd
+[Fishing2] sound up_heartbeat loaded /snd/fishing2/06_struggle_pull.snd
+[Fishing2] view ready anglers_max=8 ambient_max=0/0 line=true camera=true rings=12 trail=20
+[newt-time] stage-load->first-frame ms=3331 path=myroom stage=
+[newt-time] login->lobby ms=3473 dest=myroom
+[EventSceneFlow] ShutterManager.open
+TOO LONG DT WHILE CONNECTION ENGINE[GA2] : 1712  selects:1 pendings:0
+KWTStruct versionID:2
+[EventSceneFlow] startTalk eventid=25 script=true panel=ga2.client.ui.TalkPanel
+resetNexttimeRequireInformExpired()
+nexttimeRequireInformExpired:60
+nexttimeRequireInformExpired:60
+KWTStruct versionID:1
+??????0
+[HubDestinationClient] native Event destination added; lounge=16 at 203.0,444.0 slot=primary photo=true chara=true
+[GachaPlace] seasonal stage /stage/seasonal/gamecenter/shell/shell.mot: mix machine keeps its Stage Editor placement
+[GameCenterClient] destination board button added (copy of list_square, guildroom moved=true, small-map badge=true, photo=true, chara=true)
+[MapFlow] reso=0 screen=1280x720 laf=1280x720 skip dest autoexec talk
+KWTStruct versionID:2
+OPEN MEM
+Mem usage:33.386265,% used:358482.0 / 1073741.0
+[EventSceneFlow] ShutterManager.closeAndWait
+[EventSceneFlow] ShutterManager.closeAndWait
+processLogout!!! 1
+[DesyncStats] mode=14 dur_s=6 syncs=4 rtt_min=2 rtt_avg=39 rtt_max=107 jumps50=2 max_fwd_ms=408 max_back_ms=315 slews=0 max_slew_ms=0 hard_resets=0 scale_changes=0 max_scale_dev_pct=0.0 speed_err=0
+Received Amped Event Log ----- ga2.data.MyRoomData@63e0154f
+AmpedEventLog Statics
+    Average Packets 1.25 /sec,  Datasize  163.84kbps
+    Maximum Packets 2.00 /sec,  Datasize  262.14kbps
+AmpedEvents 
+    ID[ 49] :     1  (5 byte)
+    ID[ 56] :     1  (18 byte)
+    ID[ 71] :     1  (4 byte)
+    ID[ 82] :     4  (36 byte)
+    ID[104] :     1  (4 byte)
+    ID[106] :     1  (5 byte)
+    total :     9
+Network delay.. min:2 max:107 avg:39
+TOO LONG DT WHILE CONNECTION ENGINE[GA2] : 20  selects:1 pendings:0
+setOffset offs:-1, new offs:0, ofs:1
+_connect addr : tcp:127.0.0.1:9002
+[StageClock] realtime-parent atomic-rebase decoded-rtt
+connect...ok. myid:0
+AmpedEvent.STAGE_SETUP 16383
+setCurrentEpisode not guardianmode :0
+[BuddyEmote] pair table loaded: 8 pair(s) [lan_letsgroove, lan_ms2roll, lan_ms2fistbump, lan_ms2lantern, lan_ms2hula, lan_ms2carry, lan_ms2tvbuddy, lan_ms2carousel]
+OPEN MEM
+Mem usage:17.335,% used:186133.0 / 1073741.0
+[BossContractClient] stage setup requested=0 resolved=0 room=-1
+[StageSceneHooks] listener registered: com.nr.Ep900GearColumns
+PLAYER_READY...
+[StageLoad] stage=/stage/lounge/megaforce.sd2 prefetch=56(res=15 tex=8 texCached=0) lockWait=0 setup=795 notify=56 lockHold=854 register=575 waitProc=644 total=1554
+TOO LONG DT WHILE CONNECTION ENGINE[GA2] : 1559  selects:1 pendings:0
+GAME_READY
+KWTStruct versionID:2
+[BossContractRaidButton] icon 32x32 frame=72x34
+[BossContractRaidButton] installed in Megaforce lobby; placing after first layout frame
+[ExileForgeButton] installed in Megaforce lobby; placing after first layout frame
+[ActionButton] button added to lounge panel 1280.0x720.0
+[Fishing2] ui kit table rows=114
+[BossContractRaidButton] placed slot=r01 x=407.0 y=8.0 w=72.0 h=34.0 bar: null[-16.0+16.0] mfmenu[331.0+72.0] mfmenu_efx[335.0+64.0] shopmenu[653.0+72.0 hidden] playermenu[729.0+72.0] exit[1205.0+72.0] rankingmenu[559.0+72.0] settingmenu[805.0+52.0] destboard[1127.0+72.0] raidmenu[407.0+72.0 hidden] exileforgemenu[0.0+72.0 hidden]
+[ExileForgeButton] placed slot=r01 x=483.0 y=8.0
+[newt-time] stage-load->first-frame ms=2021 path=remote stage=/stage/lounge/megaforce.sd2
+[HalloweenMiningProbe] mine button: rocks flag off
+[EventSceneFlow] ShutterManager.open
+TOO LONG DT WHILE CONNECTION ENGINE[GA2] : 500  selects:1 pendings:0
+[MemoryGuard] heap=19% uptime=60s arch=x64
+KWTStruct versionID:2
+checking list update[3] seq:0
+KWTStruct versionID:2
+eventinfo loading error : java.net.MalformedURLException
+KWTStruct versionID:1
+[EndlessWaveGrant] granted episode=900 into episodelist (further per-user grant logs suppressed)
+checkMask:0, mask:8, pintv:1, cintv:4, lastclock_get_event:45070, lastupdate_playerlist:45070, lastupdate_chatlist:0, invokefriends:null
+checking list update[3] seq:4
+OPEN MEM
+Mem usage:20.037886,% used:215155.0 / 1073741.0
+[MemReclaim] skip=invalid_transition
+[EventSceneFlow] ShutterManager.closeAndWait
+processLogout!!! 1
+[DesyncStats] mode=13 dur_s=10 syncs=5 rtt_min=0 rtt_avg=216 rtt_max=579 jumps50=5 max_fwd_ms=608 max_back_ms=699 slews=0 max_slew_ms=0 hard_resets=0 scale_changes=0 max_scale_dev_pct=0.0 speed_err=0
+Received Amped Event Log ----- /stage/lounge/megaforce.sd2
+AmpedEventLog Statics
+    Average Packets 0.86 /sec,  Datasize  112.35kbps
+    Maximum Packets 4.00 /sec,  Datasize  524.29kbps
+AmpedEvents 
+    ID[ 49] :     1  (5 byte)
+    ID[ 56] :     1  (19 byte)
+    ID[ 71] :     1  (4 byte)
+    ID[ 82] :     5  (50 byte)
+    ID[104] :     1  (4 byte)
+    ID[106] :     1  (5 byte)
+    total :    10
+Network delay.. min:0 max:579 avg:216
+TOO LONG DT WHILE CONNECTION ENGINE[GA2] : 16  selects:1 pendings:0
+_connect addr : tcp:127.0.0.1:9001
+[StageClock] realtime-parent atomic-rebase decoded-rtt
+connect...ok. myid:0
+AmpedEvent.STAGE_SETUP 16383
+setCurrentEpisode :900, abs:true, episodelist:[I@5871859e
+[BossContractClient] stage setup requested=900 resolved=900 room=0
+PLAYER_READY...
+[StageLoad] stage=stage/guardian/mroom.sd2 prefetch=111(res=11 tex=6 texCached=0) lockWait=0 setup=40 notify=1 lockHold=42 register=160 waitProc=164 total=318
+TOO LONG DT WHILE CONNECTION ENGINE[GA2] : 322  selects:1 pendings:0
+GAME_READY
+KWTStruct versionID:2
+[UiKit] theme loaded n=355 from conf/us/ui-theme.conf
+[Ep900Menu] button placed x=641.0 y=74.0 w=96.0 h=32.0
+[newt-time] stage-load->first-frame ms=682 path=remote stage=stage/guardian/mroom.sd2
+[EventSceneFlow] ShutterManager.open
+[ExpeditionDraftClient] silent floor sync scheduled portal=false
+TOO LONG DT WHILE CONNECTION ENGINE[GA2] : 402  selects:1 pendings:0
+eventinfo loading error : java.net.MalformedURLException
+[TeamBoard] restoreStageFocus enableControll=true
+[ExpeditionDraftClient] fp t+600ms cam=Room stageCtrl=true
+[ExpeditionDraftClient] silent floor sync t+600ms ok
+[EP900-KWT] hit=F:/Getz2/Extracted_Updates/kwtamped2/fwxga/kwtdocs/lan/ep900_menu.kwt
+[EP900-KWT] hit=F:/Getz2/Extracted_Updates/kwtamped2/fwxga/kwtdocs/lan/ep900_menu.kwt
+KWTStruct versionID:2
+KWTStruct versionID:1
+[Ep900Menu] stock slide art: back 1280x334, 4 edge parts, edge 6
+[Ep900Season] native font gothic@Season15Bold face=???? pixels=15
+[F10Skin] MS2 art unavailable; stock native controls retained
+KWTStruct versionID:2
+[Ep900Menu] slide panel 1280x680 (94% of 720, setting 80%, tallest page 680)
+[Ep900Menu] open tab=build ready-room
+checkMask:0, mask:3, pintv:0, cintv:0, lastclock_get_event:45070, lastupdate_playerlist:45070, lastupdate_chatlist:0, invokefriends:null
+checking list update[0] seq:5
+checking list update[1] seq:0
+[Ep900MaxMp] poll: ga2.data.net.AmpedException: java.lang.InterruptedException: command timeout : ep900_stats id:31 time:5001 [errid:0x33]
+ga2.data.net.AmpedException: java.lang.InterruptedException: command timeout : ep900_stats id:31 time:5001 [errid:0x33]
+	at ga2.client.GetAmped2._command(GetAmped2.java:2142)
+	at com.nr.Ep900MaxMp$2.run(Ep900MaxMp.java:202)
+	at java.lang.Thread.run(Thread.java:750)
+Caused by: java.lang.InterruptedException: command timeout : ep900_stats id:31 time:5001
+	at kotori.net.Terminal.command(Terminal.java:110)
+	at ga2.client.GetAmped2._command(GetAmped2.java:2135)
+	... 2 more
+[Ep900Season] native font gothic@Season24Bold face=???? pixels=24
+[Ep900Season] native font gothic@Season18Bold face=???? pixels=18
+[MemoryGuard] heap=25% uptime=90s arch=x64
+checking list update[7] seq:1044601081
+[Ep900Menu] close restoreFocus=true
+[TeamBoard] restoreStageFocus enableControll=true
+[TeamBoard] restoreStageFocus enableControll=true
+[Ep900Menu] focus restored target=ga2.stage.ui.GuardianRoomStagePanel (stage panel)
+??????0
+OPEN MEM
+Mem usage:26.694054,% used:286625.0 / 1073741.0
+[MemReclaim] skip=invalid_transition
+[EventSceneFlow] ShutterManager.closeAndWait
+processLogout!!! 1
+[DesyncStats] mode=6 dur_s=39 syncs=9 rtt_min=1 rtt_avg=22 rtt_max=167 jumps50=1 max_fwd_ms=110 max_back_ms=3 slews=0 max_slew_ms=0 hard_resets=0 scale_changes=6 max_scale_dev_pct=0.4 speed_err=0
+Received Amped Event Log ----- stage/guardian/mroom.sd2
+AmpedEventLog Statics
+    Average Packets 0.32 /sec,  Datasize   42.28kbps
+    Maximum Packets 4.00 /sec,  Datasize  524.29kbps
+AmpedEvents 
+    ID[ 49] :     1  (5 byte)
+    ID[ 56] :     1  (18 byte)
+    ID[ 71] :     1  (4 byte)
+    ID[ 82] :     9  (84 byte)
+    ID[ 85] :     1  (5 byte)
+    ID[104] :     1  (4 byte)
+    ID[106] :     1  (5 byte)
+    ID[164] :     1  (5 byte)
+    total :    16
+Network delay.. min:1 max:167 avg:22
+??????0
+_connect addr : tcp:127.0.0.1:9002
+[StageClock] realtime-parent atomic-rebase decoded-rtt
+connect...java.lang.NullPointerException: StageServer not found id:2
+	at ga2.stage.StageServerRunner.loginFromRemote(StageServerRunner.java:360)
+	at ga2.stage.StageServerRunner$1.run(StageServerRunner.java:312)
+	at kotori.util.ThreadPool$Runner.run(ThreadPool.java:76)
+ err returned : java.lang.NullPointerException: StageServer not found id:2
+ILLEGAL STATE : -2 at sendToServer(BasicAmpedEvent[id=105, srcid:-1], argi:0, args:null)
+KWTStruct versionID:1
+KWTStruct versionID:2
+eventinfo loading error : java.net.MalformedURLException
+??????0
+An Exception occured at KWTManager.deliverEvent()!!
+java.lang.NullPointerException
+	at kotori.kwt.Container.findNamedEntry(Container.java:1218)
+	at kotori.kwt.Container.findNamedComponent(Container.java:1198)
+	at ga2.client.ui.WorldMapScene$Link.<init>(WorldMapScene.java:726)
+	at ga2.client.ui.WorldMapScene.start(WorldMapScene.java:158)
+	at ga2.client.GetAmped2.showWorldMap(GetAmped2.java:4629)
+	at ga2.client.GetAmped2$12.timerInvoked(GetAmped2.java:5296)
+	at kotori.kwt.EventDispatchThread.dispatchEvent(EventDispatchThread.java:90)
+	at kotori.kwt.EventDispatchThread.eventLoop(EventDispatchThread.java:70)
+	at kotori.kwt.EventDispatchThread.eventLoop(EventDispatchThread.java:46)
+	at kotori.kwt.EventDispatchThread.run(EventDispatchThread.java:42)
+checking list update[7] seq:1044621081
+[MemoryGuard] heap=27% uptime=120s arch=x64
